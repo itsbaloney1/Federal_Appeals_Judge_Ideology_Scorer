@@ -1,0 +1,12 @@
+judge,lean,raw_lean,vs_court,coded_votes,effective_weight,peer_lean,peer_vs_court,sign
+LYNCH,0.854,0.93,0.676,31,22.71,0.857,0.515,conservative+
+HOWARD,0.718,0.889,0.54,17,8.37,0.694,0.351,conservative+
+SELYA,0.662,0.828,0.484,13,7.97,0.704,0.362,conservative+
+BOUDIN,0.577,1.0,0.399,4,2.73,0.589,0.246,conservative+
+STAHL,0.39,0.502,0.212,9,6.95,0.678,0.335,conservative+
+GELPÍ,0.045,0.095,-0.133,3,1.77,0.215,-0.128,conservative+
+BARRON,-0.068,-0.086,-0.246,14,7.71,0.167,-0.176,conservative+
+KAYATTA,-0.069,-0.081,-0.247,17,12.09,-0.004,-0.347,conservative+
+THOMPSON,-0.245,-0.28,-0.423,24,13.85,-0.179,-0.522,conservative+
+LIPEZ,-0.406,-0.463,-0.584,24,14.13,-0.24,-0.583,conservative+
+TORRUELLA,-0.628,-0.729,-0.806,23,12.36,-0.567,-0.91,conservative+

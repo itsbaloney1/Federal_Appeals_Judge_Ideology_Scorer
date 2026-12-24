@@ -38,6 +38,8 @@ liberal <-> conservative scale. It runs locally, is free, and needs no API key.
 
 Court folders are named `c<N>` (`c1` ... `c11`, and `cdc` for the D.C. Circuit). Re-running a step resumes where it left off; extracted PDF text is cached in `c<N>/<year>/text/`.
 
+Note - in this repo, steps 1 and 2 have already been done for all courts from 2010-2023 (can start with step 3)
+
 ### Getting the opinions (step 1)
 Each court's website is different, so there are several routes (details and status of each in **SOURCES.md**):
 
