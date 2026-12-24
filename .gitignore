@@ -1,11 +1,39 @@
-.htaccess
-css.php
-rpc/
-sites/site*/admin/
-sites/site*/private/
-sites/site*/public/admin/
-sites/site*/public/setup/
-sites/site*/public/theme/
-textpattern/
-HISTORY.txt
-README.txt
+# ---- raw opinion files and their caches (big; re-download with fetch_opinions.py) ----
+# Data folders are c<N>/ (c1 ... c11, cdc). Only the raw/cached inputs are ignored; the small result CSVs in c<N>/combined/ are kept.
+/c[0-9]*/*/opinions/
+/c[0-9]*/*/text/
+/c[0-9]*/*/summaries/
+/c[0-9]*/*/*.pdf
+/c[0-9]*/*/*.txt
+/cdc/*/opinions/
+/cdc/*/text/
+/cdc/*/*.pdf
+/cdc/*/*.txt
+# big derived files that contain opinion text
+/c[0-9]*/combined/pseudo_summaries.tsv
+/cdc/combined/pseudo_summaries.tsv
+
+# bulk downloads and fetcher checkpoints / URL lists
+*.bz2
+*.gz
+*.zip
+urls*.txt
+*checkpoint*.json
+*.partial
+
+# credentials -- never commit these
+.env
+*.token
+token*.txt
+secrets*
+
+# python / editor / OS
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

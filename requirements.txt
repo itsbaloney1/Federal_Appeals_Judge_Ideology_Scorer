@@ -1,0 +1,6 @@
+pypdf            # reads the opinion PDFs
+requests         # the fetchers
+matplotlib       # plots (visualize_judges.py)
+fonttools        # optional: better decoding of some embedded fonts (e.g. many 9th Circuit PDFs)
+pdfplumber       # optional: fallback PDF reader when pypdf finds no panel
+pytest           # optional: to run the tests
