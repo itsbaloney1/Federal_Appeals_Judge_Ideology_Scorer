@@ -94,9 +94,9 @@ CABRANES,CABRANES,07-3903-cv_opn.pdf,2010,immigration,0,majority,0,1.5,0.0,0
 CALABRESI,CALABRESI,07-4057-pr_opn.pdf,2010,prison,0,majority,0,1.0,0.0,0
 SACK,SACK,07-4057-pr_opn.pdf,2010,prison,0,majority,0,1.0,0.0,0
 WESLEY,WESLEY,07-4057-pr_opn.pdf,2010,prison,0,majority,0,1.0,0.0,0
-CABRANES,CABRANES,07-4141-cv_opn.pdf,2010,consumer_tort,-1,majority,-1,0.5,0.231,0
-HALL,HALL,07-4141-cv_opn.pdf,2010,consumer_tort,-1,majority,-1,0.5,0.231,0
-GLEESON,GLEESON,07-4141-cv_opn.pdf,2010,consumer_tort,-1,majority,-1,0.5,0.231,0
+CABRANES,CABRANES,07-4141-cv_opn.pdf,2010,consumer_tort,1,majority,1,0.5,0.141,0
+HALL,HALL,07-4141-cv_opn.pdf,2010,consumer_tort,1,majority,1,0.5,0.141,0
+GLEESON,GLEESON,07-4141-cv_opn.pdf,2010,consumer_tort,1,majority,1,0.5,0.141,0
 KEARSE,KEARSE,07-4375-cv_opn.pdf,2010,speech,0,majority,0,1.0,0.42857142857142855,0
 RAGGI,RAGGI,07-4375-cv_opn.pdf,2010,speech,0,majority,0,1.0,0.42857142857142855,0
 LIVINGSTON,LIVINGSTON,07-4375-cv_opn.pdf,2010,speech,0,majority,0,1.0,0.42857142857142855,0
@@ -109,9 +109,9 @@ LIVINGSTON,LIVINGSTON,07-4772-bk_opn.pdf,2010,neutral:bankruptcy,0,majority,0,0.
 KEARSE,KEARSE,07-5249-cv_opn.pdf,2010,consumer_tort,0,majority,0,1.0,0.0,0
 LIVINGSTON,LIVINGSTON,07-5249-cv_opn.pdf,2010,consumer_tort,0,majority,0,1.0,0.0,0
 VITALIANO,VITALIANO,07-5249-cv_opn.pdf,2010,consumer_tort,0,majority,0,1.0,0.0,0
-WALKER,WALKER,07-5580-cv_opn.pdf,2010,consumer_tort,-1,majority,-1,1.0,0.257,0
-LIVINGSTON,LIVINGSTON,07-5580-cv_opn.pdf,2010,consumer_tort,-1,majority,-1,1.0,0.257,0
-KAPLAN,KAPLAN,07-5580-cv_opn.pdf,2010,consumer_tort,-1,majority,-1,1.0,0.257,0
+WALKER,WALKER,07-5580-cv_opn.pdf,2010,consumer_tort,-1,majority,-1,1.0,0.343,0
+LIVINGSTON,LIVINGSTON,07-5580-cv_opn.pdf,2010,consumer_tort,-1,majority,-1,1.0,0.343,0
+KAPLAN,KAPLAN,07-5580-cv_opn.pdf,2010,consumer_tort,-1,majority,-1,1.0,0.343,0
 CABRANES,Cabranes,07-9087-am_opn.pdf,2010,labor,1,majority,1,1.0,0.343,0
 SACK,Sack,07-9087-am_opn.pdf,2010,labor,1,majority,1,1.0,0.343,0
 WESLEY,Wesley,07-9087-am_opn.pdf,2010,labor,1,majority,1,1.0,0.343,0
@@ -147,9 +147,9 @@ WESLEY,WESLEY,08-1768-cv_opn.pdf,2010,unclassified,0,majority,0,0.0,0.0,0
 SACK,SACK,08-1769-cv_opn.pdf,2010,police,1,majority,1,1.0,0.803,0
 LIVINGSTON,LIVINGSTON,08-1769-cv_opn.pdf,2010,police,1,majority,1,1.0,0.803,0
 VITALIANO,VITALIANO,08-1769-cv_opn.pdf,2010,police,1,majority,1,1.0,0.803,0
-CALABRESI,CALABRESI,08-1805-cv_opn.pdf,2010,regulation,-1,majority,-1,0.5,0.343,0
-HALL,HALL,08-1805-cv_opn.pdf,2010,regulation,-1,majority,-1,0.5,0.343,0
-SESSIONS,SESSIONS,08-1805-cv_opn.pdf,2010,regulation,-1,majority,-1,0.5,0.343,0
+CALABRESI,CALABRESI,08-1805-cv_opn.pdf,2010,regulation,1,majority,1,0.5,0.343,0
+HALL,HALL,08-1805-cv_opn.pdf,2010,regulation,1,majority,1,0.5,0.343,0
+SESSIONS,SESSIONS,08-1805-cv_opn.pdf,2010,regulation,1,majority,1,0.5,0.343,0
 POOLER,POOLER,08-1839-cv_opn.pdf,2010,labor,1,majority,1,1.0,0.457,0
 KATZMANN,KATZMANN,08-1839-cv_opn.pdf,2010,labor,1,majority,1,1.0,0.457,0
 HALL,HALL,08-1839-cv_opn.pdf,2010,labor,1,majority,1,1.0,0.457,0
@@ -165,9 +165,9 @@ RAKOFF,RAKOFF,08-2515-cv_opn.pdf,2010,benefits,0,majority,0,1.0,0.0,1
 JACOBS,JACOBS,08-2529-cv_opn.pdf,2010,police,-1,majority,-1,1.0,0.389,1
 STRAUB,STRAUB,08-2529-cv_opn.pdf,2010,police,-1,dissent,1,1.0,0.389,1
 HALL,HALL,08-2529-cv_opn.pdf,2010,police,-1,majority,-1,1.0,0.389,1
-POOLER,POOLER,08-2562-cv_opn.pdf,2010,benefits,1,majority,1,0.5,0.42,0
-PARKER,B.D. PARKER,08-2562-cv_opn.pdf,2010,benefits,1,majority,1,0.5,0.42,0
-RAGGI,RAGGI,08-2562-cv_opn.pdf,2010,benefits,1,majority,1,0.5,0.42,0
+POOLER,POOLER,08-2562-cv_opn.pdf,2010,benefits,1,majority,1,0.5,0.56,0
+PARKER,B.D. PARKER,08-2562-cv_opn.pdf,2010,benefits,1,majority,1,0.5,0.56,0
+RAGGI,RAGGI,08-2562-cv_opn.pdf,2010,benefits,1,majority,1,0.5,0.56,0
 JACOBS,JACOBS,08-2761-cr_opn.pdf,2010,criminal,-1,majority,-1,0.6,0.8,0
 MINER,MINER,08-2761-cr_opn.pdf,2010,criminal,-1,majority,-1,0.6,0.8,0
 LIVINGSTON,LIVINGSTON,08-2761-cr_opn.pdf,2010,criminal,-1,majority,-1,0.6,0.8,0
@@ -198,15 +198,15 @@ RESTANI,RESTANI,08-3720-cr_opn.pdf,2010,criminal,0,majority,0,0.6,0.0,0
 CALABRESI,9CALABRESI,08-3843-cv_opn.pdf,2010,regulation,0,majority,0,1.0,0.0,0
 WESLEY,WESLEY,08-3843-cv_opn.pdf,2010,regulation,0,majority,0,1.0,0.0,0
 VITALIANO,VITALIANO,08-3843-cv_opn.pdf,2010,regulation,0,majority,0,1.0,0.0,0
-HALL,HALL,08-3860-cv_opn.pdf,2010,consumer_tort,1,majority,1,1.0,0.343,0
-LIVINGSTON,LIVINGSTON,08-3860-cv_opn.pdf,2010,consumer_tort,1,majority,1,1.0,0.343,0
-CHIN,CHIN,08-3860-cv_opn.pdf,2010,consumer_tort,1,majority,1,1.0,0.343,0
+HALL,HALL,08-3860-cv_opn.pdf,2010,consumer_tort,-1,majority,-1,1.0,0.343,0
+LIVINGSTON,LIVINGSTON,08-3860-cv_opn.pdf,2010,consumer_tort,-1,majority,-1,1.0,0.343,0
+CHIN,CHIN,08-3860-cv_opn.pdf,2010,consumer_tort,-1,majority,-1,1.0,0.343,0
 MINER,MINER,08-3894-cv_opn.pdf,2010,neutral:commercial,0,majority,0,0.0,0.42857142857142855,0
 LIVINGSTON,LIVINGSTON,08-3894-cv_opn.pdf,2010,neutral:commercial,0,majority,0,0.0,0.42857142857142855,0
 TRAGER,TRAGER,08-3894-cv_opn.pdf,2010,neutral:commercial,0,majority,0,0.0,0.42857142857142855,0
-CABRANES,CABRANES,08-4002-pr_opn.pdf,2010,criminal,1,majority,1,0.3,0.571,0
-PARKER,B.D. PARKER,08-4002-pr_opn.pdf,2010,criminal,1,majority,1,0.3,0.571,0
-UNDERHILL,UNDERHILL,08-4002-pr_opn.pdf,2010,criminal,1,majority,1,0.3,0.571,0
+CABRANES,CABRANES,08-4002-pr_opn.pdf,2010,criminal,-1,majority,-1,0.3,0.571,0
+PARKER,B.D. PARKER,08-4002-pr_opn.pdf,2010,criminal,-1,majority,-1,0.3,0.571,0
+UNDERHILL,UNDERHILL,08-4002-pr_opn.pdf,2010,criminal,-1,majority,-1,0.3,0.571,0
 LAUGHLIN,Mc LAUGHLIN,08-4113-cv_opn.pdf,2010,police,0,majority,0,1.0,0.0,0
 WESLEY,WESLEY,08-4113-cv_opn.pdf,2010,police,0,majority,0,1.0,0.0,0
 KAHN,KAHN,08-4113-cv_opn.pdf,2010,police,0,majority,0,1.0,0.0,0
@@ -234,9 +234,9 @@ COTE,COTE,08-4630-cv_w_Errata.pdf,2010,neutral:commercial,0,majority,0,0.0,0.428
 CALABRESI,CALABRESI,08-4642-cv_opn.pdf,2010,unclassified,0,majority,0,0.0,0.0,0
 PARKER,PARKER,08-4642-cv_opn.pdf,2010,unclassified,0,majority,0,0.0,0.0,0
 RAGGI,RAGGI,08-4642-cv_opn.pdf,2010,unclassified,0,majority,0,0.0,0.0,0
-WALKER,WALKER,08-4724-cv_opn.pdf,2010,discrimination,-1,majority,-1,1.0,0.309,0
-STRAUB,STRAUB,08-4724-cv_opn.pdf,2010,discrimination,-1,majority,-1,1.0,0.309,0
-LIVINGSTON,LIVINGSTON,08-4724-cv_opn.pdf,2010,discrimination,-1,majority,-1,1.0,0.309,0
+WALKER,WALKER,08-4724-cv_opn.pdf,2010,discrimination,-1,majority,-1,1.0,0.411,0
+STRAUB,STRAUB,08-4724-cv_opn.pdf,2010,discrimination,-1,majority,-1,1.0,0.411,0
+LIVINGSTON,LIVINGSTON,08-4724-cv_opn.pdf,2010,discrimination,-1,majority,-1,1.0,0.411,0
 SACK,SACK,08-4904-cv_opn.pdf,2010,consumer_tort,-1,majority,-1,1.0,0.206,0
 PARKER,B.D. PARKER,08-4904-cv_opn.pdf,2010,consumer_tort,-1,majority,-1,1.0,0.206,0
 WESLEY,WESLEY,08-4904-cv_opn.pdf,2010,consumer_tort,-1,majority,-1,1.0,0.206,0
@@ -378,9 +378,9 @@ CHIN,CHIN,09-1546-cv_opn.pdf,2010,unclassified,0,majority,0,0.0,0.0,0
 JACOBS,JACOBS,09-1575-cv_opn.pdf,2010,neutral:commercial,0,majority,0,0.0,0.42857142857142855,0
 POOLER,POOLER,09-1575-cv_opn.pdf,2010,neutral:commercial,0,majority,0,0.0,0.42857142857142855,0
 KATZMANN,KATZMANN,09-1575-cv_opn.pdf,2010,neutral:commercial,0,majority,0,0.0,0.42857142857142855,0
-LEVAL,LEVAL,09-1594-cv_opn.pdf,2010,discrimination,1,majority,1,1.0,0.291,0
-SACK,SACK,09-1594-cv_opn.pdf,2010,discrimination,1,majority,1,1.0,0.291,0
-WESLEY,WESLEY,09-1594-cv_opn.pdf,2010,discrimination,1,majority,1,1.0,0.291,0
+LEVAL,LEVAL,09-1594-cv_opn.pdf,2010,discrimination,-1,majority,-1,1.0,0.389,0
+SACK,SACK,09-1594-cv_opn.pdf,2010,discrimination,-1,majority,-1,1.0,0.389,0
+WESLEY,WESLEY,09-1594-cv_opn.pdf,2010,discrimination,-1,majority,-1,1.0,0.389,0
 CABRANES,CABRANES,09-1619-cv_opn.pdf,2010,neutral:securities_antitrust,0,majority,0,0.0,0.42857142857142855,0
 PARKER,PARKER,09-1619-cv_opn.pdf,2010,neutral:securities_antitrust,0,majority,0,0.0,0.42857142857142855,0
 AMON,AMON,09-1619-cv_opn.pdf,2010,neutral:securities_antitrust,0,majority,0,0.0,0.42857142857142855,0
@@ -493,9 +493,9 @@ RESTANI,RESTANI,09-3655-pr_opn.pdf,2010,criminal,-1,majority,-1,0.6,0.386,0
 CABRANES,28 CABRANES,09-3685-cv_opn.pdf,2010,unclassified,0,majority,0,0.0,0.0,0
 WESLEY,WESLEY,09-3685-cv_opn.pdf,2010,unclassified,0,majority,0,0.0,0.0,0
 LIVINGSTON,LIVINGSTON,09-3685-cv_opn.pdf,2010,unclassified,0,majority,0,0.0,0.0,0
-CABRANES,CABRANES,09-3690-pr_opn.pdf,2010,discrimination,-1,majority,-1,0.5,0.457,0
-PARKER,PARKER,09-3690-pr_opn.pdf,2010,discrimination,-1,majority,-1,0.5,0.457,0
-UNDERHILL,UNDERHILL,09-3690-pr_opn.pdf,2010,discrimination,-1,majority,-1,0.5,0.457,0
+CABRANES,CABRANES,09-3690-pr_opn.pdf,2010,discrimination,1,majority,1,0.5,0.457,0
+PARKER,PARKER,09-3690-pr_opn.pdf,2010,discrimination,1,majority,1,0.5,0.457,0
+UNDERHILL,UNDERHILL,09-3690-pr_opn.pdf,2010,discrimination,1,majority,1,0.5,0.457,0
 WINTER,WINTER,09-3743-cv_opn.pdf,2010,unclassified,0,majority,0,0.0,0.0,0
 CABRANES,CABRANES,09-3743-cv_opn.pdf,2010,unclassified,0,majority,0,0.0,0.0,0
 WESLEY,WESLEY,09-3743-cv_opn.pdf,2010,unclassified,0,majority,0,0.0,0.0,0
@@ -577,9 +577,9 @@ GARDEPHE,GARDEPHE,10-3046-op_opn.pdf,2010,criminal,1,majority,1,0.6,0.56,0
 PARKER,26 PARKER,10-556_op_PC_.pdf,2010,abortion,0,majority,0,2.0,0.0,0
 WESLEY,WESLEY,10-556_op_PC_.pdf,2010,abortion,0,majority,0,2.0,0.0,0
 JONES,JONES,10-556_op_PC_.pdf,2010,abortion,0,majority,0,2.0,0.0,0
-SACK,SACK,10-799_Amd_opn.pdf,2010,consumer_tort,-1,majority,-1,1.0,0.154,0
-RAGGI,RAGGI,10-799_Amd_opn.pdf,2010,consumer_tort,-1,majority,-1,1.0,0.154,0
-KOELTL,KOELTL,10-799_Amd_opn.pdf,2010,consumer_tort,-1,majority,-1,1.0,0.154,0
+SACK,SACK,10-799_Amd_opn.pdf,2010,consumer_tort,1,majority,1,1.0,0.206,0
+RAGGI,RAGGI,10-799_Amd_opn.pdf,2010,consumer_tort,1,majority,1,1.0,0.206,0
+KOELTL,KOELTL,10-799_Amd_opn.pdf,2010,consumer_tort,1,majority,1,1.0,0.206,0
 JACOBS,JACOBS,ca2_07-4143.pdf,2010,unclassified,0,majority,0,0.0,0.0,0
 KEARSE,KEARSE,ca2_07-4143.pdf,2010,unclassified,0,majority,0,0.0,0.0,0
 HALL,HALL,ca2_07-4143.pdf,2010,unclassified,0,majority,0,0.0,0.0,0
@@ -598,9 +598,9 @@ STRAUB,STRAUB,ca2_09-0576.pdf,2010,criminal,-1,majority,-1,0.6,0.6,0
 RAGGI,RAGGI,ca2_09-1375.pdf,2010,criminal,0,majority,0,0.6,0.0,0
 HALL,HALL,ca2_09-1375.pdf,2010,criminal,0,majority,0,0.6,0.0,0
 CHIN,CHIN,ca2_09-1375.pdf,2010,criminal,0,majority,0,0.6,0.0,0
-FEINBERG,FEINBERG,ca2_09-1913.pdf,2010,speech,-1,majority,-1,0.5,0.4,1
-LIVINGSTON,LIVINGSTON,ca2_09-1913.pdf,2010,speech,-1,dissent,1,0.5,0.4,1
-KOELTL,KOELTL,ca2_09-1913.pdf,2010,speech,-1,majority,-1,0.5,0.4,1
+FEINBERG,FEINBERG,ca2_09-1913.pdf,2010,speech,-1,majority,-1,0.5,0.514,1
+LIVINGSTON,LIVINGSTON,ca2_09-1913.pdf,2010,speech,-1,dissent,1,0.5,0.514,1
+KOELTL,KOELTL,ca2_09-1913.pdf,2010,speech,-1,majority,-1,0.5,0.514,1
 NEWMAN,NEWMAN,ca2_09-2020.pdf,2010,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
 PARKER,PARKER,ca2_09-2020.pdf,2010,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
 LIVINGSTON,LIVINGSTON,ca2_09-2020.pdf,2010,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
@@ -624,9 +624,9 @@ WESLEY,WESLEY,ca2_10-361.pdf,2010,unclassified,0,majority,0,0.0,0.0,0
 LAUGHLIN,Mc LAUGHLIN,ca2_10-453.pdf,2010,discrimination,-1,majority,-1,0.5,0.457,0
 POOLER,POOLER,ca2_10-453.pdf,2010,discrimination,-1,majority,-1,0.5,0.457,0
 WESLEY,WESLEY,ca2_10-453.pdf,2010,discrimination,-1,majority,-1,0.5,0.457,0
-SACK,SACK,ca2_10-799.pdf,2010,consumer_tort,-1,majority,-1,1.0,0.154,0
-RAGGI,RAGGI,ca2_10-799.pdf,2010,consumer_tort,-1,majority,-1,1.0,0.154,0
-KOELTL,KOELTL,ca2_10-799.pdf,2010,consumer_tort,-1,majority,-1,1.0,0.154,0
+SACK,SACK,ca2_10-799.pdf,2010,consumer_tort,1,majority,1,1.0,0.206,0
+RAGGI,RAGGI,ca2_10-799.pdf,2010,consumer_tort,1,majority,1,1.0,0.206,0
+KOELTL,KOELTL,ca2_10-799.pdf,2010,consumer_tort,1,majority,1,1.0,0.206,0
 CABRANES,CABRANES,ca2_10-889.pdf,2010,arbitration,1,majority,1,1.0,0.457,0
 CHIN,CHIN,ca2_10-889.pdf,2010,arbitration,1,majority,1,1.0,0.457,0
 UNDERHILL,UNDERHILL,ca2_10-889.pdf,2010,arbitration,1,majority,1,1.0,0.457,0
@@ -695,9 +695,9 @@ LOHIER,LOHIER,10-1869_2opn.pdf,2011,criminal,0,majority,0,0.3,0.0,0
 SACK,SACK,10-2058_10-2190_opn.pdf,2011,discrimination,-1,majority,-1,1.0,0.571,0
 PARKER,B.D. PARKER,10-2058_10-2190_opn.pdf,2011,discrimination,-1,majority,-1,1.0,0.571,0
 RAGGI,RAGGI,10-2058_10-2190_opn.pdf,2011,discrimination,-1,majority,-1,1.0,0.571,0
-SACK,SACK,10-799_2Amd_opn.pdf,2011,consumer_tort,-1,majority,-1,1.0,0.154,0
-RAGGI,RAGGI,10-799_2Amd_opn.pdf,2011,consumer_tort,-1,majority,-1,1.0,0.154,0
-KOELTL,KOELTL,10-799_2Amd_opn.pdf,2011,consumer_tort,-1,majority,-1,1.0,0.154,0
+SACK,SACK,10-799_2Amd_opn.pdf,2011,consumer_tort,1,majority,1,1.0,0.206,0
+RAGGI,RAGGI,10-799_2Amd_opn.pdf,2011,consumer_tort,1,majority,1,1.0,0.206,0
+KOELTL,KOELTL,10-799_2Amd_opn.pdf,2011,consumer_tort,1,majority,1,1.0,0.206,0
 KEARSE,KEARSE,11-111_op.pdf,2011,criminal,-1,majority,-1,0.6,0.9,0
 MINER,MINER,11-111_op.pdf,2011,criminal,-1,majority,-1,0.6,0.9,0
 CHIN,CHIN,11-111_op.pdf,2011,criminal,-1,majority,-1,0.6,0.9,0
@@ -722,9 +722,9 @@ HALL,HALL,ca2_07-4449.pdf,2011,unclassified,0,majority,0,0.0,0.0,0
 LEVAL,LEVAL,ca2_07-5289.pdf,2011,criminal,-1,majority,-1,0.6,0.8,0
 RAGGI,RAGGI,ca2_07-5289.pdf,2011,criminal,-1,majority,-1,0.6,0.8,0
 GLEESON,GLEESON,ca2_07-5289.pdf,2011,criminal,-1,majority,-1,0.6,0.8,0
-WALKER,WALKER,ca2_07-5291.pdf,2011,unclassified,0,dissent,0,0.0,0.0,1
-LEVAL,LEVAL,ca2_07-5291.pdf,2011,unclassified,0,majority,0,0.0,0.0,1
-CALABRESI,CALABRESI,ca2_07-5291.pdf,2011,unclassified,0,majority,0,0.0,0.0,1
+WALKER,WALKER,ca2_07-5291.pdf,2011,establishment,-1,dissent,1,1.5,0.267,1
+LEVAL,LEVAL,ca2_07-5291.pdf,2011,establishment,-1,majority,-1,1.5,0.267,1
+CALABRESI,CALABRESI,ca2_07-5291.pdf,2011,establishment,-1,majority,-1,1.5,0.267,1
 WALKER,WALKER,ca2_08-1358.pdf,2011,neutral:civil_procedure,0,majority,0,0.0,0.42857142857142855,0
 LEVAL,LEVAL,ca2_08-1358.pdf,2011,neutral:civil_procedure,0,majority,0,0.0,0.42857142857142855,0
 HALL,HALL,ca2_08-1358.pdf,2011,neutral:civil_procedure,0,majority,0,0.0,0.42857142857142855,0
@@ -743,9 +743,9 @@ KORMAN,KORMAN,ca2_08-3327.pdf,2011,criminal,-1,majority,-1,0.6,0.291,0
 POOLER,POOLER,ca2_08-3771.pdf,2011,environment,0,majority,0,1.0,0.0,0
 WESLEY,WESLEY,ca2_08-3771.pdf,2011,environment,0,majority,0,1.0,0.0,0
 CHIN,CHIN,ca2_08-3771.pdf,2011,environment,0,majority,0,1.0,0.0,0
-WINTER,WINTER,ca2_08-4030.pdf,2011,criminal,-1,majority,-1,0.3,0.704,0
-CABRANES,CABRANES,ca2_08-4030.pdf,2011,criminal,-1,majority,-1,0.3,0.704,0
-LOHIER,LOHIER,ca2_08-4030.pdf,2011,criminal,-1,majority,-1,0.3,0.704,0
+WINTER,WINTER,ca2_08-4030.pdf,2011,criminal,0,majority,0,0.3,0.0,0
+CABRANES,CABRANES,ca2_08-4030.pdf,2011,criminal,0,majority,0,0.3,0.0,0
+LOHIER,LOHIER,ca2_08-4030.pdf,2011,criminal,0,majority,0,0.3,0.0,0
 KEARSE,KEARSE,ca2_08-4093.pdf,2011,criminal,-1,majority,-1,0.6,0.429,0
 WINTER,WINTER,ca2_08-4093.pdf,2011,criminal,-1,majority,-1,0.6,0.429,0
 HALL,HALL,ca2_08-4093.pdf,2011,criminal,-1,majority,-1,0.6,0.429,0
@@ -849,9 +849,9 @@ STRAUB,STRAUB,ca2_09-4426.pdf,2011,consumer_tort,1,majority,1,1.0,0.206,0
 MINER,MINER,ca2_09-4551.pdf,2011,unclassified,0,majority,0,0.0,0.0,0
 LEVAL,LEVAL,ca2_09-4551.pdf,2011,unclassified,0,majority,0,0.0,0.0,0
 WESLEY,WESLEY,ca2_09-4551.pdf,2011,unclassified,0,majority,0,0.0,0.0,0
-WINTER,WINTER,ca2_09-4650.pdf,2011,prison,-1,majority,-1,1.0,0.7,0
-CABRANES,CABRANES,ca2_09-4650.pdf,2011,prison,-1,majority,-1,1.0,0.7,0
-STRAUB,STRAUB,ca2_09-4650.pdf,2011,prison,-1,majority,-1,1.0,0.7,0
+WINTER,WINTER,ca2_09-4650.pdf,2011,prison,-1,majority,-1,1.0,0.9,0
+CABRANES,CABRANES,ca2_09-4650.pdf,2011,prison,-1,majority,-1,1.0,0.9,0
+STRAUB,STRAUB,ca2_09-4650.pdf,2011,prison,-1,majority,-1,1.0,0.9,0
 POOLER,POOLER,ca2_09-4704.pdf,2011,labor,-1,majority,-1,1.0,0.206,0
 HALL,HALL,ca2_09-4704.pdf,2011,labor,-1,majority,-1,1.0,0.206,0
 WESLEY,WESLEY,ca2_09-4723.pdf,2011,criminal,-1,majority,-1,0.6,0.343,1
@@ -911,18 +911,18 @@ LIVINGSTON,LIVINGSTON,ca2_10-0911.pdf,2011,neutral:civil_procedure,0,majority,0,
 MINER,MINER,ca2_10-1008.pdf,2011,unclassified,0,majority,0,0.0,0.0,0
 CABRANES,CABRANES,ca2_10-1008.pdf,2011,unclassified,0,majority,0,0.0,0.0,0
 STRAUB,STRAUB,ca2_10-1008.pdf,2011,unclassified,0,majority,0,0.0,0.0,0
-PARKER,B.D. PARKER,ca2_10-1019.pdf,2011,prison,1,majority,1,0.5,0.446,0
-CHIN,CHIN,ca2_10-1019.pdf,2011,prison,1,majority,1,0.5,0.446,0
-KORMAN,KORMAN,ca2_10-1019.pdf,2011,prison,1,majority,1,0.5,0.446,0
+PARKER,B.D. PARKER,ca2_10-1019.pdf,2011,prison,-1,majority,-1,0.5,0.446,0
+CHIN,CHIN,ca2_10-1019.pdf,2011,prison,-1,majority,-1,0.5,0.446,0
+KORMAN,KORMAN,ca2_10-1019.pdf,2011,prison,-1,majority,-1,0.5,0.446,0
 KEARSE,KEARSE,ca2_10-1040.pdf,2011,unclassified,0,majority,0,0.0,0.0,0
 MINER,MINER,ca2_10-1040.pdf,2011,unclassified,0,majority,0,0.0,0.0,0
 CHIN,CHIN,ca2_10-1040.pdf,2011,unclassified,0,majority,0,0.0,0.0,0
 KEARSE,KEARSE,ca2_10-1136.pdf,2011,immigration,-1,majority,-1,0.75,0.771,0
 SACK,SACK,ca2_10-1136.pdf,2011,immigration,-1,majority,-1,0.75,0.771,0
 KATZMANN,KATZMANN,ca2_10-1136.pdf,2011,immigration,-1,majority,-1,0.75,0.771,0
-KEARSE,KEARSE,ca2_10-1144.pdf,2011,discrimination,-1,majority,-1,1.0,0.52,0
-MINER,MINER,ca2_10-1144.pdf,2011,discrimination,-1,majority,-1,1.0,0.52,0
-CHIN,CHIN,ca2_10-1144.pdf,2011,discrimination,-1,majority,-1,1.0,0.52,0
+KEARSE,KEARSE,ca2_10-1144.pdf,2011,discrimination,-1,majority,-1,1.0,0.693,0
+MINER,MINER,ca2_10-1144.pdf,2011,discrimination,-1,majority,-1,1.0,0.693,0
+CHIN,CHIN,ca2_10-1144.pdf,2011,discrimination,-1,majority,-1,1.0,0.693,0
 KATZMANN,23 24 KATZMANN,ca2_10-1199.pdf,2011,criminal,1,majority,1,0.6,0.571,0
 CHIN,CHIN,ca2_10-1199.pdf,2011,criminal,1,majority,1,0.6,0.571,0
 GLEESON,GLEESON,ca2_10-1199.pdf,2011,criminal,1,majority,1,0.6,0.571,0
@@ -955,9 +955,9 @@ GLEESON,GLEESON,ca2_10-1425.pdf,2011,discrimination,-1,dissent,1,1.0,0.771,1
 POOLER,POOLER,ca2_10-1490.pdf,2011,unclassified,0,majority,0,0.0,0.0,0
 HALL,HALL,ca2_10-1490.pdf,2011,unclassified,0,majority,0,0.0,0.0,0
 KRAVITZ,KRAVITZ1,ca2_10-1490.pdf,2011,unclassified,0,majority,0,0.0,0.0,0
-WINTER,WINTER,ca2_10-1526.pdf,2011,criminal,-1,dissent,1,0.6,0.457,1
-POOLER,POOLER,ca2_10-1526.pdf,2011,criminal,-1,majority,-1,0.6,0.457,1
-PARKER,B.D. PARKER,ca2_10-1526.pdf,2011,criminal,-1,majority,-1,0.6,0.457,1
+WINTER,WINTER,ca2_10-1526.pdf,2011,criminal,-1,dissent,1,0.6,0.8,1
+POOLER,POOLER,ca2_10-1526.pdf,2011,criminal,-1,majority,-1,0.6,0.8,1
+PARKER,B.D. PARKER,ca2_10-1526.pdf,2011,criminal,-1,majority,-1,0.6,0.8,1
 JACOBS,JACOBS,ca2_10-1535.pdf,2011,unclassified,0,majority,0,0.0,0.0,0
 LIVINGSTON,LIVINGSTON,ca2_10-1535.pdf,2011,unclassified,0,majority,0,0.0,0.0,0
 CIRCUIT,Circuit1,ca2_10-1535.pdf,2011,unclassified,0,majority,0,0.0,0.0,0
@@ -969,9 +969,9 @@ JACOBS,JACOBS,ca2_10-1581.pdf,2011,unclassified,0,majority,0,0.0,0.0,0
 CABRANES,CABRANES,ca2_10-1581.pdf,2011,unclassified,0,majority,0,0.0,0.0,0
 CIRCUIT,Circuit26,ca2_10-1581.pdf,2011,unclassified,0,majority,0,0.0,0.0,0
 KRAVITZ,KRAVITZ,ca2_10-1581.pdf,2011,unclassified,0,majority,0,0.0,0.0,0
-POOLER,POOLER,ca2_10-1590.pdf,2011,criminal,-1,majority,-1,0.6,0.343,0
-WESLEY,WESLEY,ca2_10-1590.pdf,2011,criminal,-1,majority,-1,0.6,0.343,0
-KOELTL,KOELTL,ca2_10-1590.pdf,2011,criminal,-1,majority,-1,0.6,0.343,0
+POOLER,POOLER,ca2_10-1590.pdf,2011,criminal,1,majority,1,0.6,0.343,0
+WESLEY,WESLEY,ca2_10-1590.pdf,2011,criminal,1,majority,1,0.6,0.343,0
+KOELTL,KOELTL,ca2_10-1590.pdf,2011,criminal,1,majority,1,0.6,0.343,0
 STRAUB,STRAUB,ca2_10-1616.pdf,2011,environment,0,majority,0,1.0,0.0,0
 SACK,SACK,ca2_10-1616.pdf,2011,environment,0,majority,0,1.0,0.0,0
 LYNCH,LYNCH,ca2_10-1616.pdf,2011,environment,0,majority,0,1.0,0.0,0
@@ -1041,9 +1041,9 @@ RAGGI,RAGGI,ca2_10-2378.pdf,2011,neutral:bankruptcy,0,majority,0,0.0,0.399999999
 JACOBS,JACOBS,ca2_10-2396.pdf,2011,immigration,-1,majority,-1,1.5,0.9,0
 LEVAL,LEVAL,ca2_10-2396.pdf,2011,immigration,-1,majority,-1,1.5,0.9,0
 KATZMANN,KATZMANN,ca2_10-2396.pdf,2011,immigration,-1,majority,-1,1.5,0.9,0
-NEWMAN,NEWMAN,ca2_10-2404.pdf,2011,consumer_tort,1,majority,1,1.0,0.343,0
-LEVAL,LEVAL,ca2_10-2404.pdf,2011,consumer_tort,1,majority,1,1.0,0.343,0
-POOLER,POOLER,ca2_10-2404.pdf,2011,consumer_tort,1,majority,1,1.0,0.343,0
+NEWMAN,NEWMAN,ca2_10-2404.pdf,2011,consumer_tort,-1,majority,-1,1.0,0.343,0
+LEVAL,LEVAL,ca2_10-2404.pdf,2011,consumer_tort,-1,majority,-1,1.0,0.343,0
+POOLER,POOLER,ca2_10-2404.pdf,2011,consumer_tort,-1,majority,-1,1.0,0.343,0
 WINTER,WINTER,ca2_10-2434.pdf,2011,immigration,0,majority,0,0.75,0.0,0
 MCLAUGHLIN,MCLAUGHLIN,ca2_10-2434.pdf,2011,immigration,0,majority,0,0.75,0.0,0
 CABRANES,CABRANES,ca2_10-2434.pdf,2011,immigration,0,majority,0,0.75,0.0,0
@@ -1168,15 +1168,15 @@ CALABRESI,30 GUIDO CALABRESI,ca2_10-797.pdf,2011,consumer_tort,0,majority,0,1.0,
 KEARSE,KEARSE,ca2_10-859.pdf,2011,police,0,majority,0,1.0,0.0,0
 SACK,SACK,ca2_10-859.pdf,2011,police,0,majority,0,1.0,0.0,0
 KATZMANN,KATZMANN,ca2_10-859.pdf,2011,police,0,majority,0,1.0,0.0,0
-CALABRESI,CALABRESI,ca2_10-878.pdf,2011,consumer_tort,-1,majority,-1,1.0,0.571,0
-WESLEY,WESLEY,ca2_10-878.pdf,2011,consumer_tort,-1,majority,-1,1.0,0.571,0
-LYNCH,LYNCH,ca2_10-878.pdf,2011,consumer_tort,-1,majority,-1,1.0,0.571,0
+CALABRESI,CALABRESI,ca2_10-878.pdf,2011,consumer_tort,1,majority,1,1.0,0.571,0
+WESLEY,WESLEY,ca2_10-878.pdf,2011,consumer_tort,1,majority,1,1.0,0.571,0
+LYNCH,LYNCH,ca2_10-878.pdf,2011,consumer_tort,1,majority,1,1.0,0.571,0
 CABRANES,Cabranes,ca2_10-90018.pdf,2011,labor,1,majority,1,0.5,0.22,0
 SACK,Sack,ca2_10-90018.pdf,2011,labor,1,majority,1,0.5,0.22,0
 WESLEY,Wesley,ca2_10-90018.pdf,2011,labor,1,majority,1,0.5,0.22,0
-POOLER,POOLER,ca2_10-945.pdf,2011,regulation,1,majority,1,1.0,0.257,0
-HALL,HALL,ca2_10-945.pdf,2011,regulation,1,majority,1,1.0,0.257,0
-COGAN,COGAN,ca2_10-945.pdf,2011,regulation,1,majority,1,1.0,0.257,0
+POOLER,POOLER,ca2_10-945.pdf,2011,regulation,1,majority,1,1.0,0.343,0
+HALL,HALL,ca2_10-945.pdf,2011,regulation,1,majority,1,1.0,0.343,0
+COGAN,COGAN,ca2_10-945.pdf,2011,regulation,1,majority,1,1.0,0.343,0
 NEWMAN,NEWMAN,ca2_11-1802.pdf,2011,property,1,majority,1,1.0,0.571,0
 LEVAL,LEVAL,ca2_11-1802.pdf,2011,property,1,majority,1,1.0,0.571,0
 POOLER,POOLER,ca2_11-1802.pdf,2011,property,1,majority,1,1.0,0.571,0
@@ -1236,9 +1236,9 @@ SULLIVAN,SULLIVAN,10-4029comp_opn.pdf,2012,discrimination,0,dissent_in_part,0,1.
 WESLEY,2 WESLEY,10-4290-cv_opn.pdf,2012,foia,0,majority,0,0.8,0.0,0
 CARNEY,CARNEY,10-4290-cv_opn.pdf,2012,foia,0,majority,0,0.8,0.0,0
 CEDARBAUM,CEDARBAUM,10-4290-cv_opn.pdf,2012,foia,0,majority,0,0.8,0.0,0
-MCLAUGHLIN,MCLAUGHLIN,10-4304comp_opn.pdf,2012,discrimination,1,majority,1,1.0,0.326,1
-POOLER,POOLER,10-4304comp_opn.pdf,2012,discrimination,1,dissent_in_part,0,1.0,0.326,1
-RAGGI,RAGGI,10-4304comp_opn.pdf,2012,discrimination,1,majority,1,1.0,0.326,1
+MCLAUGHLIN,MCLAUGHLIN,10-4304comp_opn.pdf,2012,discrimination,-1,majority,-1,1.0,0.326,1
+POOLER,POOLER,10-4304comp_opn.pdf,2012,discrimination,-1,dissent_in_part,0,1.0,0.326,1
+RAGGI,RAGGI,10-4304comp_opn.pdf,2012,discrimination,-1,majority,-1,1.0,0.326,1
 LIVINGSTON,LIVINGSTON,10-4501-cr_opn.pdf,2012,criminal,-1,majority,-1,0.6,0.6,0
 LYNCH,LYNCH,10-4501-cr_opn.pdf,2012,criminal,-1,majority,-1,0.6,0.6,0
 DRONEY,DRONEY,10-4501-cr_opn.pdf,2012,criminal,-1,majority,-1,0.6,0.6,0
@@ -1334,9 +1334,9 @@ PARKER,PARKER,ca2_10-2210.pdf,2012,criminal,-1,majority,-1,0.6,0.6,0
 LIVINGSTON,LIVINGSTON,ca2_10-2331.pdf,2012,criminal,-1,majority,-1,0.3,0.9,0
 LOHIER,LOHIER,ca2_10-2331.pdf,2012,criminal,-1,majority,-1,0.3,0.9,0
 CARNEY,CARNEY,ca2_10-2331.pdf,2012,criminal,-1,majority,-1,0.3,0.9,0
-CABRANES,CABRANES,ca2_10-235.pdf,2012,discrimination,-1,majority,-1,0.5,0.129,0
-PARKER,PARKER,ca2_10-235.pdf,2012,discrimination,-1,majority,-1,0.5,0.129,0
-KORMAN,KORMAN,ca2_10-235.pdf,2012,discrimination,-1,majority,-1,0.5,0.129,0
+CABRANES,CABRANES,ca2_10-235.pdf,2012,discrimination,-1,majority,-1,0.5,0.386,0
+PARKER,PARKER,ca2_10-235.pdf,2012,discrimination,-1,majority,-1,0.5,0.386,0
+KORMAN,KORMAN,ca2_10-235.pdf,2012,discrimination,-1,majority,-1,0.5,0.386,0
 KEARSE,KEARSE,ca2_10-2510.pdf,2012,criminal,-1,majority,-1,0.6,0.685,0
 MCLAUGHLIN,MCLAUGHLIN,ca2_10-2510.pdf,2012,criminal,-1,majority,-1,0.6,0.685,0
 CABRANES,CABRANES,ca2_10-2510.pdf,2012,criminal,-1,majority,-1,0.6,0.685,0
@@ -1533,8 +1533,8 @@ LOHIER,LOHIER,ca2_11-2517.pdf,2012,immigration,0,majority,0,0.75,0.0,0
 JACOBS,JACOBS,ca2_11-2546.pdf,2012,immigration,1,majority,1,1.5,0.9,0
 PARKER,B.D. PARKER,ca2_11-2546.pdf,2012,immigration,1,majority,1,1.5,0.9,0
 HALL,& HALL,ca2_11-2546.pdf,2012,immigration,1,majority,1,1.5,0.9,0
-JACOBS,JACOBS,ca2_11-2596.pdf,2012,unclassified,0,majority,0,0.0,0.0,0
-CARNEY,CALABRESI and26 CARNEY,ca2_11-2596.pdf,2012,unclassified,0,majority,0,0.0,0.0,0
+JACOBS,JACOBS,ca2_11-2596.pdf,2012,consumer_tort,1,majority,1,1.0,0.343,0
+CARNEY,CALABRESI and26 CARNEY,ca2_11-2596.pdf,2012,consumer_tort,1,majority,1,1.0,0.343,0
 WALKER,WALKER,ca2_11-2635.pdf,2012,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
 STRAUB,STRAUB,ca2_11-2635.pdf,2012,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
 LIVINGSTON,LIVINGSTON,ca2_11-2635.pdf,2012,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
@@ -1605,9 +1605,9 @@ CARNEY,CARNEY,ca2_11-4366.pdf,2012,discrimination,-1,majority,-1,1.0,0.343,0
 STRAUB,STRAUB,ca2_11-4430.pdf,2012,consumer_tort,0,majority,0,1.0,0.0,0
 POOLER,POOLER,ca2_11-4430.pdf,2012,consumer_tort,0,majority,0,1.0,0.0,0
 KORMAN,KORMAN,ca2_11-4430.pdf,2012,consumer_tort,0,majority,0,1.0,0.0,0
-WALKER,WALKER,ca2_11-4444.pdf,2012,consumer_tort,1,majority,1,1.0,0.343,0
-LIVINGSTON,LIVINGSTON,ca2_11-4444.pdf,2012,consumer_tort,1,majority,1,1.0,0.343,0
-DRONEY,DRONEY,ca2_11-4444.pdf,2012,consumer_tort,1,majority,1,1.0,0.343,0
+WALKER,WALKER,ca2_11-4444.pdf,2012,consumer_tort,0,majority,0,1.0,0.0,0
+LIVINGSTON,LIVINGSTON,ca2_11-4444.pdf,2012,consumer_tort,0,majority,0,1.0,0.0,0
+DRONEY,DRONEY,ca2_11-4444.pdf,2012,consumer_tort,0,majority,0,1.0,0.0,0
 LEVAL,LEVAL,ca2_11-445.pdf,2012,immigration,0,majority,0,0.75,0.0,0
 SACK,SACK,ca2_11-445.pdf,2012,immigration,0,majority,0,0.75,0.0,0
 HALL,HALL,ca2_11-445.pdf,2012,immigration,0,majority,0,0.75,0.0,0
@@ -1716,9 +1716,9 @@ HELLERSTEIN,HELLERSTEIN,10-4612cc_opn.pdf,2013,environment,-1,majority,-1,1.0,0.
 NEWMAN,NEWMAN,10-521._opn.pdf,2013,neutral:securities_antitrust,0,majority,0,0.0,0.2571428571428571,0
 CABRANES,CABRANES,10-521._opn.pdf,2013,neutral:securities_antitrust,0,majority,0,0.0,0.2571428571428571,0
 STRAUB,STRAUB,10-521._opn.pdf,2013,neutral:securities_antitrust,0,majority,0,0.0,0.2571428571428571,0
-SACK,SACK,11-2628comb_opn.pdf,2013,criminal,1,majority,1,0.6,0.8,0
-RAGGI,RAGGI,11-2628comb_opn.pdf,2013,criminal,1,majority,1,0.6,0.8,0
-LOHIER,LOHIER,11-2628comb_opn.pdf,2013,criminal,1,majority,1,0.6,0.8,0
+SACK,SACK,11-2628comb_opn.pdf,2013,criminal,-1,majority,-1,0.6,0.8,0
+RAGGI,RAGGI,11-2628comb_opn.pdf,2013,criminal,-1,majority,-1,0.6,0.8,0
+LOHIER,LOHIER,11-2628comb_opn.pdf,2013,criminal,-1,majority,-1,0.6,0.8,0
 JACOBS,JACOBS,11-2749_11-3217_opn.pdf,2013,immigration,0,majority,0,1.5,0.0,0
 SACK,SACK,11-2749_11-3217_opn.pdf,2013,immigration,0,majority,0,1.5,0.0,0
 RAKOFF,RAKOFF,11-2749_11-3217_opn.pdf,2013,immigration,0,majority,0,1.5,0.0,0
@@ -1775,9 +1775,9 @@ STRAUB,STRAUB,13-497comb_opn.pdf,2013,unclassified,0,majority,0,0.0,0.0,1
 SACK,SACK,ca2_09-2732.pdf,2013,criminal,-1,majority,-1,0.6,0.497,0
 RAGGI,RAGGI,ca2_09-2732.pdf,2013,criminal,-1,majority,-1,0.6,0.497,0
 EATON,EATON,ca2_09-2732.pdf,2013,criminal,-1,majority,-1,0.6,0.497,0
-CABRANES,CABRANES,ca2_09-2778.pdf,2013,immigration,1,majority,1,1.5,0.343,0
-HALL,HALL,ca2_09-2778.pdf,2013,immigration,1,majority,1,1.5,0.343,0
-LIVINGSTON,LIVINGSTON,ca2_09-2778.pdf,2013,immigration,1,majority,1,1.5,0.343,0
+CABRANES,CABRANES,ca2_09-2778.pdf,2013,immigration,-1,majority,-1,1.5,0.343,0
+HALL,HALL,ca2_09-2778.pdf,2013,immigration,-1,majority,-1,1.5,0.343,0
+LIVINGSTON,LIVINGSTON,ca2_09-2778.pdf,2013,immigration,-1,majority,-1,1.5,0.343,0
 JACOBS,JACOBS,ca2_09-5201.pdf,2013,police,-1,majority,-1,1.0,0.629,0
 LAUGHLIN,Mc LAUGHLIN,ca2_09-5201.pdf,2013,police,-1,majority,-1,1.0,0.629,0
 LEVAL,LEVAL,ca2_09-5201.pdf,2013,police,-1,majority,-1,1.0,0.629,0
@@ -1913,9 +1913,9 @@ HALL,HALL,ca2_11-351.pdf,2013,criminal,0,dissent,0,0.6,0.0,1
 LEVAL,LEVAL,ca2_11-3529.pdf,2013,consumer_tort,-1,majority,-1,1.0,0.343,0
 POOLER,POOLER,ca2_11-3529.pdf,2013,consumer_tort,-1,majority,-1,1.0,0.343,0
 RAGGI,RAGGI,ca2_11-3529.pdf,2013,consumer_tort,-1,majority,-1,1.0,0.343,0
-LEVAL,LEVAL,ca2_11-3620.pdf,2013,voting,-1,majority,-1,1.5,0.154,0
-CABRANES,CABRANES,ca2_11-3620.pdf,2013,voting,-1,majority,-1,1.5,0.154,0
-KATZMANN,KATZMANN,ca2_11-3620.pdf,2013,voting,-1,majority,-1,1.5,0.154,0
+LEVAL,LEVAL,ca2_11-3620.pdf,2013,voting,-1,majority,-1,1.5,0.206,0
+CABRANES,CABRANES,ca2_11-3620.pdf,2013,voting,-1,majority,-1,1.5,0.206,0
+KATZMANN,KATZMANN,ca2_11-3620.pdf,2013,voting,-1,majority,-1,1.5,0.206,0
 KEARSE,KEARSE,ca2_11-3670.pdf,2013,consumer_tort,0,majority,0,1.0,0.0,0
 WINTER,WINTER,ca2_11-3670.pdf,2013,consumer_tort,0,majority,0,1.0,0.0,0
 POOLER,POOLER,ca2_11-3670.pdf,2013,consumer_tort,0,majority,0,1.0,0.0,0
@@ -2029,9 +2029,9 @@ PRESKA,PRESKA,ca2_12-1032.pdf,2013,labor,1,majority,1,0.5,0.55,0
 CHIN,CHIN,ca2_12-1045.pdf,2013,unclassified,0,majority,0,0.0,0.0,0
 LOHIER,LOHIER,ca2_12-1045.pdf,2013,unclassified,0,majority,0,0.0,0.0,0
 DRONEY,DRONEY,ca2_12-1045.pdf,2013,unclassified,0,majority,0,0.0,0.0,0
-WALKER,WALKER,ca2_12-108.pdf,2013,police,1,majority,1,1.0,0.343,0
-CABRANES,CABRANES,ca2_12-108.pdf,2013,police,1,majority,1,1.0,0.343,0
-WESLEY,WESLEY,ca2_12-108.pdf,2013,police,1,majority,1,1.0,0.343,0
+WALKER,WALKER,ca2_12-108.pdf,2013,police,-1,majority,-1,1.0,0.343,0
+CABRANES,CABRANES,ca2_12-108.pdf,2013,police,-1,majority,-1,1.0,0.343,0
+WESLEY,WESLEY,ca2_12-108.pdf,2013,police,-1,majority,-1,1.0,0.343,0
 SACK,SACK,ca2_12-110.pdf,2013,benefits,0,majority,0,0.5,0.0,0
 HALL,HALL,ca2_12-110.pdf,2013,benefits,0,majority,0,0.5,0.0,0
 LIVINGSTON,LIVINGSTON,ca2_12-110.pdf,2013,benefits,0,majority,0,0.5,0.0,0
@@ -2110,9 +2110,9 @@ POOLER,POOLER,ca2_12-2313.pdf,2013,criminal,0,majority,0,0.3,0.0,0
 WINTER,WINTER,ca2_12-2319.pdf,2013,discrimination,-1,majority,-1,1.0,0.571,0
 CHIN,CHIN,ca2_12-2319.pdf,2013,discrimination,-1,majority,-1,1.0,0.571,0
 DRONEY,DRONEY,ca2_12-2319.pdf,2013,discrimination,-1,majority,-1,1.0,0.571,0
-PARKER,B.D. PARKER,ca2_12-2344.pdf,2013,consumer_tort,0,majority,0,1.0,0.0,0
-LOHIER,LOHIER,ca2_12-2344.pdf,2013,consumer_tort,0,majority,0,1.0,0.0,0
-CARNEY,CARNEY,ca2_12-2344.pdf,2013,consumer_tort,0,majority,0,1.0,0.0,0
+PARKER,B.D. PARKER,ca2_12-2344.pdf,2013,consumer_tort,-1,majority,-1,1.0,0.549,0
+LOHIER,LOHIER,ca2_12-2344.pdf,2013,consumer_tort,-1,majority,-1,1.0,0.549,0
+CARNEY,CARNEY,ca2_12-2344.pdf,2013,consumer_tort,-1,majority,-1,1.0,0.549,0
 LEVAL,LEVAL,ca2_12-2371.pdf,2013,neutral:family,0,majority,0,0.0,0.5428571428571429,0
 CABRANES,CABRANES,ca2_12-2371.pdf,2013,neutral:family,0,majority,0,0.0,0.5428571428571429,0
 SACK,SACK,ca2_12-2371.pdf,2013,neutral:family,0,majority,0,0.0,0.5428571428571429,0
@@ -2279,9 +2279,9 @@ KUNTZ,KUNTZ,ca2_13-612.pdf,2013,neutral:bankruptcy,0,majority,0,0.0,0.5714285714
 WINTER,WINTER,ca2_13-651.pdf,2013,speech,0,majority,0,0.5,0.42857142857142855,0
 WALKER,WALKER,ca2_13-651.pdf,2013,speech,0,majority,0,0.5,0.42857142857142855,0
 WESLEY,WESLEY,ca2_13-651.pdf,2013,speech,0,majority,0,0.5,0.42857142857142855,0
-POOLER,POOLER,ca2_13-801.pdf,2013,labor,1,majority,1,1.0,0.343,0
-CARNEY,CARNEY,ca2_13-801.pdf,2013,labor,1,majority,1,1.0,0.343,0
-KORMAN,KORMAN,ca2_13-801.pdf,2013,labor,1,majority,1,1.0,0.343,0
+POOLER,POOLER,ca2_13-801.pdf,2013,labor,-1,majority,-1,1.0,0.343,0
+CARNEY,CARNEY,ca2_13-801.pdf,2013,labor,-1,majority,-1,1.0,0.343,0
+KORMAN,KORMAN,ca2_13-801.pdf,2013,labor,-1,majority,-1,1.0,0.343,0
 CABRANES,CABRANES,07-3919_10-398_2_opn.pdf,2014,criminal,-1,majority,-1,0.6,0.792,1
 POOLER,POOLER,07-3919_10-398_2_opn.pdf,2014,criminal,-1,dissent_in_part,0,0.6,0.792,1
 RAGGI,RAGGI,07-3919_10-398_2_opn.pdf,2014,criminal,-1,majority,-1,0.6,0.792,1
@@ -2297,9 +2297,9 @@ DRONEY,DRONEY,11-4444_2_opn.pdf,2014,consumer_tort,0,majority,0,1.0,0.0,0
 CHIN,CHIN,12-1045o_opn.pdf,2014,unclassified,0,majority,0,0.0,0.0,0
 LOHIER,LOHIER,12-1045o_opn.pdf,2014,unclassified,0,majority,0,0.0,0.0,0
 DRONEY,DRONEY,12-1045o_opn.pdf,2014,unclassified,0,majority,0,0.0,0.0,0
-WINTER,WINTER,12-1470_2_opn.pdf,2014,consumer_tort,1,majority,1,1.0,0.257,0
-CHIN,CHIN,12-1470_2_opn.pdf,2014,consumer_tort,1,majority,1,1.0,0.257,0
-DRONEY,DRONEY,12-1470_2_opn.pdf,2014,consumer_tort,1,majority,1,1.0,0.257,0
+WINTER,WINTER,12-1470_2_opn.pdf,2014,consumer_tort,1,majority,1,1.0,0.343,0
+CHIN,CHIN,12-1470_2_opn.pdf,2014,consumer_tort,1,majority,1,1.0,0.343,0
+DRONEY,DRONEY,12-1470_2_opn.pdf,2014,consumer_tort,1,majority,1,1.0,0.343,0
 HALL,HALL,12-240comb_opn.pdf,2014,criminal,1,dissent_in_part,0,0.6,0.484,1
 CHIN,CHIN,12-240comb_opn.pdf,2014,criminal,1,majority,1,0.6,0.484,1
 RESTANI,RESTANI,12-240comb_opn.pdf,2014,criminal,1,majority,1,0.6,0.484,1
@@ -2426,9 +2426,9 @@ DRONEY,DRONEY,ca2_12-1173.pdf,2014,police,1,majority,1,1.0,0.56,0
 NEWMAN,NEWMAN,ca2_12-1221.pdf,2014,unclassified,0,majority,0,0.0,0.0,1
 WINTER,WINTER,ca2_12-1221.pdf,2014,unclassified,0,majority,0,0.0,0.0,1
 DRONEY,DRONEY,ca2_12-1221.pdf,2014,unclassified,0,dissent,0,0.0,0.0,1
-HALL,HALL,ca2_12-1264.pdf,2014,labor,1,majority,1,1.0,0.343,0
-LYNCH,LYNCH,ca2_12-1264.pdf,2014,labor,1,majority,1,1.0,0.343,0
-CARNEY,CARNEY,ca2_12-1264.pdf,2014,labor,1,majority,1,1.0,0.343,0
+HALL,HALL,ca2_12-1264.pdf,2014,labor,-1,majority,-1,1.0,0.343,0
+LYNCH,LYNCH,ca2_12-1264.pdf,2014,labor,-1,majority,-1,1.0,0.343,0
+CARNEY,CARNEY,ca2_12-1264.pdf,2014,labor,-1,majority,-1,1.0,0.343,0
 NEWMAN,NEWMAN,ca2_12-1293.pdf,2014,criminal,-1,majority,-1,0.6,0.607,0
 KEARSE,KEARSE,ca2_12-1293.pdf,2014,criminal,-1,majority,-1,0.6,0.607,0
 LIVINGSTON,LIVINGSTON,ca2_12-1293.pdf,2014,criminal,-1,majority,-1,0.6,0.607,0
@@ -2784,9 +2784,9 @@ CABRANES,JOSÉ A.26 CABRANES,ca2_13-2650.pdf,2014,neutral:tax,0,majority,0,0.0,0
 LEVAL,LEVAL,ca2_13-2657.pdf,2014,unclassified,0,majority,0,0.0,0.0,1
 STRAUB,STRAUB,ca2_13-2657.pdf,2014,unclassified,0,dissent,0,0.0,0.0,1
 RAGGI,RAGGI,ca2_13-2657.pdf,2014,unclassified,0,majority,0,0.0,0.0,1
-LEVAL,LEVAL,ca2_13-266.pdf,2014,labor,1,majority,1,0.5,0.343,0
-WESLEY,WESLEY,ca2_13-266.pdf,2014,labor,1,majority,1,0.5,0.343,0
-HALL,HALL,ca2_13-266.pdf,2014,labor,1,majority,1,0.5,0.343,0
+LEVAL,LEVAL,ca2_13-266.pdf,2014,labor,1,majority,1,0.5,0.457,0
+WESLEY,WESLEY,ca2_13-266.pdf,2014,labor,1,majority,1,0.5,0.457,0
+HALL,HALL,ca2_13-266.pdf,2014,labor,1,majority,1,0.5,0.457,0
 WALKER,WALKER,ca2_13-2699.pdf,2014,unclassified,0,majority,0,0.0,0.0,0
 POOLER,POOLER,ca2_13-2699.pdf,2014,unclassified,0,majority,0,0.0,0.0,0
 WESLEY,WESLEY,ca2_13-2699.pdf,2014,unclassified,0,majority,0,0.0,0.0,0
@@ -3009,9 +3009,9 @@ WESLEY,WESLEY,ca2_12-3231.pdf,2015,criminal,1,majority,1,0.6,0.514,0
 CALABRESI,CALABRESI,ca2_12-334.pdf,2015,criminal,1,majority,1,0.6,0.8,0
 SACK,SACK,ca2_12-334.pdf,2015,criminal,1,majority,1,0.6,0.8,0
 HALL,HALL,ca2_12-334.pdf,2015,criminal,1,majority,1,0.6,0.8,0
-PARKER,PARKER,ca2_12-3775.pdf,2015,discrimination,-1,majority,-1,0.5,0.6,0
-HALL,HALL,ca2_12-3775.pdf,2015,discrimination,-1,majority,-1,0.5,0.6,0
-MATSUMOTO,MATSUMOTO,ca2_12-3775.pdf,2015,discrimination,-1,majority,-1,0.5,0.6,0
+PARKER,PARKER,ca2_12-3775.pdf,2015,discrimination,1,majority,1,0.5,0.6,0
+HALL,HALL,ca2_12-3775.pdf,2015,discrimination,1,majority,1,0.5,0.6,0
+MATSUMOTO,MATSUMOTO,ca2_12-3775.pdf,2015,discrimination,1,majority,1,0.5,0.6,0
 LEVAL,LEVAL,ca2_12-4341.pdf,2015,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
 CALABRESI,CALABRESI,ca2_12-4341.pdf,2015,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
 LYNCH,LYNCH,ca2_12-4341.pdf,2015,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
@@ -3030,9 +3030,9 @@ CHIN,CHIN,ca2_13-1098.pdf,2015,unclassified,0,majority,0,0.0,0.0,0
 KEARSE,KEARSE,ca2_13-1117.pdf,2015,criminal,-1,majority,-1,0.6,0.598,0
 JACOBS,JACOBS,ca2_13-1117.pdf,2015,criminal,-1,majority,-1,0.6,0.598,0
 LYNCH,LYNCH,ca2_13-1117.pdf,2015,criminal,-1,majority,-1,0.6,0.598,0
-HALL,(On Submission): HALL,ca2_13-1230.pdf,2015,speech,-1,majority,-1,1.0,0.361,0
-LIVINGSTON,LIVINGSTON,ca2_13-1230.pdf,2015,speech,-1,majority,-1,1.0,0.361,0
-BRODIE,BRODIE,ca2_13-1230.pdf,2015,speech,-1,majority,-1,1.0,0.361,0
+HALL,(On Submission): HALL,ca2_13-1230.pdf,2015,speech,1,majority,1,1.0,0.591,0
+LIVINGSTON,LIVINGSTON,ca2_13-1230.pdf,2015,speech,1,majority,1,1.0,0.591,0
+BRODIE,BRODIE,ca2_13-1230.pdf,2015,speech,1,majority,1,1.0,0.591,0
 KEARSE,KEARSE,ca2_13-1388.pdf,2015,criminal,1,majority,1,0.6,0.672,0
 STRAUB,STRAUB,ca2_13-1388.pdf,2015,criminal,1,majority,1,0.6,0.672,0
 WESLEY,WESLEY,ca2_13-1388.pdf,2015,criminal,1,majority,1,0.6,0.672,0
@@ -3090,9 +3090,9 @@ WESLEY,WESLEY,ca2_13-3130.pdf,2015,police,-1,majority,-1,1.0,0.514,0
 WINTER,WINTER,ca2_13-3145.pdf,2015,unclassified,0,majority,0,0.0,0.0,0
 CHIN,CHIN,ca2_13-3145.pdf,2015,unclassified,0,majority,0,0.0,0.0,0
 OETKEN,OETKEN,ca2_13-3145.pdf,2015,unclassified,0,majority,0,0.0,0.0,0
-PARKER,PARKER,ca2_13-3164.pdf,2015,criminal,-1,majority,-1,0.6,0.68,0
-HALL,HALL,ca2_13-3164.pdf,2015,criminal,-1,majority,-1,0.6,0.68,0
-LIVINGSTON,LIVINGSTON,ca2_13-3164.pdf,2015,criminal,-1,majority,-1,0.6,0.68,0
+PARKER,PARKER,ca2_13-3164.pdf,2015,criminal,1,majority,1,0.6,0.68,0
+HALL,HALL,ca2_13-3164.pdf,2015,criminal,1,majority,1,0.6,0.68,0
+LIVINGSTON,LIVINGSTON,ca2_13-3164.pdf,2015,criminal,1,majority,1,0.6,0.68,0
 WINTER,WINTER,ca2_13-3289.pdf,2015,labor,-1,majority,-1,1.0,0.206,1
 LEVAL,LEVAL,ca2_13-3289.pdf,2015,labor,-1,dissent_in_part,0,1.0,0.206,1
 CHIN,CHIN,ca2_13-3289.pdf,2015,labor,-1,majority,-1,1.0,0.206,1
@@ -3140,9 +3140,9 @@ CARNEY,CARNEY,ca2_13-3903.pdf,2015,unclassified,0,majority,0,0.0,0.0,0
 WALKER,21 22 WALKER,ca2_13-3928.pdf,2015,unclassified,0,majority,0,0.0,0.0,0
 LYNCH,LYNCH,ca2_13-3928.pdf,2015,unclassified,0,majority,0,0.0,0.0,0
 LOHIER,LOHIER,ca2_13-3928.pdf,2015,unclassified,0,majority,0,0.0,0.0,0
-JACOBS,JACOBS,ca2_13-3963.pdf,2015,arbitration,1,majority,1,1.0,0.526,0
-SACK,SACK,ca2_13-3963.pdf,2015,arbitration,1,majority,1,1.0,0.526,0
-DRONEY,DRONEY,ca2_13-3963.pdf,2015,arbitration,1,majority,1,1.0,0.526,0
+JACOBS,JACOBS,ca2_13-3963.pdf,2015,arbitration,-1,majority,-1,1.0,0.526,0
+SACK,SACK,ca2_13-3963.pdf,2015,arbitration,-1,majority,-1,1.0,0.526,0
+DRONEY,DRONEY,ca2_13-3963.pdf,2015,arbitration,-1,majority,-1,1.0,0.526,0
 SACK,SACK,ca2_13-4066.pdf,2015,neutral:commercial,0,majority,0,0.0,0.42857142857142855,0
 LIVINGSTON,LIVINGSTON,ca2_13-4066.pdf,2015,neutral:commercial,0,majority,0,0.0,0.42857142857142855,0
 LOHIER,LOHIER,ca2_13-4066.pdf,2015,neutral:commercial,0,majority,0,0.0,0.42857142857142855,0
@@ -3179,9 +3179,9 @@ DRONEY,DRONEY,ca2_13-4526.pdf,2015,neutral:tax,0,majority,0,0.0,0.42857142857142
 JACOBS,JACOBS,ca2_13-4532.pdf,2015,consumer_tort,0,majority,0,1.0,0.0,0
 RAGGI,RAGGI,ca2_13-4532.pdf,2015,consumer_tort,0,majority,0,1.0,0.0,0
 LIVINGSTON,LIVINGSTON,ca2_13-4532.pdf,2015,consumer_tort,0,majority,0,1.0,0.0,0
-WESLEY,WESLEY,ca2_13-4533.pdf,2015,speech,1,majority,1,1.0,0.457,0
-LIVINGSTON,LIVINGSTON,ca2_13-4533.pdf,2015,speech,1,majority,1,1.0,0.457,0
-CARNEY,CARNEY,ca2_13-4533.pdf,2015,speech,1,majority,1,1.0,0.457,0
+WESLEY,WESLEY,ca2_13-4533.pdf,2015,speech,1,majority,1,1.0,0.314,0
+LIVINGSTON,LIVINGSTON,ca2_13-4533.pdf,2015,speech,1,majority,1,1.0,0.314,0
+CARNEY,CARNEY,ca2_13-4533.pdf,2015,speech,1,majority,1,1.0,0.314,0
 WESLEY,WESLEY,ca2_13-4537.pdf,2015,speech,1,majority,1,1.0,0.314,0
 LIVINGSTON,LIVINGSTON,ca2_13-4537.pdf,2015,speech,1,majority,1,1.0,0.314,0
 CARNEY,CARNEY,ca2_13-4537.pdf,2015,speech,1,majority,1,1.0,0.314,0
@@ -3359,9 +3359,9 @@ DRONEY,DRONEY,ca2_14-2154.pdf,2015,neutral:student_discipline,0,majority,0,0.0,0
 POOLER,POOLER,ca2_14-2240.pdf,2015,consumer_tort,-1,majority,-1,1.0,0.549,0
 SACK,SACK,ca2_14-2240.pdf,2015,consumer_tort,-1,majority,-1,1.0,0.549,0
 DRONEY,DRONEY,ca2_14-2240.pdf,2015,consumer_tort,-1,majority,-1,1.0,0.549,0
-JACOBS,JACOBS,ca2_14-2250.pdf,2015,consumer_tort,1,majority,1,1.0,0.343,0
-HALL,HALL,ca2_14-2250.pdf,2015,consumer_tort,1,majority,1,1.0,0.343,0
-LYNCH,LYNCH,ca2_14-2250.pdf,2015,consumer_tort,1,majority,1,1.0,0.343,0
+JACOBS,JACOBS,ca2_14-2250.pdf,2015,consumer_tort,-1,majority,-1,1.0,0.343,0
+HALL,HALL,ca2_14-2250.pdf,2015,consumer_tort,-1,majority,-1,1.0,0.343,0
+LYNCH,LYNCH,ca2_14-2250.pdf,2015,consumer_tort,-1,majority,-1,1.0,0.343,0
 KEARSE,KEARSE,ca2_14-2302.pdf,2015,criminal,-1,majority,-1,0.6,0.503,0
 PARKER,PARKER,ca2_14-2302.pdf,2015,criminal,-1,majority,-1,0.6,0.503,0
 WESLEY,WESLEY,ca2_14-2302.pdf,2015,criminal,-1,majority,-1,0.6,0.503,0
@@ -3371,9 +3371,9 @@ DRONEY,DRONEY,ca2_14-2318.pdf,2015,consumer_tort,-1,majority,-1,1.0,0.343,0
 KEARSE,KEARSE,ca2_14-2343.pdf,2015,immigration,0,majority,0,1.5,0.0,0
 PARKER,PARKER,ca2_14-2343.pdf,2015,immigration,0,majority,0,1.5,0.0,0
 WESLEY,WESLEY,ca2_14-2343.pdf,2015,immigration,0,majority,0,1.5,0.0,0
-HALL,HALL,ca2_14-2355.pdf,2015,criminal,-1,majority,-1,0.6,0.8,0
-LOHIER,LOHIER,ca2_14-2355.pdf,2015,criminal,-1,majority,-1,0.6,0.8,0
-REISS,REISS,ca2_14-2355.pdf,2015,criminal,-1,majority,-1,0.6,0.8,0
+HALL,HALL,ca2_14-2355.pdf,2015,criminal,-1,majority,-1,0.6,0.55,0
+LOHIER,LOHIER,ca2_14-2355.pdf,2015,criminal,-1,majority,-1,0.6,0.55,0
+REISS,REISS,ca2_14-2355.pdf,2015,criminal,-1,majority,-1,0.6,0.55,0
 KEARSE,KEARSE,ca2_14-2378.pdf,2015,criminal,-1,majority,-1,0.3,0.429,0
 PARKER,PARKER,ca2_14-2378.pdf,2015,criminal,-1,majority,-1,0.3,0.429,0
 WESLEY,WESLEY,ca2_14-2378.pdf,2015,criminal,-1,majority,-1,0.3,0.429,0
@@ -3482,9 +3482,9 @@ DRONEY,DRONEY,ca2_14-3845.pdf,2015,labor,1,majority,1,1.0,0.32,0
 WINTER,WINTER,ca2_14-3857.pdf,2015,prison,0,majority,0,1.0,0.0,0
 WALKER,WALKER,ca2_14-3857.pdf,2015,prison,0,majority,0,1.0,0.0,0
 JACOBS,JACOBS,ca2_14-3857.pdf,2015,prison,0,majority,0,1.0,0.0,0
-KEARSE,KEARSE,ca2_14-3987.pdf,2015,unclassified,0,majority,0,0.0,0.0,0
-WALKER,WALKER,ca2_14-3987.pdf,2015,unclassified,0,majority,0,0.0,0.0,0
-CABRANES,CABRANES,ca2_14-3987.pdf,2015,unclassified,0,majority,0,0.0,0.0,0
+KEARSE,KEARSE,ca2_14-3987.pdf,2015,discrimination,-1,majority,-1,1.0,0.343,0
+WALKER,WALKER,ca2_14-3987.pdf,2015,discrimination,-1,majority,-1,1.0,0.343,0
+CABRANES,CABRANES,ca2_14-3987.pdf,2015,discrimination,-1,majority,-1,1.0,0.343,0
 WESLEY,WESLEY,ca2_14-4101.pdf,2015,unclassified,0,majority,0,0.0,0.0,0
 HALL,HALL,ca2_14-4101.pdf,2015,unclassified,0,majority,0,0.0,0.0,0
 CHIN,CHIN,ca2_14-4101.pdf,2015,unclassified,0,majority,0,0.0,0.0,0
@@ -3741,9 +3741,9 @@ LIVINGSTON,LIVINGSTON,ca2_14-2853.pdf,2016,neutral:securities_antitrust,0,majori
 WINTER,WINTER,ca2_14-3106.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
 LEVAL,LEVAL,ca2_14-3106.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
 RAGGI,RAGGI,ca2_14-3106.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
-HALL,HALL,ca2_14-3123.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
-LIVINGSTON,LIVINGSTON,ca2_14-3123.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
-LOHIER,LOHIER,ca2_14-3123.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+HALL,HALL,ca2_14-3123.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
+LIVINGSTON,LIVINGSTON,ca2_14-3123.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
+LOHIER,LOHIER,ca2_14-3123.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
 JACOBS,JACOBS,ca2_14-3343.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
 LEVAL,LEVAL,ca2_14-3343.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
 CALABRESI,CALABRESI,ca2_14-3343.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
@@ -4148,9 +4148,9 @@ CARNEY,CARNEY,15-1164_opn_2.pdf,2017,neutral:trademark_copyright,0,majority,0,0.
 CABRANES,CABRANES,15-1682_15-1771_opn.pdf,2017,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
 POOLER,POOLER,15-1682_15-1771_opn.pdf,2017,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
 PARKER,PARKER,15-1682_15-1771_opn.pdf,2017,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
-JACOBS,JACOBS,15-3249_2_opn.pdf,2017,immigration,-1,majority,-1,1.5,0.343,0
-PARKER,PARKER,15-3249_2_opn.pdf,2017,immigration,-1,majority,-1,1.5,0.343,0
-LIVINGSTON,LIVINGSTON,15-3249_2_opn.pdf,2017,immigration,-1,majority,-1,1.5,0.343,0
+JACOBS,JACOBS,15-3249_2_opn.pdf,2017,immigration,1,majority,1,1.5,0.343,0
+PARKER,PARKER,15-3249_2_opn.pdf,2017,immigration,1,majority,1,1.5,0.343,0
+LIVINGSTON,LIVINGSTON,15-3249_2_opn.pdf,2017,immigration,1,majority,1,1.5,0.343,0
 CALABRESI,25 26 CALABRESI,16-1255_16-1259_16-1261_opn.pdf,2017,neutral:securities_antitrust,0,majority,0,0.0,0.42857142857142855,0
 CABRANES,CABRANES,16-1255_16-1259_16-1261_opn.pdf,2017,neutral:securities_antitrust,0,majority,0,0.0,0.42857142857142855,0
 LOHIER,LOHIER,16-1255_16-1259_16-1261_opn.pdf,2017,neutral:securities_antitrust,0,majority,0,0.0,0.42857142857142855,0
@@ -4262,9 +4262,9 @@ BERMAN,BERMAN,ca2_15-2516.pdf,2017,criminal,-1,majority,-1,0.6,0.8,0
 RAGGI,RAGGI,ca2_15-2570.pdf,2017,criminal,-1,majority,-1,0.6,0.8,0
 CHIN,CHIN,ca2_15-2570.pdf,2017,criminal,-1,majority,-1,0.6,0.8,0
 DRONEY,DRONEY,ca2_15-2570.pdf,2017,criminal,-1,majority,-1,0.6,0.8,0
-NEWMAN,NEWMAN,ca2_15-277.pdf,2017,discrimination,1,majority,1,1.0,0.343,0
-LYNCH,LYNCH,ca2_15-277.pdf,2017,discrimination,1,majority,1,1.0,0.343,0
-DRONEY,DRONEY,ca2_15-277.pdf,2017,discrimination,1,majority,1,1.0,0.343,0
+NEWMAN,NEWMAN,ca2_15-277.pdf,2017,discrimination,-1,majority,-1,1.0,0.343,0
+LYNCH,LYNCH,ca2_15-277.pdf,2017,discrimination,-1,majority,-1,1.0,0.343,0
+DRONEY,DRONEY,ca2_15-277.pdf,2017,discrimination,-1,majority,-1,1.0,0.343,0
 CALABRESI,CALABRESI,ca2_15-2825.pdf,2017,consumer_tort,1,majority,1,1.0,0.343,0
 POOLER,POOLER,ca2_15-2825.pdf,2017,consumer_tort,1,majority,1,1.0,0.343,0
 VILARDO,VILARDO,ca2_15-2825.pdf,2017,consumer_tort,1,majority,1,1.0,0.343,0
@@ -4277,9 +4277,9 @@ RESTANI,RESTANI,ca2_15-2914.pdf,2017,speech,1,majority,1,0.5,0.457,1
 WALKER,WALKER,ca2_15-3057.pdf,2017,consumer_tort,1,majority,1,1.0,0.343,0
 CABRANES,CABRANES,ca2_15-3057.pdf,2017,consumer_tort,1,majority,1,1.0,0.343,0
 LOHIER,LOHIER,ca2_15-3057.pdf,2017,consumer_tort,1,majority,1,1.0,0.343,0
-POOLER,POOLER,ca2_15-3105.pdf,2017,consumer_tort,1,majority,1,1.0,0.377,0
-PARKER,PARKER,ca2_15-3105.pdf,2017,consumer_tort,1,majority,1,1.0,0.377,0
-LIVINGSTON,LIVINGSTON,ca2_15-3105.pdf,2017,consumer_tort,1,majority,1,1.0,0.377,0
+POOLER,POOLER,ca2_15-3105.pdf,2017,consumer_tort,1,majority,1,1.0,0.503,0
+PARKER,PARKER,ca2_15-3105.pdf,2017,consumer_tort,1,majority,1,1.0,0.503,0
+LIVINGSTON,LIVINGSTON,ca2_15-3105.pdf,2017,consumer_tort,1,majority,1,1.0,0.503,0
 WALKER,WALKER,ca2_15-3134.pdf,2017,immigration,-1,majority,-1,1.5,0.9,0
 HALL,HALL,ca2_15-3134.pdf,2017,immigration,-1,majority,-1,1.5,0.9,0
 CHIN,CHIN,ca2_15-3134.pdf,2017,immigration,-1,majority,-1,1.5,0.9,0
@@ -4306,9 +4306,9 @@ PARKER,PARKER,ca2_15-3498.pdf,2017,criminal,1,majority,1,0.6,0.8,0
 WALKER,WALKER,ca2_15-3525.pdf,2017,police,-1,majority,-1,0.5,0.743,0
 CABRANES,CABRANES,ca2_15-3525.pdf,2017,police,-1,majority,-1,0.5,0.743,0
 BERMAN,BERMAN,ca2_15-3525.pdf,2017,police,-1,majority,-1,0.5,0.743,0
-KEARSE,KEARSE,ca2_15-3671.pdf,2017,police,-1,majority,-1,0.5,0.206,0
-JACOBS,JACOBS,ca2_15-3671.pdf,2017,police,-1,majority,-1,0.5,0.206,0
-LOHIER,LOHIER,ca2_15-3671.pdf,2017,police,-1,majority,-1,0.5,0.206,0
+KEARSE,KEARSE,ca2_15-3671.pdf,2017,police,1,majority,1,0.5,0.206,0
+JACOBS,JACOBS,ca2_15-3671.pdf,2017,police,1,majority,1,0.5,0.206,0
+LOHIER,LOHIER,ca2_15-3671.pdf,2017,police,1,majority,1,0.5,0.206,0
 KATZMANN,KATZMANN,ca2_15-3673.pdf,2017,prison,1,majority,1,1.0,0.583,0
 WESLEY,WESLEY,ca2_15-3673.pdf,2017,prison,1,majority,1,1.0,0.583,0
 HALL,HALL,ca2_15-3673.pdf,2017,prison,1,majority,1,1.0,0.583,0
@@ -4342,9 +4342,9 @@ POOLER,POOLER,ca2_15-4014.pdf,2017,criminal,-1,dissent,1,0.6,0.606,1
 KEARSE,KEARSE,ca2_15-4076.pdf,2017,discrimination,1,majority,1,1.0,0.643,0
 WESLEY,WESLEY,ca2_15-4076.pdf,2017,discrimination,1,majority,1,1.0,0.643,0
 DRONEY,DRONEY,ca2_15-4076.pdf,2017,discrimination,1,majority,1,1.0,0.643,0
-WALKER,WALKER,ca2_15-4124.pdf,2017,police,-1,majority,-1,1.0,0.514,1
-JACOBS,JACOBS,ca2_15-4124.pdf,2017,police,-1,majority,-1,1.0,0.514,1
-PARKER,PARKER,ca2_15-4124.pdf,2017,police,-1,dissent,1,1.0,0.514,1
+WALKER,WALKER,ca2_15-4124.pdf,2017,police,-1,majority,-1,1.0,0.8,1
+JACOBS,JACOBS,ca2_15-4124.pdf,2017,police,-1,majority,-1,1.0,0.8,1
+PARKER,PARKER,ca2_15-4124.pdf,2017,police,-1,dissent,1,1.0,0.8,1
 HALL,HALL,ca2_15-4185.pdf,2017,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
 LIVINGSTON,LIVINGSTON,ca2_15-4185.pdf,2017,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
 GARAUFIS,GARAUFIS,ca2_15-4185.pdf,2017,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
@@ -4593,12 +4593,12 @@ KORMAN,KORMAN,16-2262_16-2493_opn.pdf,2018,immigration,0,majority,0,0.75,0.0,0
 LYNCH,LYNCH,16-977_16-3549_opn.pdf,2018,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
 CARNEY,CARNEY,16-977_16-3549_opn.pdf,2018,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
 VITALIANO,VITALIANO,16-977_16-3549_opn.pdf,2018,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
-JACOBS,JACOBS,17-1137-cv_opn.pdf,2018,consumer_tort,1,majority,1,1.0,0.206,0
-RAGGI,RAGGI,17-1137-cv_opn.pdf,2018,consumer_tort,1,majority,1,1.0,0.206,0
-HALL,HALL,17-1137-cv_opn.pdf,2018,consumer_tort,1,majority,1,1.0,0.206,0
-HALL,HALL,17-1849_op.pdf,2018,labor,1,majority,1,1.0,0.8,0
-LYNCH,LYNCH,17-1849_op.pdf,2018,labor,1,majority,1,1.0,0.8,0
-KUNTZ,KUNTZ,17-1849_op.pdf,2018,labor,1,majority,1,1.0,0.8,0
+JACOBS,JACOBS,17-1137-cv_opn.pdf,2018,consumer_tort,-1,majority,-1,1.0,0.206,0
+RAGGI,RAGGI,17-1137-cv_opn.pdf,2018,consumer_tort,-1,majority,-1,1.0,0.206,0
+HALL,HALL,17-1137-cv_opn.pdf,2018,consumer_tort,-1,majority,-1,1.0,0.206,0
+HALL,HALL,17-1849_op.pdf,2018,labor,-1,majority,-1,1.0,0.8,0
+LYNCH,LYNCH,17-1849_op.pdf,2018,labor,-1,majority,-1,1.0,0.8,0
+KUNTZ,KUNTZ,17-1849_op.pdf,2018,labor,-1,majority,-1,1.0,0.8,0
 LEVAL,25 26 LEVAL,17-2011_op.pdf,2018,consumer_tort,0,majority,0,0.5,0.0,0
 SACK,SACK,17-2011_op.pdf,2018,consumer_tort,0,majority,0,0.5,0.0,0
 DRONEY,DRONEY,17-2011_op.pdf,2018,consumer_tort,0,majority,0,0.5,0.0,0
@@ -4614,9 +4614,9 @@ WESLEY,WESLEY,17-779amm_com_opn.pdf,2018,foia,-1,majority,-1,0.8,0.446,0
 KEARSE,KEARSE,17-922_17-931_opn.pdf,2018,neutral:maritime,0,majority,0,0.0,0.5714285714285714,0
 CABRANES,CABRANES,17-922_17-931_opn.pdf,2018,neutral:maritime,0,majority,0,0.0,0.5714285714285714,0
 LOHIER,LOHIER,17-922_17-931_opn.pdf,2018,neutral:maritime,0,majority,0,0.0,0.5714285714285714,0
-CABRANES,CABRANES,17-99a_opn.pdf,2018,consumer_tort,-1,majority,-1,1.0,0.607,0
-LIVINGSTON,LIVINGSTON,17-99a_opn.pdf,2018,consumer_tort,-1,majority,-1,1.0,0.607,0
-GOLDBERG,GOLDBERG,17-99a_opn.pdf,2018,consumer_tort,-1,majority,-1,1.0,0.607,0
+CABRANES,CABRANES,17-99a_opn.pdf,2018,consumer_tort,-1,majority,-1,1.0,0.78,0
+LIVINGSTON,LIVINGSTON,17-99a_opn.pdf,2018,consumer_tort,-1,majority,-1,1.0,0.78,0
+GOLDBERG,GOLDBERG,17-99a_opn.pdf,2018,consumer_tort,-1,majority,-1,1.0,0.78,0
 CALABRESI,CALABRESI,ca2_12-5086.pdf,2018,death_penalty,0,majority,0,1.5,0.0,0
 RAGGI,RAGGI,ca2_12-5086.pdf,2018,death_penalty,0,majority,0,1.5,0.0,0
 WESLEY,WESLEY,ca2_12-5086.pdf,2018,death_penalty,0,majority,0,1.5,0.0,0
@@ -4711,9 +4711,9 @@ CHIN,CHIN,ca2_16-2363.pdf,2018,consumer_tort,-1,majority,-1,1.0,0.686,0
 KEARSE,KEARSE,ca2_16-2394.pdf,2018,criminal,-1,majority,-1,0.6,0.629,0
 CABRANES,CABRANES,ca2_16-2394.pdf,2018,criminal,-1,majority,-1,0.6,0.629,0
 WESLEY,WESLEY,ca2_16-2394.pdf,2018,criminal,-1,majority,-1,0.6,0.629,0
-POOLER,POOLER,ca2_16-2496.pdf,2018,arbitration,-1,majority,-1,1.0,0.617,0
-DRONEY,DRONEY,ca2_16-2496.pdf,2018,arbitration,-1,majority,-1,1.0,0.617,0
-RAMOS,RAMOS,ca2_16-2496.pdf,2018,arbitration,-1,majority,-1,1.0,0.617,0
+POOLER,POOLER,ca2_16-2496.pdf,2018,arbitration,-1,majority,-1,1.0,0.658,0
+DRONEY,DRONEY,ca2_16-2496.pdf,2018,arbitration,-1,majority,-1,1.0,0.658,0
+RAMOS,RAMOS,ca2_16-2496.pdf,2018,arbitration,-1,majority,-1,1.0,0.658,0
 CABRANES,CABRANES,ca2_16-250.pdf,2018,consumer_tort,-1,majority,-1,1.0,0.109,0
 WESLEY,WESLEY,ca2_16-250.pdf,2018,consumer_tort,-1,majority,-1,1.0,0.109,0
 SESSIONS,SESSIONS,ca2_16-250.pdf,2018,consumer_tort,-1,majority,-1,1.0,0.109,0
@@ -4738,9 +4738,9 @@ LOHIER,LOHIER,ca2_16-2888.pdf,2018,police,0,majority,0,1.0,0.0,0
 LIVINGSTON,LIVINGSTON,ca2_16-2895.pdf,2018,criminal,-1,majority,-1,0.6,0.629,0
 CHIN,CHIN,ca2_16-2895.pdf,2018,criminal,-1,majority,-1,0.6,0.629,0
 KOELTL,KOELTL,ca2_16-2895.pdf,2018,criminal,-1,majority,-1,0.6,0.629,0
-JACOBS,JACOBS,ca2_16-2944.pdf,2018,unclassified,0,majority,0,0.0,0.0,0
-SACK,SACK,ca2_16-2944.pdf,2018,unclassified,0,majority,0,0.0,0.0,0
-PARKER,PARKER,ca2_16-2944.pdf,2018,unclassified,0,majority,0,0.0,0.0,0
+JACOBS,JACOBS,ca2_16-2944.pdf,2018,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
+SACK,SACK,ca2_16-2944.pdf,2018,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
+PARKER,PARKER,ca2_16-2944.pdf,2018,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
 PARKER,PARKER,ca2_16-2953.pdf,2018,neutral:tax,0,majority,0,0.0,0.42857142857142855,0
 RAGGI,RAGGI,ca2_16-2953.pdf,2018,neutral:tax,0,majority,0,0.0,0.42857142857142855,0
 LIVINGSTON,LIVINGSTON,ca2_16-2953.pdf,2018,neutral:tax,0,majority,0,0.0,0.42857142857142855,0
@@ -4864,9 +4864,9 @@ DRONEY,DRONEY,ca2_17-1017.pdf,2018,consumer_tort,0,majority,0,1.0,0.0,0
 KEARSE,KEARSE,ca2_17-1039.pdf,2018,police,1,majority,1,0.5,0.8,0
 CALABRESI,CALABRESI,ca2_17-1039.pdf,2018,police,1,majority,1,0.5,0.8,0
 LIVINGSTON,LIVINGSTON,ca2_17-1039.pdf,2018,police,1,majority,1,0.5,0.8,0
-JACOBS,JACOBS,ca2_17-1085.pdf,2018,consumer_tort,1,majority,1,1.0,0.52,0
-SACK,SACK,ca2_17-1085.pdf,2018,consumer_tort,1,majority,1,1.0,0.52,0
-PARKER,PARKER,ca2_17-1085.pdf,2018,consumer_tort,1,majority,1,1.0,0.52,0
+JACOBS,JACOBS,ca2_17-1085.pdf,2018,consumer_tort,1,majority,1,1.0,0.693,0
+SACK,SACK,ca2_17-1085.pdf,2018,consumer_tort,1,majority,1,1.0,0.693,0
+PARKER,PARKER,ca2_17-1085.pdf,2018,consumer_tort,1,majority,1,1.0,0.693,0
 JACOBS,JACOBS,ca2_17-1120.pdf,2018,police,-1,majority,-1,1.0,0.748,1
 HALL,HALL,ca2_17-1120.pdf,2018,police,-1,majority,-1,1.0,0.748,1
 DRONEY,DRONEY,ca2_17-1120.pdf,2018,police,-1,dissent_in_part,0,1.0,0.748,1
@@ -4940,9 +4940,9 @@ KUNTZ,KUNTZ,ca2_17-2373.pdf,2018,criminal,0,majority,0,0.6,0.0,0
 LIVINGSTON,LIVINGSTON,ca2_17-2438.pdf,2018,labor,-1,majority,-1,1.0,0.457,0
 CHIN,CHIN,ca2_17-2438.pdf,2018,labor,-1,majority,-1,1.0,0.457,0
 FAILLA,FAILLA,ca2_17-2438.pdf,2018,labor,-1,majority,-1,1.0,0.457,0
-POOLER,POOLER,ca2_17-2496.pdf,2018,consumer_tort,-1,majority,-1,1.0,0.154,0
-WESLEY,WESLEY,ca2_17-2496.pdf,2018,consumer_tort,-1,majority,-1,1.0,0.154,0
-CHIN,CHIN,ca2_17-2496.pdf,2018,consumer_tort,-1,majority,-1,1.0,0.154,0
+POOLER,POOLER,ca2_17-2496.pdf,2018,consumer_tort,0,majority,0,1.0,0.0,0
+WESLEY,WESLEY,ca2_17-2496.pdf,2018,consumer_tort,0,majority,0,1.0,0.0,0
+CHIN,CHIN,ca2_17-2496.pdf,2018,consumer_tort,0,majority,0,1.0,0.0,0
 PARKER,PARKER,ca2_17-2497.pdf,2018,labor,0,majority,0,1.0,0.0,0
 HALL,HALL,ca2_17-2497.pdf,2018,labor,0,majority,0,1.0,0.0,0
 LOHIER,LOHIER,ca2_17-2497.pdf,2018,labor,0,majority,0,1.0,0.0,0
@@ -5033,9 +5033,9 @@ VILARDO,VILARDO,ca2_17-757.pdf,2018,criminal,1,majority,1,0.6,0.571,0
 PARKER,Parker,ca2_17-759.pdf,2018,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,1
 WESLEY,Wesley,ca2_17-759.pdf,2018,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,1
 CHIN,Chin,ca2_17-759.pdf,2018,neutral:bankruptcy,0,dissent,0,0.0,0.5714285714285714,1
-KATZMANN,KATZMANN,ca2_17-76.pdf,2018,police,-1,majority,-1,1.0,0.672,0
-SACK,SACK,ca2_17-76.pdf,2018,police,-1,majority,-1,1.0,0.672,0
-HALL,HALL,ca2_17-76.pdf,2018,police,-1,majority,-1,1.0,0.672,0
+KATZMANN,KATZMANN,ca2_17-76.pdf,2018,police,-1,majority,-1,1.0,0.629,0
+SACK,SACK,ca2_17-76.pdf,2018,police,-1,majority,-1,1.0,0.629,0
+HALL,HALL,ca2_17-76.pdf,2018,police,-1,majority,-1,1.0,0.629,0
 RAGGI,RAGGI,ca2_17-78.pdf,2018,criminal,-1,majority,-1,0.6,0.55,0
 LIVINGSTON,LIVINGSTON,ca2_17-78.pdf,2018,criminal,-1,majority,-1,0.6,0.55,0
 LOHIER,LOHIER,ca2_17-78.pdf,2018,criminal,-1,majority,-1,0.6,0.55,0
@@ -5142,9 +5142,9 @@ SESSIONS,SESSIONS,ca2_15-3728.pdf,2019,immigration,0,majority,0,1.5,0.0,0
 KATZMANN,KATZMANN,ca2_16-1604.pdf,2019,criminal,-1,majority,-1,0.6,0.8,0
 WALKER,WALKER,ca2_16-1604.pdf,2019,criminal,-1,majority,-1,0.6,0.8,0
 POOLER,POOLER,ca2_16-1604.pdf,2019,criminal,-1,majority,-1,0.6,0.8,0
-LEVAL,LEVAL,ca2_16-2019.pdf,2019,arbitration,1,majority,1,1.0,0.571,0
-HALL,HALL,ca2_16-2019.pdf,2019,arbitration,1,majority,1,1.0,0.571,0
-CHIN,CHIN,ca2_16-2019.pdf,2019,arbitration,1,majority,1,1.0,0.571,0
+LEVAL,LEVAL,ca2_16-2019.pdf,2019,arbitration,-1,majority,-1,1.0,0.571,0
+HALL,HALL,ca2_16-2019.pdf,2019,arbitration,-1,majority,-1,1.0,0.571,0
+CHIN,CHIN,ca2_16-2019.pdf,2019,arbitration,-1,majority,-1,1.0,0.571,0
 PARKER,Parker,ca2_16-2585.pdf,2019,immigration,1,majority,1,1.5,0.141,0
 LIVINGSTON,Livingston,ca2_16-2585.pdf,2019,immigration,1,majority,1,1.5,0.141,0
 CHIN,Chin,ca2_16-2585.pdf,2019,immigration,1,majority,1,1.5,0.141,0
@@ -5455,9 +5455,9 @@ PARK,PARK,ca2_18-1267.pdf,2019,criminal,-1,majority,-1,0.6,0.8,0
 SACK,SACK,ca2_18-1298.pdf,2019,police,-1,majority,-1,1.0,0.643,0
 HALL,HALL,ca2_18-1298.pdf,2019,police,-1,majority,-1,1.0,0.643,0
 DRONEY,DRONEY,ca2_18-1298.pdf,2019,police,-1,majority,-1,1.0,0.643,0
-SACK,SACK,ca2_18-1304.pdf,2019,criminal,1,majority,1,0.3,0.629,0
-PARKER,PARKER,ca2_18-1304.pdf,2019,criminal,1,majority,1,0.3,0.629,0
-CHIN,CHIN,ca2_18-1304.pdf,2019,criminal,1,majority,1,0.3,0.629,0
+SACK,SACK,ca2_18-1304.pdf,2019,criminal,-1,majority,-1,0.3,0.629,0
+PARKER,PARKER,ca2_18-1304.pdf,2019,criminal,-1,majority,-1,0.3,0.629,0
+CHIN,CHIN,ca2_18-1304.pdf,2019,criminal,-1,majority,-1,0.3,0.629,0
 JACOBS,JACOBS,ca2_18-1375.pdf,2019,prison,1,majority,1,0.5,0.206,0
 LEVAL,LEVAL,ca2_18-1375.pdf,2019,prison,1,majority,1,0.5,0.206,0
 FURMAN,; FURMAN,ca2_18-1375.pdf,2019,prison,1,majority,1,0.5,0.206,0
@@ -5756,9 +5756,9 @@ BIANCO,BIANCO,ca2_17-3903.pdf,2020,immigration,1,majority,1,1.5,0.8,0
 WESLEY,WESLEY,ca2_17-3930.pdf,2020,criminal,0,majority,0,0.6,0.0,0
 CHIN,CHIN,ca2_17-3930.pdf,2020,criminal,0,majority,0,0.6,0.0,0
 SULLIVAN,SULLIVAN,ca2_17-3930.pdf,2020,criminal,0,majority,0,0.6,0.0,0
-KEARSE,KEARSE,ca2_17-3942.pdf,2020,consumer_tort,-1,majority,-1,1.0,0.471,0
-POOLER,POOLER,ca2_17-3942.pdf,2020,consumer_tort,-1,majority,-1,1.0,0.471,0
-CARNEY,CARNEY,ca2_17-3942.pdf,2020,consumer_tort,-1,majority,-1,1.0,0.471,0
+KEARSE,KEARSE,ca2_17-3942.pdf,2020,consumer_tort,1,majority,1,1.0,0.629,0
+POOLER,POOLER,ca2_17-3942.pdf,2020,consumer_tort,1,majority,1,1.0,0.629,0
+CARNEY,CARNEY,ca2_17-3942.pdf,2020,consumer_tort,1,majority,1,1.0,0.629,0
 POOLER,28 29 POOLER,ca2_17-572.pdf,2020,neutral:commercial,0,majority,0,0.0,0.2571428571428571,0
 LOHIER,LOHIER,ca2_17-572.pdf,2020,neutral:commercial,0,majority,0,0.0,0.2571428571428571,0
 CARNEY,CARNEY,ca2_17-572.pdf,2020,neutral:commercial,0,majority,0,0.0,0.2571428571428571,0
@@ -5858,9 +5858,9 @@ NARDINI,NARDINI,ca2_18-2755.pdf,2020,immigration,-1,majority,-1,1.5,0.736,0
 CALABRESI,25 26 CALABRESI,ca2_18-2814.pdf,2020,foia,-1,majority,-1,0.8,0.617,0
 LOHIER,LOHIER,ca2_18-2814.pdf,2020,foia,-1,majority,-1,0.8,0.617,0
 PARK,PARK,ca2_18-2814.pdf,2020,foia,-1,majority,-1,0.8,0.617,0
-CABRANES,CABRANES,ca2_18-2816.pdf,2020,police,-1,majority,-1,1.0,0.434,0
-SACK,SACK,ca2_18-2816.pdf,2020,police,-1,majority,-1,1.0,0.434,0
-LOHIER,LOHIER,ca2_18-2816.pdf,2020,police,-1,majority,-1,1.0,0.434,0
+CABRANES,CABRANES,ca2_18-2816.pdf,2020,police,-1,majority,-1,1.0,0.389,0
+SACK,SACK,ca2_18-2816.pdf,2020,police,-1,majority,-1,1.0,0.389,0
+LOHIER,LOHIER,ca2_18-2816.pdf,2020,police,-1,majority,-1,1.0,0.389,0
 WALKER,WALKER,ca2_18-2819.pdf,2020,foia,-1,majority,-1,0.8,0.771,0
 LOHIER,LOHIER,ca2_18-2819.pdf,2020,foia,-1,majority,-1,0.8,0.771,0
 CARNEY,CARNEY,ca2_18-2819.pdf,2020,foia,-1,majority,-1,0.8,0.771,0
@@ -5876,9 +5876,9 @@ PARK,PARK,ca2_18-2929.pdf,2020,unclassified,0,majority,0,0.0,0.0,0
 LEVAL,PIERRE N. LEVAL,ca2_18-2970.pdf,2020,criminal,-1,majority,-1,0.6,0.8,0
 LIVINGSTON,DEBRA ANN LIVINGSTON,ca2_18-2970.pdf,2020,criminal,-1,majority,-1,0.6,0.8,0
 BIANCO,JOSEPH F. BIANCO,ca2_18-2970.pdf,2020,criminal,-1,majority,-1,0.6,0.8,0
-LEVAL,LEVAL,ca2_18-3050.pdf,2020,prison,-1,majority,-1,1.0,0.42,0
-HALL,HALL,ca2_18-3050.pdf,2020,prison,-1,majority,-1,1.0,0.42,0
-LYNCH,LYNCH,ca2_18-3050.pdf,2020,prison,-1,majority,-1,1.0,0.42,0
+LEVAL,LEVAL,ca2_18-3050.pdf,2020,prison,-1,majority,-1,1.0,0.56,0
+HALL,HALL,ca2_18-3050.pdf,2020,prison,-1,majority,-1,1.0,0.56,0
+LYNCH,LYNCH,ca2_18-3050.pdf,2020,prison,-1,majority,-1,1.0,0.56,0
 CABRANES,CABRANES,ca2_18-3065.pdf,2020,unclassified,0,majority,0,0.0,0.0,0
 RAGGI,RAGGI,ca2_18-3065.pdf,2020,unclassified,0,majority,0,0.0,0.0,0
 KORMAN,KORMAN,ca2_18-3065.pdf,2020,unclassified,0,majority,0,0.0,0.0,0
@@ -5930,9 +5930,9 @@ PARK,PARK,ca2_18-3479.pdf,2020,criminal,-1,majority,-1,0.3,0.726,0
 WINTER,WINTER,ca2_18-3485.pdf,2020,neutral:securities_antitrust,0,majority,0,0.0,0.42857142857142855,0
 POOLER,POOLER,ca2_18-3485.pdf,2020,neutral:securities_antitrust,0,majority,0,0.0,0.42857142857142855,0
 SULLIVAN,SULLIVAN,ca2_18-3485.pdf,2020,neutral:securities_antitrust,0,majority,0,0.0,0.42857142857142855,0
-WINTER,WINTER,ca2_18-3533.pdf,2020,religion,1,majority,1,0.75,0.24,0
-HALL,HALL,ca2_18-3533.pdf,2020,religion,1,majority,1,0.75,0.24,0
-SULLIVAN,SULLIVAN,ca2_18-3533.pdf,2020,religion,1,majority,1,0.75,0.24,0
+WINTER,WINTER,ca2_18-3533.pdf,2020,religion,1,majority,1,0.75,0.32,0
+HALL,HALL,ca2_18-3533.pdf,2020,religion,1,majority,1,0.75,0.32,0
+SULLIVAN,SULLIVAN,ca2_18-3533.pdf,2020,religion,1,majority,1,0.75,0.32,0
 SACK,SACK,ca2_18-3561.pdf,2020,criminal,0,majority,0,0.6,0.0,0
 CHIN,CHIN,ca2_18-3561.pdf,2020,criminal,0,majority,0,0.6,0.0,0
 BIANCO,BIANCO,ca2_18-3561.pdf,2020,criminal,0,majority,0,0.6,0.0,0
@@ -5960,9 +5960,9 @@ NATHAN,NATHAN,ca2_18-3727.pdf,2020,criminal,-1,majority,-1,0.6,0.746,0
 SACK,26 SACK,ca2_18-3735.pdf,2020,criminal,0,majority,0,0.6,0.0,0
 PARKER,PARKER,ca2_18-3735.pdf,2020,criminal,0,majority,0,0.6,0.0,0
 CHIN,CHIN,ca2_18-3735.pdf,2020,criminal,0,majority,0,0.6,0.0,0
-CABRANES,CABRANES,ca2_18-3775.pdf,2020,police,-1,majority,-1,1.0,0.425,0
-BIANCO,BIANCO,ca2_18-3775.pdf,2020,police,-1,majority,-1,1.0,0.425,0
-REISS,REISS,ca2_18-3775.pdf,2020,police,-1,majority,-1,1.0,0.425,0
+CABRANES,CABRANES,ca2_18-3775.pdf,2020,police,1,majority,1,1.0,0.9,0
+BIANCO,BIANCO,ca2_18-3775.pdf,2020,police,1,majority,1,1.0,0.9,0
+REISS,REISS,ca2_18-3775.pdf,2020,police,1,majority,1,1.0,0.9,0
 KATZMANN,KATZMANN,ca2_18-3782.pdf,2020,criminal,1,majority,1,0.6,0.6,0
 HALL,HALL,ca2_18-3782.pdf,2020,criminal,1,majority,1,0.6,0.6,0
 LYNCH,LYNCH,ca2_18-3782.pdf,2020,criminal,1,majority,1,0.6,0.6,0
@@ -5978,9 +5978,9 @@ MENASHI,MENASHI,ca2_18-511.pdf,2020,criminal,-1,majority,-1,0.6,0.8,0
 KEARSE,KEARSE,ca2_18-616.pdf,2020,criminal,0,majority,0,0.6,0.0,0
 WALKER,WALKER,ca2_18-616.pdf,2020,criminal,0,majority,0,0.6,0.0,0
 LIVINGSTON,LIVINGSTON,ca2_18-616.pdf,2020,criminal,0,majority,0,0.6,0.0,0
-WINTER,WINTER,ca2_18-671.pdf,2020,neutral:maritime,0,majority,0,0.0,0.5714285714285714,0
-POOLER,POOLER,ca2_18-671.pdf,2020,neutral:maritime,0,majority,0,0.0,0.5714285714285714,0
-RAGGI,RAGGI,ca2_18-671.pdf,2020,neutral:maritime,0,majority,0,0.0,0.5714285714285714,0
+WINTER,WINTER,ca2_18-671.pdf,2020,neutral:maritime,0,majority,0,0.0,0.3428571428571428,0
+POOLER,POOLER,ca2_18-671.pdf,2020,neutral:maritime,0,majority,0,0.0,0.3428571428571428,0
+RAGGI,RAGGI,ca2_18-671.pdf,2020,neutral:maritime,0,majority,0,0.0,0.3428571428571428,0
 LEVAL,18 19 LEVAL,ca2_18-739.pdf,2020,religion,1,majority,1,1.5,0.72,0
 LOHIER,LOHIER,ca2_18-739.pdf,2020,religion,1,majority,1,1.5,0.72,0
 PARK,PARK,ca2_18-739.pdf,2020,religion,1,majority,1,1.5,0.72,0
@@ -6023,9 +6023,9 @@ MENASHI,MENASHI,ca2_19-1169.pdf,2020,speech,0,majority,0,1.0,0.5714285714285714,
 SACK,SACK,ca2_19-118.pdf,2020,neutral:maritime,0,majority,0,0.0,0.5714285714285714,0
 PARKER,PARKER,ca2_19-118.pdf,2020,neutral:maritime,0,majority,0,0.0,0.5714285714285714,0
 CHIN,CHIN,ca2_19-118.pdf,2020,neutral:maritime,0,majority,0,0.0,0.5714285714285714,0
-LIVINGSTON,LIVINGSTON,ca2_19-127.pdf,2020,discrimination,1,majority,1,1.0,0.343,0
-PARK,PARK,ca2_19-127.pdf,2020,discrimination,1,majority,1,1.0,0.343,0
-UNDERHILL,UNDERHILL,ca2_19-127.pdf,2020,discrimination,1,majority,1,1.0,0.343,0
+LIVINGSTON,LIVINGSTON,ca2_19-127.pdf,2020,discrimination,-1,majority,-1,1.0,0.343,0
+PARK,PARK,ca2_19-127.pdf,2020,discrimination,-1,majority,-1,1.0,0.343,0
+UNDERHILL,UNDERHILL,ca2_19-127.pdf,2020,discrimination,-1,majority,-1,1.0,0.343,0
 CALABRESI,CALABRESI,ca2_19-1300.pdf,2020,consumer_tort,-1,majority,-1,1.0,0.672,0
 WESLEY,WESLEY,ca2_19-1300.pdf,2020,consumer_tort,-1,majority,-1,1.0,0.672,0
 SULLIVAN,SULLIVAN,ca2_19-1300.pdf,2020,consumer_tort,-1,majority,-1,1.0,0.672,0
@@ -6216,12 +6216,12 @@ PARK,PARK,ca2_19-609.pdf,2020,consumer_tort,-1,majority,-1,0.5,0.457,0
 JACOBS,JACOBS,ca2_19-640.pdf,2020,criminal,-1,majority,-1,0.6,0.6,0
 CALABRESI,CALABRESI,ca2_19-640.pdf,2020,criminal,-1,majority,-1,0.6,0.6,0
 CHIN,CHIN,ca2_19-640.pdf,2020,criminal,-1,majority,-1,0.6,0.6,0
-WINTER,WINTER,ca2_19-644.pdf,2020,discrimination,1,majority,1,0.5,0.429,0
-WESLEY,WESLEY,ca2_19-644.pdf,2020,discrimination,1,majority,1,0.5,0.429,0
-SULLIVAN,SULLIVAN,ca2_19-644.pdf,2020,discrimination,1,majority,1,0.5,0.429,0
-WINTER,WINTER,ca2_19-648.pdf,2020,arbitration,1,majority,1,1.0,0.457,0
-WESLEY,WESLEY,ca2_19-648.pdf,2020,arbitration,1,majority,1,1.0,0.457,0
-SULLIVAN,SULLIVAN,ca2_19-648.pdf,2020,arbitration,1,majority,1,1.0,0.457,0
+WINTER,WINTER,ca2_19-644.pdf,2020,discrimination,1,majority,1,0.5,0.571,0
+WESLEY,WESLEY,ca2_19-644.pdf,2020,discrimination,1,majority,1,0.5,0.571,0
+SULLIVAN,SULLIVAN,ca2_19-644.pdf,2020,discrimination,1,majority,1,0.5,0.571,0
+WINTER,WINTER,ca2_19-648.pdf,2020,arbitration,-1,majority,-1,1.0,0.457,0
+WESLEY,WESLEY,ca2_19-648.pdf,2020,arbitration,-1,majority,-1,1.0,0.457,0
+SULLIVAN,SULLIVAN,ca2_19-648.pdf,2020,arbitration,-1,majority,-1,1.0,0.457,0
 HALL,20 21 HALL,ca2_19-649.pdf,2020,criminal,0,majority,0,0.3,0.0,0
 LOHIER,LOHIER,ca2_19-649.pdf,2020,criminal,0,majority,0,0.3,0.0,0
 PARK,PARK,ca2_19-649.pdf,2020,criminal,0,majority,0,0.3,0.0,0
@@ -6305,9 +6305,9 @@ CARNEY,CARNEY,19-1241_19-4335_opn.pdf,2021,consumer_tort,1,majority,1,1.0,0.154,
 CHIN,CHIN,19-1649_opn_2.pdf,2021,unclassified,0,majority,0,0.0,0.0,0
 SULLIVAN,SULLIVAN,19-1649_opn_2.pdf,2021,unclassified,0,majority,0,0.0,0.0,0
 NARDINI,NARDINI,19-1649_opn_2.pdf,2021,unclassified,0,majority,0,0.0,0.0,0
-LIVINGSTON,LIVINGSTON,19-2418_19-2443_opn.pdf,2021,police,1,majority,1,1.0,0.106,0
-WALKER,WALKER,19-2418_19-2443_opn.pdf,2021,police,1,majority,1,1.0,0.106,0
-JACOBS,JACOBS,19-2418_19-2443_opn.pdf,2021,police,1,majority,1,1.0,0.106,0
+LIVINGSTON,LIVINGSTON,19-2418_19-2443_opn.pdf,2021,police,1,majority,1,1.0,0.424,0
+WALKER,WALKER,19-2418_19-2443_opn.pdf,2021,police,1,majority,1,1.0,0.424,0
+JACOBS,JACOBS,19-2418_19-2443_opn.pdf,2021,police,1,majority,1,1.0,0.424,0
 RAGGI,RAGGI,19-3409_19-449_opn.pdf,2021,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
 CHIN,CHIN,19-3409_19-449_opn.pdf,2021,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
 RAGGI,RAGGI,19-3457_19-3481_opn.pdf,2021,unclassified,0,majority,0,0.0,0.0,0
@@ -6401,9 +6401,9 @@ SULLIVAN,SULLIVAN,ca2_19-1031.pdf,2021,neutral:commercial,0,majority,0,0.0,0.428
 POOLER,POOLER,ca2_19-1054.pdf,2021,criminal,1,majority,1,0.6,0.9,0
 WESLEY,WESLEY,ca2_19-1054.pdf,2021,criminal,1,majority,1,0.6,0.9,0
 CARNEY,CARNEY,ca2_19-1054.pdf,2021,criminal,1,majority,1,0.6,0.9,0
-RAGGI,RAGGI,ca2_19-1076.pdf,2021,property,1,majority,1,0.5,0.129,0
-SULLIVAN,SULLIVAN,ca2_19-1076.pdf,2021,property,1,majority,1,0.5,0.129,0
-NARDINI,NARDINI,ca2_19-1076.pdf,2021,property,1,majority,1,0.5,0.129,0
+RAGGI,RAGGI,ca2_19-1076.pdf,2021,property,1,majority,1,0.5,0.386,0
+SULLIVAN,SULLIVAN,ca2_19-1076.pdf,2021,property,1,majority,1,0.5,0.386,0
+NARDINI,NARDINI,ca2_19-1076.pdf,2021,property,1,majority,1,0.5,0.386,0
 CALABRESI,CALABRESI,ca2_19-1279.pdf,2021,neutral:commercial,0,majority,0,0.0,0.42857142857142855,0
 MENASHI,MENASHI,ca2_19-1279.pdf,2021,neutral:commercial,0,majority,0,0.0,0.42857142857142855,0
 COTE,COTE,ca2_19-1279.pdf,2021,neutral:commercial,0,majority,0,0.0,0.42857142857142855,0
@@ -6489,9 +6489,9 @@ MENASHI,MENASHI,ca2_19-3550.pdf,2021,neutral:commercial,0,majority,0,0.0,0.42857
 RAGGI,RAGGI,ca2_19-3623.pdf,2021,unclassified,0,majority,0,0.0,0.0,0
 SULLIVAN,SULLIVAN,ca2_19-3623.pdf,2021,unclassified,0,majority,0,0.0,0.0,0
 NARDINI,NARDINI,ca2_19-3623.pdf,2021,unclassified,0,majority,0,0.0,0.0,0
-LIVINGSTON,LIVINGSTON,ca2_19-3782.pdf,2021,labor,-1,majority,-1,0.5,0.24,0
-KEARSE,; KEARSE,ca2_19-3782.pdf,2021,labor,-1,majority,-1,0.5,0.24,0
-WESLEY,WESLEY,ca2_19-3782.pdf,2021,labor,-1,majority,-1,0.5,0.24,0
+LIVINGSTON,LIVINGSTON,ca2_19-3782.pdf,2021,labor,-1,majority,-1,0.5,0.32,0
+KEARSE,; KEARSE,ca2_19-3782.pdf,2021,labor,-1,majority,-1,0.5,0.32,0
+WESLEY,WESLEY,ca2_19-3782.pdf,2021,labor,-1,majority,-1,0.5,0.32,0
 JACOBS,JACOBS,ca2_19-3841.pdf,2021,criminal,-1,majority,-1,0.6,0.629,0
 POOLER,POOLER,ca2_19-3841.pdf,2021,criminal,-1,majority,-1,0.6,0.629,0
 BIANCO,BIANCO,ca2_19-3841.pdf,2021,criminal,-1,majority,-1,0.6,0.629,0
@@ -6588,9 +6588,9 @@ CRONAN,CRONAN,ca2_20-1081.pdf,2021,discrimination,1,majority,1,0.5,0.571,0
 CALABRESI,CALABRESI,ca2_20-111.pdf,2021,labor,-1,dissent,1,1.0,0.32,1
 MENASHI,MENASHI,ca2_20-111.pdf,2021,labor,-1,majority,-1,1.0,0.32,1
 COTE,COTE,ca2_20-111.pdf,2021,labor,-1,majority,-1,1.0,0.32,1
-LIVINGSTON,LIVINGSTON,ca2_20-1134.pdf,2021,consumer_tort,1,majority,1,1.0,0.8,0
-CABRANES,CABRANES,ca2_20-1134.pdf,2021,consumer_tort,1,majority,1,1.0,0.8,0
-LYNCH,LYNCH,ca2_20-1134.pdf,2021,consumer_tort,1,majority,1,1.0,0.8,0
+LIVINGSTON,LIVINGSTON,ca2_20-1134.pdf,2021,consumer_tort,-1,majority,-1,1.0,0.8,0
+CABRANES,CABRANES,ca2_20-1134.pdf,2021,consumer_tort,-1,majority,-1,1.0,0.8,0
+LYNCH,LYNCH,ca2_20-1134.pdf,2021,consumer_tort,-1,majority,-1,1.0,0.8,0
 CABRANES,CABRANES,ca2_20-1141.pdf,2021,unclassified,0,majority,0,0.0,0.0,0
 PARK,PARK,ca2_20-1141.pdf,2021,unclassified,0,majority,0,0.0,0.0,0
 NARDINI,NARDINI,ca2_20-1141.pdf,2021,unclassified,0,majority,0,0.0,0.0,0
@@ -6630,9 +6630,9 @@ MENASHI,MENASHI,ca2_20-1476.pdf,2021,neutral:commercial,0,majority,0,0.0,0.42857
 CALABRESI,CALABRESI,ca2_20-1502.pdf,2021,criminal,0,majority,0,0.6,0.0,0
 RAGGI,RAGGI,ca2_20-1502.pdf,2021,criminal,0,majority,0,0.6,0.0,0
 MENASHI,MENASHI,ca2_20-1502.pdf,2021,criminal,0,majority,0,0.6,0.0,0
-LEVAL,LEVAL,ca2_20-1508.pdf,2021,affirmative_action,1,majority,1,0.75,0.557,0
-CABRANES,CABRANES,ca2_20-1508.pdf,2021,affirmative_action,1,majority,1,0.75,0.557,0
-MENASHI,MENASHI,ca2_20-1508.pdf,2021,affirmative_action,1,majority,1,0.75,0.557,0
+LEVAL,LEVAL,ca2_20-1508.pdf,2021,affirmative_action,1,majority,1,0.75,0.743,0
+CABRANES,CABRANES,ca2_20-1508.pdf,2021,affirmative_action,1,majority,1,0.75,0.743,0
+MENASHI,MENASHI,ca2_20-1508.pdf,2021,affirmative_action,1,majority,1,0.75,0.743,0
 LEVAL,36 37 LEVAL,ca2_20-1517.pdf,2021,consumer_tort,1,majority,1,1.0,0.154,0
 SACK,SACK,ca2_20-1517.pdf,2021,consumer_tort,1,majority,1,1.0,0.154,0
 PARK,PARK,ca2_20-1517.pdf,2021,consumer_tort,1,majority,1,1.0,0.154,0
@@ -6655,9 +6655,9 @@ MENASHI,MENASHI,ca2_20-1796.pdf,2021,criminal,1,majority,1,0.6,0.756,0
 KEARSE,KEARSE,ca2_20-1807.pdf,2021,labor,0,majority,0,0.5,0.0,0
 LYNCH,LYNCH,ca2_20-1807.pdf,2021,labor,0,majority,0,0.5,0.0,0
 SULLIVAN,SULLIVAN,ca2_20-1807.pdf,2021,labor,0,majority,0,0.5,0.0,0
-WALKER,WALKER,ca2_20-1955.pdf,2021,labor,1,majority,1,1.0,0.349,0
-CABRANES,CABRANES,ca2_20-1955.pdf,2021,labor,1,majority,1,1.0,0.349,0
-WESLEY,WESLEY,ca2_20-1955.pdf,2021,labor,1,majority,1,1.0,0.349,0
+WALKER,WALKER,ca2_20-1955.pdf,2021,labor,-1,majority,-1,1.0,0.74,0
+CABRANES,CABRANES,ca2_20-1955.pdf,2021,labor,-1,majority,-1,1.0,0.74,0
+WESLEY,WESLEY,ca2_20-1955.pdf,2021,labor,-1,majority,-1,1.0,0.74,0
 CABRANES,CABRANES,ca2_20-1998.pdf,2021,labor,-1,majority,-1,0.5,0.386,0
 LYNCH,LYNCH,ca2_20-1998.pdf,2021,labor,-1,majority,-1,0.5,0.386,0
 MARRERO,MARRERO,ca2_20-1998.pdf,2021,labor,-1,majority,-1,0.5,0.386,0
@@ -6743,18 +6743,18 @@ LOHIER,LOHIER,ca2_20-3698.pdf,2021,prison,0,majority,0,1.0,0.0,0
 POOLER,POOLER,ca2_20-3785.pdf,2021,discrimination,-1,majority,-1,0.5,0.206,0
 MENASHI,MENASHI,ca2_20-3785.pdf,2021,discrimination,-1,majority,-1,0.5,0.206,0
 VYSKOCIL,VYSKOCIL,ca2_20-3785.pdf,2021,discrimination,-1,majority,-1,0.5,0.206,0
-LEVAL,LEVAL,ca2_20-4012.pdf,2021,labor,-1,majority,-1,1.0,0.257,0
-CABRANES,CABRANES,ca2_20-4012.pdf,2021,labor,-1,majority,-1,1.0,0.257,0
-PARK,PARK,ca2_20-4012.pdf,2021,labor,-1,majority,-1,1.0,0.257,0
+LEVAL,LEVAL,ca2_20-4012.pdf,2021,labor,-1,majority,-1,1.0,0.343,0
+CABRANES,CABRANES,ca2_20-4012.pdf,2021,labor,-1,majority,-1,1.0,0.343,0
+PARK,PARK,ca2_20-4012.pdf,2021,labor,-1,majority,-1,1.0,0.343,0
 NEWMAN,NEWMAN,ca2_20-4211.pdf,2021,labor,-1,majority,-1,1.0,0.707,0
 CABRANES,CABRANES,ca2_20-4211.pdf,2021,labor,-1,majority,-1,1.0,0.707,0
 PARKER,PARKER,ca2_20-4211.pdf,2021,labor,-1,majority,-1,1.0,0.707,0
 PARKER,PARKER,ca2_20-422.pdf,2021,foia,-1,majority,-1,0.8,0.8,1
 LOHIER,LOHIER,ca2_20-422.pdf,2021,foia,-1,dissent_in_part,0,0.8,0.8,1
 MENASHI,MENASHI,ca2_20-422.pdf,2021,foia,-1,majority,-1,0.8,0.8,1
-CABRANES,CABRANES,ca2_20-4238.pdf,2021,benefits,-1,majority,-1,1.0,0.32,1
-RAGGI,RAGGI,ca2_20-4238.pdf,2021,benefits,-1,majority,-1,1.0,0.32,1
-CARNEY,CARNEY,ca2_20-4238.pdf,2021,benefits,-1,dissent_in_part,0,1.0,0.32,1
+CABRANES,CABRANES,ca2_20-4238.pdf,2021,benefits,1,majority,1,1.0,0.32,1
+RAGGI,RAGGI,ca2_20-4238.pdf,2021,benefits,1,majority,1,1.0,0.32,1
+CARNEY,CARNEY,ca2_20-4238.pdf,2021,benefits,1,dissent_in_part,0,1.0,0.32,1
 WALKER,WALKER,ca2_20-4293.pdf,2021,unclassified,0,majority,0,0.0,0.0,0
 CALABRESI,CALABRESI,ca2_20-4293.pdf,2021,unclassified,0,majority,0,0.0,0.0,0
 LOHIER,LOHIER,ca2_20-4293.pdf,2021,unclassified,0,majority,0,0.0,0.0,0
@@ -6767,9 +6767,9 @@ CARNEY,CARNEY,ca2_20-575.pdf,2021,unclassified,0,majority,0,0.0,0.0,0
 NEWMAN,22 23 NEWMAN,ca2_20-602.pdf,2021,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
 PARK,PARK,ca2_20-602.pdf,2021,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
 MENASHI,MENASHI,ca2_20-602.pdf,2021,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
-LIVINGSTON,LIVINGSTON,ca2_20-603.pdf,2021,consumer_tort,1,majority,1,1.0,0.154,0
-WESLEY,WESLEY,ca2_20-603.pdf,2021,consumer_tort,1,majority,1,1.0,0.154,0
-CARNEY,CARNEY,ca2_20-603.pdf,2021,consumer_tort,1,majority,1,1.0,0.154,0
+LIVINGSTON,LIVINGSTON,ca2_20-603.pdf,2021,consumer_tort,-1,majority,-1,1.0,0.206,0
+WESLEY,WESLEY,ca2_20-603.pdf,2021,consumer_tort,-1,majority,-1,1.0,0.206,0
+CARNEY,CARNEY,ca2_20-603.pdf,2021,consumer_tort,-1,majority,-1,1.0,0.206,0
 POOLER,POOLER,ca2_20-616.pdf,2021,lgbtq,1,majority,1,2.0,0.457,0
 WESLEY,WESLEY,ca2_20-616.pdf,2021,lgbtq,1,majority,1,2.0,0.457,0
 CARNEY,CARNEY,ca2_20-616.pdf,2021,lgbtq,1,majority,1,2.0,0.457,0
@@ -6806,9 +6806,9 @@ MENASHI,MENASHI,ca2_21-87.pdf,2021,religion,1,majority,1,1.5,0.26,0
 CABRANES,CABRANES,ca2_21-982.pdf,2021,unclassified,0,majority,0,0.0,0.0,0
 PARKER,PARKER,ca2_21-982.pdf,2021,unclassified,0,majority,0,0.0,0.0,0
 LEE,LEE,ca2_21-982.pdf,2021,unclassified,0,majority,0,0.0,0.0,0
-KEARSE,KEARSE,18-2811_complete_opn_2.pdf,2022,benefits,0,majority,0,1.0,0.0,1
-WALKER,WALKER,18-2811_complete_opn_2.pdf,2022,benefits,0,majority,0,1.0,0.0,1
-SULLIVAN,SULLIVAN,18-2811_complete_opn_2.pdf,2022,benefits,0,dissent,0,1.0,0.0,1
+KEARSE,KEARSE,18-2811_complete_opn_2.pdf,2022,criminal,0,majority,0,0.6,0.0,1
+WALKER,WALKER,18-2811_complete_opn_2.pdf,2022,criminal,0,majority,0,0.6,0.0,1
+SULLIVAN,SULLIVAN,18-2811_complete_opn_2.pdf,2022,criminal,0,dissent,0,0.6,0.0,1
 LIVINGSTON,LIVINGSTON,18-3023_opn_2.pdf,2022,neutral:commercial,0,majority,0,0.0,0.42857142857142855,0
 PARKER,PARKER,18-3023_opn_2.pdf,2022,neutral:commercial,0,majority,0,0.0,0.42857142857142855,0
 NARDINI,NARDINI,18-3023_opn_2.pdf,2022,neutral:commercial,0,majority,0,0.0,0.42857142857142855,0
@@ -6818,8 +6818,8 @@ KORMAN,KORMAN,18-3074_opn_2.pdf,2022,criminal,0,majority,0,0.6,0.0,0
 LIVINGSTON,LIVINGSTON,19-1698_complete_opn...pdf,2022,unclassified,0,dissent,0,0.0,0.0,1
 WALKER,WALKER,19-1698_complete_opn...pdf,2022,unclassified,0,majority,0,0.0,0.0,1
 JACOBS,JACOBS,19-1698_complete_opn...pdf,2022,unclassified,0,majority,0,0.0,0.0,1
-CALABRESI,CALABRESI,19-4111_complete_opn_2.pdf,2022,immigration,-1,majority,-1,1.5,0.9,0
-SULLIVAN,SULLIVAN,19-4111_complete_opn_2.pdf,2022,immigration,-1,majority,-1,1.5,0.9,0
+CALABRESI,CALABRESI,19-4111_complete_opn_2.pdf,2022,immigration,-1,majority,-1,1.5,0.802,0
+SULLIVAN,SULLIVAN,19-4111_complete_opn_2.pdf,2022,immigration,-1,majority,-1,1.5,0.802,0
 WALKER,WALKER,20-118_20-850_opn2.pdf,2022,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
 SACK,SACK,20-118_20-850_opn2.pdf,2022,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
 SULLIVAN,SULLIVAN,20-118_20-850_opn2.pdf,2022,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
@@ -6884,9 +6884,9 @@ CARNEY,CARNEY,ca2_19-3353.pdf,2022,property,-1,majority,-1,0.5,0.343,0
 KEARSE,KEARSE,ca2_19-3470.pdf,2022,immigration,-1,majority,-1,1.5,0.831,0
 WALKER,WALKER,ca2_19-3470.pdf,2022,immigration,-1,majority,-1,1.5,0.831,0
 SULLIVAN,SULLIVAN,ca2_19-3470.pdf,2022,immigration,-1,majority,-1,1.5,0.831,0
-WALKER,WALKER,ca2_19-3575.pdf,2022,religion,1,majority,1,1.5,0.071,0
-SACK,SACK,ca2_19-3575.pdf,2022,religion,1,majority,1,1.5,0.071,0
-CARNEY,CARNEY,ca2_19-3575.pdf,2022,religion,1,majority,1,1.5,0.071,0
+WALKER,WALKER,ca2_19-3575.pdf,2022,religion,1,majority,1,1.5,0.637,0
+SACK,SACK,ca2_19-3575.pdf,2022,religion,1,majority,1,1.5,0.637,0
+CARNEY,CARNEY,ca2_19-3575.pdf,2022,religion,1,majority,1,1.5,0.637,0
 KEARSE,KEARSE,ca2_19-3806.pdf,2022,criminal,0,majority,0,0.3,0.0,0
 CABRANES,CABRANES,ca2_19-3806.pdf,2022,criminal,0,majority,0,0.3,0.0,0
 POOLER,POOLER,ca2_19-3806.pdf,2022,criminal,0,majority,0,0.3,0.0,0
@@ -6937,9 +6937,9 @@ PARK,PARK,ca2_20-1552.pdf,2022,discrimination,-1,majority,-1,0.5,0.343,0
 WALKER,WALKER,ca2_20-1642.pdf,2022,benefits,1,majority,1,0.5,0.32,0
 CALABRESI,CALABRESI,ca2_20-1642.pdf,2022,benefits,1,majority,1,0.5,0.32,0
 CABRANES,CABRANES,ca2_20-1642.pdf,2022,benefits,1,majority,1,0.5,0.32,0
-JACOBS,JACOBS,ca2_20-1681.pdf,2022,arbitration,-1,majority,-1,1.0,0.658,1
-POOLER,POOLER,ca2_20-1681.pdf,2022,arbitration,-1,dissent,1,1.0,0.658,1
-GUJARATI,GUJARATI,ca2_20-1681.pdf,2022,arbitration,-1,majority,-1,1.0,0.658,1
+JACOBS,JACOBS,ca2_20-1681.pdf,2022,arbitration,1,majority,1,1.0,0.658,1
+POOLER,POOLER,ca2_20-1681.pdf,2022,arbitration,1,dissent,-1,1.0,0.658,1
+GUJARATI,GUJARATI,ca2_20-1681.pdf,2022,arbitration,1,majority,1,1.0,0.658,1
 PARKER,PARKER,ca2_20-1683.pdf,2022,regulation,-1,majority,-1,1.0,0.571,0
 MENASHI,MENASHI,ca2_20-1683.pdf,2022,regulation,-1,majority,-1,1.0,0.571,0
 LYNCH,LYNCH,ca2_20-1685.pdf,2022,criminal,1,majority,1,0.3,0.9,0
@@ -7049,9 +7049,9 @@ MENASHI,MENASHI,ca2_20-3594.pdf,2022,criminal,1,majority,1,0.6,0.263,0
 POOLER,POOLER,ca2_20-3626.pdf,2022,consumer_tort,0,majority,0,0.5,0.0,0
 PARK,PARK,ca2_20-3626.pdf,2022,consumer_tort,0,majority,0,0.5,0.0,0
 LEE,LEE,ca2_20-3626.pdf,2022,consumer_tort,0,majority,0,0.5,0.0,0
-CARNEY,CARNEY,ca2_20-3632.pdf,2022,discrimination,1,majority,1,1.0,0.386,0
-SULLIVAN,SULLIVAN,ca2_20-3632.pdf,2022,discrimination,1,majority,1,1.0,0.386,0
-MENASHI,MENASHI,ca2_20-3632.pdf,2022,discrimination,1,majority,1,1.0,0.386,0
+CARNEY,CARNEY,ca2_20-3632.pdf,2022,discrimination,-1,majority,-1,1.0,0.182,0
+SULLIVAN,SULLIVAN,ca2_20-3632.pdf,2022,discrimination,-1,majority,-1,1.0,0.182,0
+MENASHI,MENASHI,ca2_20-3632.pdf,2022,discrimination,-1,majority,-1,1.0,0.182,0
 JACOBS,JACOBS,ca2_20-3663.pdf,2022,unclassified,0,majority,0,0.0,0.0,1
 MENASHI,MENASHI,ca2_20-3663.pdf,2022,unclassified,0,majority,0,0.0,0.0,1
 KAPLAN,KAPLAN,ca2_20-3663.pdf,2022,unclassified,0,dissent,0,0.0,0.0,1
@@ -7061,30 +7061,30 @@ MENASHI,MENASHI,ca2_20-3716.pdf,2022,consumer_tort,-1,majority,-1,1.0,0.206,0
 CALABRESI,CALABRESI,ca2_20-3760.pdf,2022,benefits,1,majority,1,1.0,0.514,0
 POOLER,POOLER,ca2_20-3760.pdf,2022,benefits,1,majority,1,1.0,0.514,0
 PARKER,PARKER,ca2_20-3760.pdf,2022,benefits,1,majority,1,1.0,0.514,0
-SACK,32 33 SACK,ca2_20-3765.pdf,2022,consumer_tort,1,majority,1,1.0,0.206,0
-LOHIER,LOHIER,ca2_20-3765.pdf,2022,consumer_tort,1,majority,1,1.0,0.206,0
-NARDINI,NARDINI,ca2_20-3765.pdf,2022,consumer_tort,1,majority,1,1.0,0.206,0
+SACK,32 33 SACK,ca2_20-3765.pdf,2022,lgbtq,1,majority,1,2.0,0.32,0
+LOHIER,LOHIER,ca2_20-3765.pdf,2022,lgbtq,1,majority,1,2.0,0.32,0
+NARDINI,NARDINI,ca2_20-3765.pdf,2022,lgbtq,1,majority,1,2.0,0.32,0
 CARNEY,CARNEY,ca2_20-378.pdf,2022,labor,1,dissent_in_part,0,1.0,0.233,1
 NARDINI,NARDINI,ca2_20-378.pdf,2022,labor,1,majority,1,1.0,0.233,1
 LIMAN,LIMAN,ca2_20-378.pdf,2022,labor,1,majority,1,1.0,0.233,1
 SACK,SACK,ca2_20-3798.pdf,2022,criminal,1,majority,1,0.6,0.377,1
 BIANCO,BIANCO,ca2_20-3798.pdf,2022,criminal,1,majority,1,0.6,0.377,1
 UNDERHILL,UNDERHILL,ca2_20-3798.pdf,2022,criminal,1,dissent,-1,0.6,0.377,1
-JACOBS,JACOBS,ca2_20-3816.pdf,2022,unclassified,0,majority,0,0.0,0.0,0
-WESLEY,WESLEY,ca2_20-3816.pdf,2022,unclassified,0,majority,0,0.0,0.0,0
-MENASHI,MENASHI,ca2_20-3816.pdf,2022,unclassified,0,majority,0,0.0,0.0,0
-CALABRESI,CALABRESI,ca2_20-3835.pdf,2022,criminal,-1,majority,-1,0.6,0.8,0
-CHIN,CHIN,ca2_20-3835.pdf,2022,criminal,-1,majority,-1,0.6,0.8,0
-NARDINI,NARDINI,ca2_20-3835.pdf,2022,criminal,-1,majority,-1,0.6,0.8,0
+JACOBS,JACOBS,ca2_20-3816.pdf,2022,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
+WESLEY,WESLEY,ca2_20-3816.pdf,2022,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
+MENASHI,MENASHI,ca2_20-3816.pdf,2022,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
+CALABRESI,CALABRESI,ca2_20-3835.pdf,2022,criminal,1,majority,1,0.6,0.8,0
+CHIN,CHIN,ca2_20-3835.pdf,2022,criminal,1,majority,1,0.6,0.8,0
+NARDINI,NARDINI,ca2_20-3835.pdf,2022,criminal,1,majority,1,0.6,0.8,0
 LIVINGSTON,LIVINGSTON,ca2_20-3836.pdf,2022,immigration,0,majority,0,1.5,0.0,0
 CABRANES,CABRANES,ca2_20-3836.pdf,2022,immigration,0,majority,0,1.5,0.0,0
 LOHIER,LOHIER,ca2_20-3836.pdf,2022,immigration,0,majority,0,1.5,0.0,0
-JACOBS,JACOBS,ca2_20-3837.pdf,2022,foia,1,majority,1,0.8,0.52,0
-RAGGI,RAGGI,ca2_20-3837.pdf,2022,foia,1,majority,1,0.8,0.52,0
-NARDINI,NARDINI,ca2_20-3837.pdf,2022,foia,1,majority,1,0.8,0.52,0
-POOLER,POOLER,ca2_20-3853.pdf,2022,benefits,-1,majority,-1,1.0,0.28,0
-SACK,SACK,ca2_20-3853.pdf,2022,benefits,-1,majority,-1,1.0,0.28,0
-NARDINI,NARDINI,ca2_20-3853.pdf,2022,benefits,-1,majority,-1,1.0,0.28,0
+JACOBS,JACOBS,ca2_20-3837.pdf,2022,foia,-1,majority,-1,0.8,0.693,0
+RAGGI,RAGGI,ca2_20-3837.pdf,2022,foia,-1,majority,-1,0.8,0.693,0
+NARDINI,NARDINI,ca2_20-3837.pdf,2022,foia,-1,majority,-1,0.8,0.693,0
+POOLER,POOLER,ca2_20-3853.pdf,2022,benefits,1,majority,1,1.0,0.17,0
+SACK,SACK,ca2_20-3853.pdf,2022,benefits,1,majority,1,1.0,0.17,0
+NARDINI,NARDINI,ca2_20-3853.pdf,2022,benefits,1,majority,1,1.0,0.17,0
 LEVAL,LEVAL,ca2_20-3858.pdf,2022,unclassified,0,majority,0,0.0,0.0,0
 LOHIER,LOHIER,ca2_20-3858.pdf,2022,unclassified,0,majority,0,0.0,0.0,0
 ROBINSON,ROBINSON,ca2_20-3858.pdf,2022,unclassified,0,majority,0,0.0,0.0,0
@@ -7378,9 +7378,9 @@ MENASHI,MENASHI,ca2_16-6.pdf,2023,criminal,0,majority,0,0.6,0.0,0
 JACOBS,JACOBS,ca2_18-2975.pdf,2023,criminal,-1,dissent,1,0.6,0.571,1
 BIANCO,BIANCO,ca2_18-2975.pdf,2023,criminal,-1,majority,-1,0.6,0.571,1
 MENASHI,MENASHI,ca2_18-2975.pdf,2023,criminal,-1,majority,-1,0.6,0.571,1
-CALABRESI,28 29 CALABRESI,ca2_19-2822.pdf,2023,neutral:securities_antitrust,0,majority,0,0.0,0.42857142857142855,0
-LYNCH,LYNCH,ca2_19-2822.pdf,2023,neutral:securities_antitrust,0,majority,0,0.0,0.42857142857142855,0
-LOHIER,LOHIER,ca2_19-2822.pdf,2023,neutral:securities_antitrust,0,majority,0,0.0,0.42857142857142855,0
+CALABRESI,28 29 CALABRESI,ca2_19-2822.pdf,2023,criminal,0,majority,0,0.3,0.0,0
+LYNCH,LYNCH,ca2_19-2822.pdf,2023,criminal,0,majority,0,0.3,0.0,0
+LOHIER,LOHIER,ca2_19-2822.pdf,2023,criminal,0,majority,0,0.3,0.0,0
 RAGGI,RAGGI,ca2_19-2910.pdf,2023,immigration,-1,majority,-1,1.5,0.9,0
 BIANCO,BIANCO,ca2_19-2910.pdf,2023,immigration,-1,majority,-1,1.5,0.9,0
 MERRIAM,MERRIAM,ca2_19-2910.pdf,2023,immigration,-1,majority,-1,1.5,0.9,0
@@ -7435,9 +7435,9 @@ MERRIAM,MERRIAM,ca2_20-3230.pdf,2023,immigration,-1,majority,-1,1.5,0.72,0
 CALABRESI,CALABRESI,ca2_20-3322.pdf,2023,criminal,-1,majority,-1,0.6,0.8,0
 PARK,PARK,ca2_20-3322.pdf,2023,criminal,-1,majority,-1,0.6,0.8,0
 NARDINI,NARDINI,ca2_20-3322.pdf,2023,criminal,-1,majority,-1,0.6,0.8,0
-CALABRESI,CALABRESI,ca2_20-3366.pdf,2023,property,1,majority,1,1.0,0.6,0
-PARKER,PARKER,ca2_20-3366.pdf,2023,property,1,majority,1,1.0,0.6,0
-CARNEY,CARNEY,ca2_20-3366.pdf,2023,property,1,majority,1,1.0,0.6,0
+CALABRESI,CALABRESI,ca2_20-3366.pdf,2023,property,1,majority,1,1.0,0.8,0
+PARKER,PARKER,ca2_20-3366.pdf,2023,property,1,majority,1,1.0,0.8,0
+CARNEY,CARNEY,ca2_20-3366.pdf,2023,property,1,majority,1,1.0,0.8,0
 KEARSE,KEARSE,ca2_20-3471.pdf,2023,regulation,-1,majority,-1,0.5,0.571,0
 WALKER,WALKER,ca2_20-3471.pdf,2023,regulation,-1,majority,-1,0.5,0.571,0
 SULLIVAN,SULLIVAN,ca2_20-3471.pdf,2023,regulation,-1,majority,-1,0.5,0.571,0
@@ -7462,9 +7462,9 @@ SULLIVAN,SULLIVAN,ca2_21-1014.pdf,2023,unclassified,0,majority,0,0.0,0.0,0
 CALABRESI,CALABRESI,ca2_21-1083.pdf,2023,criminal,-1,majority,-1,0.6,0.389,0
 LYNCH,LYNCH,ca2_21-1083.pdf,2023,criminal,-1,majority,-1,0.6,0.389,0
 ROBINSON,ROBINSON,ca2_21-1083.pdf,2023,criminal,-1,majority,-1,0.6,0.389,0
-RAGGI,RAGGI,ca2_21-1233.pdf,2023,foia,-1,majority,-1,0.8,0.549,0
-WESLEY,WESLEY,ca2_21-1233.pdf,2023,foia,-1,majority,-1,0.8,0.549,0
-CARNEY,CARNEY,ca2_21-1233.pdf,2023,foia,-1,majority,-1,0.8,0.549,0
+RAGGI,RAGGI,ca2_21-1233.pdf,2023,foia,1,majority,1,0.8,0.549,0
+WESLEY,WESLEY,ca2_21-1233.pdf,2023,foia,1,majority,1,0.8,0.549,0
+CARNEY,CARNEY,ca2_21-1233.pdf,2023,foia,1,majority,1,0.8,0.549,0
 PARKER,PARKER,ca2_21-1333.pdf,2023,covid,1,dissent_in_part,0,0.5,0.44,1
 PARK,PARK,ca2_21-1333.pdf,2023,covid,1,dissent_in_part,0,0.5,0.44,1
 ROBINSON,ROBINSON,ca2_21-1333.pdf,2023,covid,1,majority,1,0.5,0.44,1
@@ -7477,9 +7477,9 @@ LOHIER,LOHIER,ca2_21-1370.pdf,2023,neutral:trademark_copyright,0,majority,0,0.0,
 JACOBS,JACOBS,ca2_21-1439.pdf,2023,criminal,-1,majority,-1,0.6,0.8,0
 SACK,SACK,ca2_21-1439.pdf,2023,criminal,-1,majority,-1,0.6,0.8,0
 NATHAN,NATHAN,ca2_21-1439.pdf,2023,criminal,-1,majority,-1,0.6,0.8,0
-SULLIVAN,SULLIVAN,ca2_21-1446.pdf,2023,consumer_tort,-1,majority,-1,1.0,0.326,0
-NARDINI,NARDINI,ca2_21-1446.pdf,2023,consumer_tort,-1,majority,-1,1.0,0.326,0
-PÉREZ,PÉREZ,ca2_21-1446.pdf,2023,consumer_tort,-1,majority,-1,1.0,0.326,0
+SULLIVAN,SULLIVAN,ca2_21-1446.pdf,2023,consumer_tort,1,majority,1,1.0,0.434,0
+NARDINI,NARDINI,ca2_21-1446.pdf,2023,consumer_tort,1,majority,1,1.0,0.434,0
+PÉREZ,PÉREZ,ca2_21-1446.pdf,2023,consumer_tort,1,majority,1,1.0,0.434,0
 KEARSE,KEARSE,ca2_21-1473.pdf,2023,unclassified,0,majority,0,0.0,0.0,0
 PARK,PARK,ca2_21-1473.pdf,2023,unclassified,0,majority,0,0.0,0.0,0
 MENASHI,MENASHI,ca2_21-1473.pdf,2023,unclassified,0,majority,0,0.0,0.0,0
@@ -7504,9 +7504,9 @@ PARK,PARK,ca2_21-1686.pdf,2023,neutral:securities_antitrust,0,majority,0,0.0,0.4
 WALKER,WALKER,ca2_21-1711.pdf,2023,criminal,1,majority,1,0.6,0.8,0
 LEE,LEE,ca2_21-1711.pdf,2023,criminal,1,majority,1,0.6,0.8,0
 NATHAN,NATHAN,ca2_21-1711.pdf,2023,criminal,1,majority,1,0.6,0.8,0
-CALABRESI,CALABRESI,ca2_21-1748.pdf,2023,consumer_tort,1,majority,1,0.5,0.154,0
-LOHIER,LOHIER,ca2_21-1748.pdf,2023,consumer_tort,1,majority,1,0.5,0.154,0
-SULLIVAN,SULLIVAN,ca2_21-1748.pdf,2023,consumer_tort,1,majority,1,0.5,0.154,0
+CALABRESI,CALABRESI,ca2_21-1748.pdf,2023,consumer_tort,-1,majority,-1,0.5,0.206,0
+LOHIER,LOHIER,ca2_21-1748.pdf,2023,consumer_tort,-1,majority,-1,0.5,0.206,0
+SULLIVAN,SULLIVAN,ca2_21-1748.pdf,2023,consumer_tort,-1,majority,-1,0.5,0.206,0
 WALKER,WALKER,ca2_21-1778.pdf,2023,criminal,-1,majority,-1,0.6,0.386,0
 RAGGI,RAGGI,ca2_21-1778.pdf,2023,criminal,-1,majority,-1,0.6,0.386,0
 PARK,PARK,ca2_21-1778.pdf,2023,criminal,-1,majority,-1,0.6,0.386,0
@@ -7530,9 +7530,9 @@ PARK,PARK,ca2_21-2084.pdf,2023,discrimination,0,majority,0,1.0,0.0,0
 LIVINGSTON,25 26 LIVINGSTON,ca2_21-2088.pdf,2023,neutral:civil_procedure,0,majority,0,0.0,0.2571428571428571,0
 LYNCH,LYNCH,ca2_21-2088.pdf,2023,neutral:civil_procedure,0,majority,0,0.0,0.2571428571428571,0
 LOHIER,LOHIER,ca2_21-2088.pdf,2023,neutral:civil_procedure,0,majority,0,0.0,0.2571428571428571,0
-JACOBS,JACOBS,ca2_21-2095.pdf,2023,labor,-1,majority,-1,1.0,0.343,0
-LEE,LEE,ca2_21-2095.pdf,2023,labor,-1,majority,-1,1.0,0.343,0
-PÉREZ,PÉREZ,ca2_21-2095.pdf,2023,labor,-1,majority,-1,1.0,0.343,0
+JACOBS,JACOBS,ca2_21-2095.pdf,2023,labor,1,majority,1,1.0,0.457,0
+LEE,LEE,ca2_21-2095.pdf,2023,labor,1,majority,1,1.0,0.457,0
+PÉREZ,PÉREZ,ca2_21-2095.pdf,2023,labor,1,majority,1,1.0,0.457,0
 CARNEY,CARNEY,ca2_21-2105.pdf,2023,neutral:securities_antitrust,0,dissent_in_part,0,0.0,0.42857142857142855,1
 MENASHI,MENASHI,ca2_21-2105.pdf,2023,neutral:securities_antitrust,0,majority,0,0.0,0.42857142857142855,1
 ROBINSON,ROBINSON,ca2_21-2105.pdf,2023,neutral:securities_antitrust,0,majority,0,0.0,0.42857142857142855,1
@@ -7690,9 +7690,9 @@ MENASHI,MENASHI,ca2_21-911.pdf,2023,abortion,0,majority,0,2.0,0.0,0
 LEVAL,LEVAL,ca2_21-932.pdf,2023,criminal,-1,majority,-1,0.6,0.8,0
 PARKER,PARKER,ca2_21-932.pdf,2023,criminal,-1,majority,-1,0.6,0.8,0
 MENASHI,MENASHI,ca2_21-932.pdf,2023,criminal,-1,majority,-1,0.6,0.8,0
-LIVINGSTON,LIVINGSTON,ca2_21-956.pdf,2023,criminal,-1,majority,-1,0.6,0.266,0
-PARKER,PARKER,ca2_21-956.pdf,2023,criminal,-1,majority,-1,0.6,0.266,0
-ROBINSON,ROBINSON,ca2_21-956.pdf,2023,criminal,-1,majority,-1,0.6,0.266,0
+LIVINGSTON,LIVINGSTON,ca2_21-956.pdf,2023,criminal,-1,majority,-1,0.6,0.797,0
+PARKER,PARKER,ca2_21-956.pdf,2023,criminal,-1,majority,-1,0.6,0.797,0
+ROBINSON,ROBINSON,ca2_21-956.pdf,2023,criminal,-1,majority,-1,0.6,0.797,0
 PARKER,PARKER,ca2_22-1.pdf,2023,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
 SULLIVAN,SULLIVAN,ca2_22-1.pdf,2023,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
 MERRIAM,MERRIAM,ca2_22-1.pdf,2023,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
@@ -7713,12 +7713,12 @@ PARK,PARK,ca2_22-1189.pdf,2023,unclassified,0,majority,0,0.0,0.0,0
 CABRANES,CABRANES,ca2_22-1229.pdf,2023,unclassified,0,majority,0,0.0,0.0,0
 LYNCH,LYNCH,ca2_22-1229.pdf,2023,unclassified,0,majority,0,0.0,0.0,0
 ROBINSON,ROBINSON,ca2_22-1229.pdf,2023,unclassified,0,majority,0,0.0,0.0,0
-JACOBS,JACOBS,ca2_22-1251.pdf,2023,discrimination,-1,majority,-1,1.0,0.257,0
-SULLIVAN,SULLIVAN,ca2_22-1251.pdf,2023,discrimination,-1,majority,-1,1.0,0.257,0
-PÉREZ,PÉREZ,ca2_22-1251.pdf,2023,discrimination,-1,majority,-1,1.0,0.257,0
-LIVINGSTON,LIVINGSTON,ca2_22-1353.pdf,2023,police,1,majority,1,1.0,0.183,0
-RAGGI,RAGGI,ca2_22-1353.pdf,2023,police,1,majority,1,1.0,0.183,0
-NARDINI,NARDINI,ca2_22-1353.pdf,2023,police,1,majority,1,1.0,0.183,0
+JACOBS,JACOBS,ca2_22-1251.pdf,2023,discrimination,-1,majority,-1,1.0,0.343,0
+SULLIVAN,SULLIVAN,ca2_22-1251.pdf,2023,discrimination,-1,majority,-1,1.0,0.343,0
+PÉREZ,PÉREZ,ca2_22-1251.pdf,2023,discrimination,-1,majority,-1,1.0,0.343,0
+LIVINGSTON,LIVINGSTON,ca2_22-1353.pdf,2023,police,-1,majority,-1,1.0,0.183,0
+RAGGI,RAGGI,ca2_22-1353.pdf,2023,police,-1,majority,-1,1.0,0.183,0
+NARDINI,NARDINI,ca2_22-1353.pdf,2023,police,-1,majority,-1,1.0,0.183,0
 LIVINGSTON,LIVINGSTON,ca2_22-1566.pdf,2023,neutral:tax,0,majority,0,0.0,0.42857142857142855,0
 CHIN,CHIN,ca2_22-1566.pdf,2023,neutral:tax,0,majority,0,0.0,0.42857142857142855,0
 KAHN,KAHN,ca2_22-1566.pdf,2023,neutral:tax,0,majority,0,0.0,0.42857142857142855,0
@@ -7743,9 +7743,9 @@ LOHIER,LOHIER,ca2_22-1962.pdf,2023,labor,1,majority,1,1.0,0.32,0
 JACOBS,JACOBS,ca2_22-21.pdf,2023,unclassified,0,dissent_in_part,0,0.0,0.0,1
 SACK,SACK,ca2_22-21.pdf,2023,unclassified,0,majority,0,0.0,0.0,1
 ROBINSON,ROBINSON,ca2_22-21.pdf,2023,unclassified,0,majority,0,0.0,0.0,1
-CABRANES,CABRANES,ca2_22-226.pdf,2023,foia,-1,majority,-1,0.8,0.686,0
-NARDINI,NARDINI,ca2_22-226.pdf,2023,foia,-1,majority,-1,0.8,0.686,0
-RAKOFF,RAKOFF,ca2_22-226.pdf,2023,foia,-1,majority,-1,0.8,0.686,0
+CABRANES,CABRANES,ca2_22-226.pdf,2023,foia,-1,majority,-1,0.8,0.48,0
+NARDINI,NARDINI,ca2_22-226.pdf,2023,foia,-1,majority,-1,0.8,0.48,0
+RAKOFF,RAKOFF,ca2_22-226.pdf,2023,foia,-1,majority,-1,0.8,0.48,0
 NARDINI,NARDINI,ca2_22-255.pdf,2023,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
 MERRIAM,MERRIAM,ca2_22-255.pdf,2023,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
 CALABRESI,CALABRESI,ca2_22-2599.pdf,2023,speech,0,majority,0,0.5,0.39999999999999997,0
@@ -7798,8 +7798,8 @@ ROBINSON,ROBINSON,ca2_22-367.pdf,2023,prison,1,majority,1,0.5,0.501,0
 KEARSE,KEARSE,ca2_22-4.pdf,2023,discrimination,1,majority,1,1.0,0.686,1
 JACOBS,JACOBS,ca2_22-4.pdf,2023,discrimination,1,majority,1,1.0,0.686,1
 SULLIVAN,SULLIVAN,ca2_22-4.pdf,2023,discrimination,1,dissent,-1,1.0,0.686,1
-WESLEY,WESLEY,ca2_22-407.pdf,2023,voting,-1,majority,-1,0.75,0.18,0
-PARK,PARK,ca2_22-407.pdf,2023,voting,-1,majority,-1,0.75,0.18,0
+WESLEY,WESLEY,ca2_22-407.pdf,2023,voting,1,majority,1,0.75,0.141,0
+PARK,PARK,ca2_22-407.pdf,2023,voting,1,majority,1,0.75,0.141,0
 LEVAL,LEVAL,ca2_22-424.pdf,2023,arbitration,1,majority,1,0.5,0.457,0
 CHIN,CHIN,ca2_22-424.pdf,2023,arbitration,1,majority,1,0.5,0.457,0
 LEE,LEE,ca2_22-424.pdf,2023,arbitration,1,majority,1,0.5,0.457,0
@@ -7850,9 +7850,9 @@ MERRIAM,MERRIAM,ca2_22-87.pdf,2023,consumer_tort,1,majority,1,1.0,0.549,0
 CALABRESI,CALABRESI,ca2_22-995.pdf,2023,unclassified,0,majority,0,0.0,0.0,1
 PARK,PARK,ca2_22-995.pdf,2023,unclassified,0,dissent,0,0.0,0.0,1
 LEE,LEE,ca2_22-995.pdf,2023,unclassified,0,majority,0,0.0,0.0,1
-LIVINGSTON,LIVINGSTON,ca2_23-1262.pdf,2023,consumer_tort,-1,majority,-1,1.0,0.411,0
-ROBINSON,ROBINSON,ca2_23-1262.pdf,2023,consumer_tort,-1,majority,-1,1.0,0.411,0
-KAHN,KAHN,ca2_23-1262.pdf,2023,consumer_tort,-1,majority,-1,1.0,0.411,0
+LIVINGSTON,LIVINGSTON,ca2_23-1262.pdf,2023,consumer_tort,1,majority,1,1.0,0.549,0
+ROBINSON,ROBINSON,ca2_23-1262.pdf,2023,consumer_tort,1,majority,1,1.0,0.549,0
+KAHN,KAHN,ca2_23-1262.pdf,2023,consumer_tort,1,majority,1,1.0,0.549,0
 CALABRESI,CALABRESI,ca2_23-2653.pdf,2023,consumer_tort,-1,majority,-1,1.0,0.491,0
 CHIN,CHIN,ca2_23-2653.pdf,2023,consumer_tort,-1,majority,-1,1.0,0.491,0
 BIANCO,BIANCO,ca2_23-2653.pdf,2023,consumer_tort,-1,majority,-1,1.0,0.491,0

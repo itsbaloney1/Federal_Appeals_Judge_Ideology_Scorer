@@ -130,6 +130,7 @@ Plots are written to `c<N>/combined/judge_plot_<metric>.png` (one per circuit) a
 ("the district court dismissed ..."), the appellate disposition ("we reverse"), the holding language, and the caption (e.g. "Plaintiff-Appellee").
 Business-vs-business and similar disputes with no liberal side are coded 0.  The rules are general: no case names or docket numbers live in the classifier.
 Hand-checked cases live in `tests/party_audit_cases*.json` and are used as regression tests (`python -m pytest tests -q`).
+**Full step-by-step explanation (issue buckets, poles, overrides, how the claimant and the lower-court winner are found, how votes are assigned): see [METHODOLOGY.md](METHODOLOGY.md).**
 
 ---
 

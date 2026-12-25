@@ -130,6 +130,12 @@ def pseudo_summary(text: str, intro_chars: int = 1600, max_dispositions: int = 6
 
 
 def classify_opinion(text: str, title: str = "", contested: bool = False) -> Coding:
-    r = classify_case(pseudo_summary(text), title, contested=contested)
+    # analyze_opinions prepends "Caption roles: Plaintiff-Appellee; Defendant-Appellant." to the opinion text.  pseudo_summary() starts reading after
+    # the panel line, which would silently drop it, so it is split off here and put back in front of the pseudo-summary (as pseudo_summaries.tsv shows it).
+    roles = ""
+    m = re.match(r"\s*(Caption roles: [^\n]*?(?:Appellants?|Appellees?)\.)\s", text)
+    if m:
+        roles, text = m.group(1) + " ", text[m.end():]
+    r = classify_case(roles + pseudo_summary(text), title, contested=contested)
     r.backend = "opinion-rules"
     return r
