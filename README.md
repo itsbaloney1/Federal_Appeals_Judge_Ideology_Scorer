@@ -38,8 +38,6 @@ liberal <-> conservative scale. It runs locally, is free, and needs no API key.
 
 Court folders are named `c<N>` (`c1` ... `c11`, and `cdc` for the D.C. Circuit). Re-running a step resumes where it left off; extracted PDF text is cached in `c<N>/<year>/text/`.
 
-Note - in this repo, steps 1 and 2 have already been done for all courts from 2010-2023 (can start with step 3)
-
 ### Getting the opinions (step 1)
 Each court's website is different, so there are several routes (details and status of each in **SOURCES.md**):
 
@@ -118,6 +116,8 @@ older files without it are flipped automatically when the plots and `president_s
 Plots are written to `c<N>/combined/judge_plot_<metric>.png` (one per circuit) and `judge_super_plot_<metric>.png` (all judges on one line). Dots are coloured by appointing president
 (blue = Democratic, red = Republican; darker = more recent), using `appointing_party.csv`.
 
+> **Check `appointing_party.csv` before trusting any by-president numbers.** Several rows were filled in from memory (marked "verify" in the `note` column).
+
 ### Looking at the votes behind a score
     python judge_votes_list.py 5 KING            # every coded vote for one judge: vote, role, outcome, issue, year, case
     python explain_case.py 5 2022 "Smith"        # what the classifier read for one case and why it chose that issue and direction
@@ -147,9 +147,25 @@ Hand-checked cases live in `tests/party_audit_cases*.json` and are used as regre
 | fetch_ca6.py / bulk_extract.py | getting opinions |
 
 ## Known limits
+* Only two real opinions were available to me while building this (a 5th Cir. en banc and a 6th Cir. PDF); everything else is
+  tested on synthetic text. Treat the first comparison as the real test and send me the disagreements.
 * Scanned PDFs (no text layer) are skipped and listed as "NO TEXT".
 * The classifier reads the majority opinion's opening and its "we affirm/reverse/hold" sentences. Long opinions that bury the
   outcome in unusual wording will come out 0 (neither/unclear) rather than wrong, by design.
+
+## Recording your own reasoning on disagreements
+Open `cN\combined\disagreements_<years>.tsv` and fill three columns per row:
+- `human_dir`  : +1 liberal outcome, -1 conservative, 0 neither (your truth)
+- `human_issue`: the issue you think it is (e.g. `police`)
+- `note`       : free text reasoning (e.g. "qualified immunity; affirming a denial lets the suit against the officers continue")
+Then `python score_labels.py N 2019-2023` (who is right more often, sign test, issue accuracy) and
+`python export_labels.py N 2019-2023 --old-project <path>` (writes labels_*_pseudo.json / labels_*_old.json for evaluate.py).
+Compare rankings: `python compare_rankings.py N --old-project <path>` (verify appointing_party.csv first - it is from memory).
+
+## Debugging one case
+`python explain_case.py 6 2022 "Bates"` prints the pseudo-summary the classifier actually saw, every issue score with the exact words that
+triggered it, and the fate notes. Use it whenever an issue or direction looks wrong.
+`claude_adjudication_c6_2019-2023.tsv` holds my reading of 71 of the old-vs-new disagreements (from the summary text only; verify before trusting).
 
 ## 9th Circuit notes
 - Opinions start with a staff SUMMARY; its dissent paragraph is cut before classification. Unpublished memoranda have no SUMMARY and are coded from the text only (lower confidence).

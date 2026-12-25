@@ -5,7 +5,7 @@ AGEE,discrimination,-0.306,2
 AGEE,environment,-1.0,1
 AGEE,establishment,1.0,1
 AGEE,guns,-1.0,1
-AGEE,immigration,0.808,6
+AGEE,immigration,0.5,7
 AGEE,labor,1.0,2
 AGEE,lgbtq,1.0,1
 AGEE,police,0.592,5
@@ -14,7 +14,7 @@ AGEE,regulation,1.0,1
 DAVIS,criminal,-0.727,13
 DAVIS,immigration,0.228,2
 DIAZ,consumer_tort,0.002,3
-DIAZ,criminal,0.152,15
+DIAZ,criminal,0.204,16
 DIAZ,discrimination,-0.059,2
 DIAZ,immigration,-1.0,3
 DIAZ,labor,-1.0,1
@@ -22,7 +22,7 @@ DIAZ,lgbtq,-1.0,1
 DIAZ,police,-1.0,2
 DIAZ,speech,-1.0,2
 DUNCAN,consumer_tort,-1.0,1
-DUNCAN,criminal,0.542,7
+DUNCAN,criminal,0.332,8
 DUNCAN,immigration,0.1,2
 DUNCAN,labor,-1.0,2
 DUNCAN,police,1.0,1
@@ -35,7 +35,7 @@ FLOYD,environment,-1.0,1
 FLOYD,immigration,0.456,3
 FLOYD,voting,1.0,1
 GREGORY,covid,-1.0,1
-GREGORY,criminal,-1.0,30
+GREGORY,criminal,-1.0,31
 GREGORY,discrimination,-0.657,5
 GREGORY,immigration,-0.633,5
 GREGORY,labor,-1.0,1
@@ -44,6 +44,7 @@ GREGORY,police,-0.593,4
 GREGORY,prison,-1.0,2
 GREGORY,regulation,-1.0,1
 GREGORY,speech,-1.0,1
+GREGORY,voting,-1.0,2
 HARRIS,benefits,-1.0,1
 HARRIS,consumer_tort,1.0,1
 HARRIS,criminal,-0.236,9
@@ -85,6 +86,7 @@ MOTZ,labor,-1.0,1
 MOTZ,police,-0.491,3
 MOTZ,prison,-0.449,4
 MOTZ,speech,-1.0,1
+MOTZ,voting,1.0,2
 NIEMEYER,consumer_tort,1.0,1
 NIEMEYER,criminal,0.83,25
 NIEMEYER,discrimination,0.746,7
@@ -119,10 +121,10 @@ SHEDD,criminal,0.615,12
 SHEDD,death_penalty,1.0,1
 SHEDD,discrimination,0.512,3
 SHEDD,establishment,1.0,1
-SHEDD,immigration,1.0,2
+SHEDD,immigration,0.254,3
 SHEDD,police,-1.0,1
 SHEDD,regulation,1.0,1
-THACKER,criminal,0.234,12
+THACKER,criminal,0.13,13
 THACKER,discrimination,1.0,1
 THACKER,establishment,-1.0,1
 THACKER,immigration,-1.0,4
@@ -140,11 +142,11 @@ TRAXLER,prison,-1.0,1
 TRAXLER,speech,1.0,1
 WILKINSON,benefits,1.0,2
 WILKINSON,consumer_tort,1.0,2
-WILKINSON,criminal,0.795,23
+WILKINSON,criminal,0.802,24
 WILKINSON,discrimination,0.802,4
 WILKINSON,environment,-1.0,1
 WILKINSON,establishment,-0.063,2
-WILKINSON,immigration,1.0,6
+WILKINSON,immigration,1.0,7
 WILKINSON,labor,1.0,1
 WILKINSON,police,1.0,1
 WILKINSON,speech,1.0,1
@@ -160,4 +162,4 @@ WYNN,labor,-1.0,1
 WYNN,police,-1.0,3
 WYNN,prison,-0.488,4
 WYNN,regulation,-1.0,1
-WYNN,voting,-1.0,2
+WYNN,voting,-1.0,4

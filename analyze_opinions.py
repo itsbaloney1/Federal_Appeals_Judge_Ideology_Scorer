@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import hashlib
 import re
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -276,6 +277,7 @@ def main():
         years = list(range(int(a), int(b or a) + 1))
 
     cases, votes, pseudo = [], [], []
+    seen_text, dup_texts = set(), 0
     every = []
     for year in years:
         folder = BASE_DIR / court / str(year) / "opinions"
@@ -297,9 +299,16 @@ def main():
             if not any(p.strip() for p in pages):
                 print(f"  NO TEXT (scanned PDF?): {path.name}")
                 continue
+            fp = hashlib.md5(re.sub(r"\W+", "", "".join(pages)).lower().encode("utf-8", "ignore")).hexdigest()
+            if fp in seen_text:       # consolidated appeals: the same opinion is filed under several docket numbers; count it once
+                dup_texts += 1
+                continue
+            seen_text.add(fp)
             c, v, ps = analyze_one(path, pages, year, args.max_panel)
             cases.append(c); votes.extend(v); pseudo.append(ps)
 
+    if dup_texts:
+        print(f"{dup_texts} identical copies of consolidated-appeal opinions (same text under several docket numbers) counted once")
     out = BASE_DIR / court / "combined"
     out.mkdir(parents=True, exist_ok=True)
     write_table(out / "case_codings.csv", cases)

@@ -4217,9 +4217,9 @@ KETHLEDGE,KETHLEDGE,13a0323p-06.pdf,2013,arbitration,1,majority,1,1.0,0.154,0
 GIBBONS,GIBBONS,13a0324p-06.pdf,2013,immigration,1,majority,1,1.5,0.257,0
 STRANCH,STRANCH,13a0324p-06.pdf,2013,immigration,1,majority,1,1.5,0.257,0
 HOOD,; HOOD,13a0324p-06.pdf,2013,immigration,1,majority,1,1.5,0.257,0
-KEAGUE,Mc KEAGUE,13a0325p-06.pdf,2013,criminal,1,majority,1,0.6,0.8,0
-DONALD,DONALD,13a0325p-06.pdf,2013,criminal,1,majority,1,0.6,0.8,0
-LAWSON,; LAWSON,13a0325p-06.pdf,2013,criminal,1,majority,1,0.6,0.8,0
+KEAGUE,Mc KEAGUE,13a0325p-06.pdf,2013,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
+DONALD,DONALD,13a0325p-06.pdf,2013,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
+LAWSON,; LAWSON,13a0325p-06.pdf,2013,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
 SUTTON,SUTTON,13a0328p-06.pdf,2013,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
 KETHLEDGE,KETHLEDGE,13a0328p-06.pdf,2013,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
 DOW,; DOW,13a0328p-06.pdf,2013,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
@@ -12422,9 +12422,9 @@ BUSH,BUSH,18a0274p-06.pdf,2018,criminal,-1,majority,-1,0.6,0.7,0
 MERRITT,MERRITT,18a0275p-06.pdf,2018,criminal,1,majority,1,0.6,0.686,0
 CLAY,CLAY,18a0275p-06.pdf,2018,criminal,1,majority,1,0.6,0.686,0
 BUSH,BUSH,18a0275p-06.pdf,2018,criminal,1,majority,1,0.6,0.686,0
-KEITH,KEITH,18a0276p-06.pdf,2018,immigration,-1,majority,-1,1.5,0.9,0
-CLAY,CLAY,18a0276p-06.pdf,2018,immigration,-1,majority,-1,1.5,0.9,0
-NALBANDIAN,NALBANDIAN,18a0276p-06.pdf,2018,immigration,-1,majority,-1,1.5,0.9,0
+KEITH,KEITH,18a0276p-06.pdf,2018,immigration,1,majority,1,1.5,0.425,0
+CLAY,CLAY,18a0276p-06.pdf,2018,immigration,1,majority,1,1.5,0.425,0
+NALBANDIAN,NALBANDIAN,18a0276p-06.pdf,2018,immigration,1,majority,1,1.5,0.425,0
 SUTTON,SUTTON,18a0277p-06.pdf,2018,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
 DONALD,DONALD,18a0277p-06.pdf,2018,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
 THAPAR,THAPAR,18a0277p-06.pdf,2018,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
@@ -17705,9 +17705,9 @@ THAPAR,THAPAR,21a0064p-06.pdf,2021,criminal,-1,majority,-1,0.6,0.651,0
 GUY,GUY,21a0065p-06.pdf,2021,criminal,-1,majority,-1,0.6,0.8,0
 SUTTON,SUTTON,21a0065p-06.pdf,2021,criminal,-1,majority,-1,0.6,0.8,0
 GRIFFIN,GRIFFIN,21a0065p-06.pdf,2021,criminal,-1,majority,-1,0.6,0.8,0
-GUY,GUY,21a0066p-06.pdf,2021,prison,0,majority,0,1.0,0.0,0
-SILER,SILER,21a0066p-06.pdf,2021,prison,0,majority,0,1.0,0.0,0
-GRIFFIN,GRIFFIN,21a0066p-06.pdf,2021,prison,0,majority,0,1.0,0.0,0
+GUY,GUY,21a0066p-06.pdf,2021,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
+SILER,SILER,21a0066p-06.pdf,2021,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
+GRIFFIN,GRIFFIN,21a0066p-06.pdf,2021,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
 SILER,SILER,21a0067p-06.pdf,2021,criminal,-1,majority,-1,0.6,0.68,0
 THAPAR,THAPAR,21a0067p-06.pdf,2021,criminal,-1,majority,-1,0.6,0.68,0
 MURPHY,MURPHY,21a0067p-06.pdf,2021,criminal,-1,majority,-1,0.6,0.68,0
@@ -17942,9 +17942,9 @@ STRANCH,STRANCH,21a0147p-06.pdf,2021,benefits,-1,majority,-1,1.0,0.457,0
 GIBBONS,GIBBONS,21a0148p-06.pdf,2021,discrimination,-1,majority,-1,1.0,0.304,0
 KETHLEDGE,KETHLEDGE,21a0148p-06.pdf,2021,discrimination,-1,majority,-1,1.0,0.304,0
 MURPHY,MURPHY,21a0148p-06.pdf,2021,discrimination,-1,majority,-1,1.0,0.304,0
-STRANCH,STRANCH,21a0149p-06.pdf,2021,criminal,0,majority,0,0.6,0.0,0
-READLER,READLER,21a0149p-06.pdf,2021,criminal,0,majority,0,0.6,0.0,0
-MURPHY,MURPHY,21a0149p-06.pdf,2021,criminal,0,majority,0,0.6,0.0,0
+STRANCH,STRANCH,21a0149p-06.pdf,2021,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
+READLER,READLER,21a0149p-06.pdf,2021,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
+MURPHY,MURPHY,21a0149p-06.pdf,2021,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
 ROGERS,ROGERS,21a0150p-06.pdf,2021,neutral:commercial,0,majority,0,0.0,0.6857142857142857,0
 NALBANDIAN,NALBANDIAN,21a0150p-06.pdf,2021,neutral:commercial,0,majority,0,0.0,0.6857142857142857,0
 MURPHY,MURPHY,21a0150p-06.pdf,2021,neutral:commercial,0,majority,0,0.0,0.6857142857142857,0
@@ -18603,9 +18603,9 @@ STRANCH,STRANCH,21a0375n-06.pdf,2021,neutral:patent,0,majority,0,0.0,0.399999999
 BATCHELDER,BATCHELDER,21a0376n-06.pdf,2021,neutral:commercial,0,majority,0,0.0,0.42857142857142855,1
 WHITE,WHITE,21a0376n-06.pdf,2021,neutral:commercial,0,dissent_in_part,0,0.0,0.42857142857142855,1
 MURPHY,MURPHY,21a0376n-06.pdf,2021,neutral:commercial,0,majority,0,0.0,0.42857142857142855,1
-CLAY,CLAY,21a0377n-06.pdf,2021,police,0,majority,0,0.5,0.0,0
-KEAGUE,Mc KEAGUE,21a0377n-06.pdf,2021,police,0,majority,0,0.5,0.0,0
-MURPHY,MURPHY,21a0377n-06.pdf,2021,police,0,majority,0,0.5,0.0,0
+CLAY,CLAY,21a0377n-06.pdf,2021,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
+KEAGUE,Mc KEAGUE,21a0377n-06.pdf,2021,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
+MURPHY,MURPHY,21a0377n-06.pdf,2021,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
 GIBBONS,GIBBONS,21a0378n-06.pdf,2021,arbitration,0,majority,0,1.0,0.0,0
 STRANCH,STRANCH,21a0378n-06.pdf,2021,arbitration,0,majority,0,1.0,0.0,0
 BUSH,BUSH,21a0378n-06.pdf,2021,arbitration,0,majority,0,1.0,0.0,0

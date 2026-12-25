@@ -1,4 +1,10 @@
 judge,judge_as_scraped,filename,year,issue,majority_direction,role,vote,weight,confidence,contested
+TACHA,TACHA,ca10_01018341926.pdf,2010,criminal,-1,majority,-1,0.6,0.51,0
+LUCERO,LUCERO,ca10_01018341926.pdf,2010,criminal,-1,majority,-1,0.6,0.51,0
+HARTZ,HARTZ,ca10_01018341926.pdf,2010,criminal,-1,majority,-1,0.6,0.51,0
+MURPHY,MURPHY,ca10_01018342164.pdf,2010,labor,0,majority,0,0.5,0.0,0
+EBEL,EBEL,ca10_01018342164.pdf,2010,labor,0,majority,0,0.5,0.0,0
+HARTZ,HARTZ,ca10_01018342164.pdf,2010,labor,0,majority,0,0.5,0.0,0
 HENRY,HENRY,ca10_05-02293.pdf,2010,unclassified,0,majority,0,0.0,0.0,0
 BALDOCK,BALDOCK,ca10_05-02293.pdf,2010,unclassified,0,majority,0,0.0,0.0,0
 HOLMES,HOLMES,ca10_05-02293.pdf,2010,unclassified,0,majority,0,0.0,0.0,0
@@ -158,9 +164,6 @@ OBRIEN,O’BRIEN,ca10_08-02290.pdf,2010,regulation,0,majority,0,0.5,0.0,0
 BRISCOE,BRISCOE,ca10_08-02297.pdf,2010,criminal,-1,majority,-1,0.6,0.629,0
 WILLIAMS,Mc WILLIAMS,ca10_08-02297.pdf,2010,criminal,-1,majority,-1,0.6,0.629,0
 MURPHY,MURPHY,ca10_08-02297.pdf,2010,criminal,-1,majority,-1,0.6,0.629,0
-TACHA,TACHA,ca10_08-02298.pdf,2010,criminal,-1,majority,-1,0.6,0.51,0
-LUCERO,LUCERO,ca10_08-02298.pdf,2010,criminal,-1,majority,-1,0.6,0.51,0
-HARTZ,HARTZ,ca10_08-02298.pdf,2010,criminal,-1,majority,-1,0.6,0.51,0
 MURPHY,MURPHY,ca10_08-03189.pdf,2010,consumer_tort,1,majority,1,1.0,0.629,0
 SEYMOUR,SEYMOUR,ca10_08-03189.pdf,2010,consumer_tort,1,majority,1,1.0,0.629,0
 TYMKOVICH,TYMKOVICH,ca10_08-03189.pdf,2010,consumer_tort,1,majority,1,1.0,0.629,0
@@ -236,9 +239,6 @@ HARTZ,HARTZ,ca10_08-07096.pdf,2010,discrimination,-1,majority,-1,1.0,0.231,0
 KELLY,KELLY,ca10_08-07100.pdf,2010,death_penalty,-1,majority,-1,1.5,0.514,0
 KAY,Mc KAY,ca10_08-07100.pdf,2010,death_penalty,-1,majority,-1,1.5,0.514,0
 LUCERO,LUCERO,ca10_08-07100.pdf,2010,death_penalty,-1,majority,-1,1.5,0.514,0
-MURPHY,MURPHY,ca10_08-07102.pdf,2010,labor,0,majority,0,0.5,0.0,0
-EBEL,EBEL,ca10_08-07102.pdf,2010,labor,0,majority,0,0.5,0.0,0
-HARTZ,HARTZ,ca10_08-07102.pdf,2010,labor,0,majority,0,0.5,0.0,0
 HENRY,HENRY,ca10_08-07121.pdf,2010,criminal,-1,majority,-1,0.6,0.6,0
 SEYMOUR,SEYMOUR,ca10_08-07121.pdf,2010,criminal,-1,majority,-1,0.6,0.6,0
 HOLMES,HOLMES,ca10_08-07121.pdf,2010,criminal,-1,majority,-1,0.6,0.6,0
@@ -1926,9 +1926,9 @@ BRORBY,BRORBY,ca10_11-01228.pdf,2012,criminal,-1,majority,-1,0.6,0.263,0
 KELLY,KELLY,ca10_11-01232.pdf,2012,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
 PORFILIO,PORFILIO,ca10_11-01232.pdf,2012,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
 MATHESON,MATHESON,ca10_11-01232.pdf,2012,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
-KELLY,KELLY,ca10_11-01244.pdf,2012,discrimination,0,majority,0,0.5,0.0,0
-MURPHY,MURPHY,ca10_11-01244.pdf,2012,discrimination,0,majority,0,0.5,0.0,0
-MATHESON,MATHESON,ca10_11-01244.pdf,2012,discrimination,0,majority,0,0.5,0.0,0
+KELLY,KELLY,ca10_11-01244.pdf,2012,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
+MURPHY,MURPHY,ca10_11-01244.pdf,2012,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
+MATHESON,MATHESON,ca10_11-01244.pdf,2012,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
 LUCERO,LUCERO,ca10_11-01273.pdf,2012,discrimination,-1,majority,-1,1.0,0.66,0
 HARTZ,HARTZ,ca10_11-01273.pdf,2012,discrimination,-1,majority,-1,1.0,0.66,0
 OBRIEN,O’BRIEN,ca10_11-01273.pdf,2012,discrimination,-1,majority,-1,1.0,0.66,0
@@ -8416,9 +8416,9 @@ KELLY,KELLY,ca10_010110853130.pdf,2023,criminal,0,majority,0,0.6,0.0,0
 HARTZ,HARTZ,ca10_010110856921.pdf,2023,criminal,-1,majority,-1,0.6,0.629,0
 BALDOCK,BALDOCK,ca10_010110856921.pdf,2023,criminal,-1,majority,-1,0.6,0.629,0
 BACHARACH,BACHARACH,ca10_010110856921.pdf,2023,criminal,-1,majority,-1,0.6,0.629,0
-TYMKOVICH,TYMKOVICH,ca10_010110856976.pdf,2023,police,-1,majority,-1,1.0,0.55,0
-EBEL,EBEL,ca10_010110856976.pdf,2023,police,-1,majority,-1,1.0,0.55,0
-BACHARACH,BACHARACH,ca10_010110856976.pdf,2023,police,-1,majority,-1,1.0,0.55,0
+TYMKOVICH,TYMKOVICH,ca10_010110856976.pdf,2023,police,-1,majority,-1,1.0,0.9,0
+EBEL,EBEL,ca10_010110856976.pdf,2023,police,-1,majority,-1,1.0,0.9,0
+BACHARACH,BACHARACH,ca10_010110856976.pdf,2023,police,-1,majority,-1,1.0,0.9,0
 BACHARACH,BACHARACH,ca10_010110857724.pdf,2023,neutral:trademark_copyright,0,majority,0,0.0,0.39999999999999997,0
 MORITZ,MORITZ,ca10_010110857724.pdf,2023,neutral:trademark_copyright,0,majority,0,0.0,0.39999999999999997,0
 ROSSMAN,ROSSMAN,ca10_010110857724.pdf,2023,neutral:trademark_copyright,0,majority,0,0.0,0.39999999999999997,0

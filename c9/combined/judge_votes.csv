@@ -6268,9 +6268,9 @@ BLOCK,Frederic Block,2013_02_13_10-15501.pdf,2013,unclassified,0,majority,0,0.0,
 FARRIS,Jerome Farris,2013_02_14_10-56671.pdf,2013,police,0,majority,0,1.0,0.0,1
 CLIFTON,Richard R. Clifton,2013_02_14_10-56671.pdf,2013,police,0,majority,0,1.0,0.0,1
 IKUTA,Sandra S. Ikuta,2013_02_14_10-56671.pdf,2013,police,0,dissent,0,1.0,0.0,1
-GOULD,Ronald M. Gould,2013_02_14_11-16188.pdf,2013,neutral:securities_antitrust,0,majority,0,0.0,0.42857142857142855,0
-MSMITH,Milan D. Smith,2013_02_14_11-16188.pdf,2013,neutral:securities_antitrust,0,majority,0,0.0,0.42857142857142855,0
-DUFFY,Kevin T. Duffy,2013_02_14_11-16188.pdf,2013,neutral:securities_antitrust,0,majority,0,0.0,0.42857142857142855,0
+GOULD,Ronald M. Gould,2013_02_14_11-16188.pdf,2013,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
+MSMITH,Milan D. Smith,2013_02_14_11-16188.pdf,2013,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
+DUFFY,Kevin T. Duffy,2013_02_14_11-16188.pdf,2013,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
 GOULD,Ronald M. Gould,2013_02_19_11-16008.pdf,2013,religion,0,majority,0,1.5,0.0,0
 MSMITH,Milan D. Smith,2013_02_19_11-16008.pdf,2013,religion,0,majority,0,1.5,0.0,0
 DUFFY,Kevin T. Duffy,2013_02_19_11-16008.pdf,2013,religion,0,majority,0,1.5,0.0,0
@@ -8474,9 +8474,9 @@ OCONNELL,Beverly Reid O’Connell,2014_05_20_12-10294.pdf,2014,criminal,-1,major
 WALLACE,J. Clifford Wallace,2014_05_21_10-71999.pdf,2014,immigration,-1,majority,-1,1.5,0.9,1
 BYBEE,Jay S. Bybee,2014_05_21_10-71999.pdf,2014,immigration,-1,majority,-1,1.5,0.9,1
 GETTLEMAN,Robert W. Gettleman,2014_05_21_10-71999.pdf,2014,immigration,-1,dissent,1,1.5,0.9,1
-CALLAHAN,Consuelo M. Callahan,2014_05_21_11-55780.pdf,2014,unclassified,0,majority,0,0.0,0.0,0
-IKUTA,Sandra S. Ikuta,2014_05_21_11-55780.pdf,2014,unclassified,0,majority,0,0.0,0.0,0
-HURWITZ,Andrew D. Hurwitz,2014_05_21_11-55780.pdf,2014,unclassified,0,majority,0,0.0,0.0,0
+CALLAHAN,Consuelo M. Callahan,2014_05_21_11-55780.pdf,2014,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
+IKUTA,Sandra S. Ikuta,2014_05_21_11-55780.pdf,2014,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
+HURWITZ,Andrew D. Hurwitz,2014_05_21_11-55780.pdf,2014,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
 SCHROEDER,Mary M. Schroeder,2014_05_22_13-10341.pdf,2014,criminal,-1,majority,-1,0.6,0.51,0
 CALLAHAN,Consuelo M. Callahan,2014_05_22_13-10341.pdf,2014,criminal,-1,majority,-1,0.6,0.51,0
 PRATT,Robert W. Pratt,2014_05_22_13-10341.pdf,2014,criminal,-1,majority,-1,0.6,0.51,0
@@ -10995,6 +10995,1411 @@ MORRIS,BRIAN M. MORRIS,2015_12_31_13-16657.pdf,2015,property,0,majority,0,1.0,0.
 TASHIMA,A. Wallace Tashima,2015_12_31_13-70613.pdf,2015,benefits,0,majority,0,1.0,0.0,0
 BEA,Carlos T. Bea,2015_12_31_13-70613.pdf,2015,benefits,0,majority,0,1.0,0.0,0
 BURNS,Larry A. Burns,2015_12_31_13-70613.pdf,2015,benefits,0,majority,0,1.0,0.0,0
+THOMAS,Sidney R. Thomas,2016_01_07_13-56069.pdf,2016,regulation,-1,majority,-1,0.5,0.389,0
+CALLAHAN,Consuelo M. Callahan,2016_01_07_13-56069.pdf,2016,regulation,-1,majority,-1,0.5,0.389,0
+KORMAN,Edward R. Korman,2016_01_07_13-56069.pdf,2016,regulation,-1,majority,-1,0.5,0.389,0
+THOMAS,Sidney R. Thomas,2016_01_08_13-55773.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
+CALLAHAN,Consuelo M. Callahan,2016_01_08_13-55773.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
+SINGLETON,James K. Singleton,2016_01_08_13-55773.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
+GRABER,Susan P. Graber,2016_01_08_14-60039.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,1
+RAWLINSON,Johnnie B. Rawlinson,2016_01_08_14-60039.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,1
+WATFORD,Paul J. Watford,2016_01_08_14-60039.pdf,2016,neutral:bankruptcy,0,dissent,0,0.0,0.5714285714285714,1
+IKUTA,Sandra S. Ikuta,2016_01_11_15-55084.pdf,2016,consumer_tort,1,dissent,-1,1.0,0.8,1
+OWENS,John B. Owens,2016_01_11_15-55084.pdf,2016,consumer_tort,1,majority,1,1.0,0.8,1
+SESSIONS,William K. Sessions,2016_01_11_15-55084.pdf,2016,consumer_tort,1,majority,1,1.0,0.8,1
+MELLOY,Michael J. Melloy,2016_01_12_13-17119.pdf,2016,prison,1,majority,1,1.0,0.629,0
+IKUTA,Sandra S. Ikuta,2016_01_12_13-17119.pdf,2016,prison,1,majority,1,1.0,0.629,0
+HURWITZ,Andrew D. Hurwitz,2016_01_12_13-17119.pdf,2016,prison,1,majority,1,1.0,0.629,0
+REINHARDT,Stephen Reinhardt,2016_01_12_14-55557.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+HAWKINS,Michael Daly Hawkins,2016_01_12_14-55557.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+MSMITH,Milan D. Smith,2016_01_12_14-55557.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+KOZINSKI,Alex Kozinski,2016_01_14_13-10543.pdf,2016,immigration,-1,dissent,1,1.5,0.274,1
+TALLMAN,Richard C. Tallman,2016_01_14_13-10543.pdf,2016,immigration,-1,majority,-1,1.5,0.274,1
+PIERSOL,Lawrence L. Piersol,2016_01_14_13-10543.pdf,2016,immigration,-1,majority,-1,1.5,0.274,1
+GOULD,Ronald M. Gould,2016_01_14_13-56973.pdf,2016,speech,0,majority,0,1.0,0.5714285714285714,0
+BERZON,Marsha S. Berzon,2016_01_14_13-56973.pdf,2016,speech,0,majority,0,1.0,0.5714285714285714,0
+ZOUHARY,Jack Zouhary,2016_01_14_13-56973.pdf,2016,speech,0,majority,0,1.0,0.5714285714285714,0
+MSMITH,Milan D. Smith,2016_01_14_13-74216.pdf,2016,immigration,0,majority,0,0.75,0.0,0
+NRSMITH,N. Randy Smith,2016_01_14_13-74216.pdf,2016,immigration,0,majority,0,0.75,0.0,0
+SCHEINDLIN,Shira Ann Scheindlin,2016_01_14_13-74216.pdf,2016,immigration,0,majority,0,0.75,0.0,0
+GOULD,Ronald M. Gould,2016_01_14_15-50450.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+BERZON,Marsha S. Berzon,2016_01_14_15-50450.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+STEEH,George Caram Steeh,2016_01_14_15-50450.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_01_15_12-55307.pdf,2016,death_penalty,-1,majority,-1,1.5,0.257,1
+RAWLINSON,Johnnie B. Rawlinson,2016_01_15_12-55307.pdf,2016,death_penalty,-1,majority,-1,1.5,0.257,1
+BYBEE,Jay S. Bybee,2016_01_15_12-55307.pdf,2016,death_penalty,-1,dissent,1,1.5,0.257,1
+GRABER,Susan P. Graber,2016_01_15_13-16974.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+MURGUIA,Mary H. Murguia,2016_01_15_13-16974.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+PREGERSON,Harry Pregerson,2016_01_15_13-56903.pdf,2016,consumer_tort,1,majority,1,1.0,0.257,0
+TASHIMA,A. Wallace Tashima,2016_01_15_13-56903.pdf,2016,consumer_tort,1,majority,1,1.0,0.257,0
+CALLAHAN,Consuelo M. Callahan,2016_01_15_13-56903.pdf,2016,consumer_tort,1,majority,1,1.0,0.257,0
+KLEINFELD,Andrew J. Kleinfeld,2016_01_19_11-16240.pdf,2016,discrimination,-1,majority,-1,1.0,0.571,0
+BERZON,Marsha S. Berzon,2016_01_19_11-16240.pdf,2016,discrimination,-1,majority,-1,1.0,0.571,0
+BENITEZ,Roger T. Benitez,2016_01_19_11-16240.pdf,2016,discrimination,-1,majority,-1,1.0,0.571,0
+TALLMAN,Richard C. Tallman,2016_01_19_11-17948.pdf,2016,foia,0,majority,0,0.4,0.0,1
+RAWLINSON,Johnnie B. Rawlinson,2016_01_19_11-17948.pdf,2016,foia,0,dissent_in_part,0,0.4,0.0,1
+MURPHY,Stephen Joseph Murphy,2016_01_19_11-17948.pdf,2016,foia,0,majority,0,0.4,0.0,1
+PAEZ,Richard A. Paez,2016_01_20_08-72896.pdf,2016,immigration,1,majority,1,1.5,0.762,0
+KENNELLY,Matthew F. Kennelly,2016_01_20_08-72896.pdf,2016,immigration,1,majority,1,1.5,0.762,0
+THOMAS,Sidney R. Thomas,2016_01_25_13-16458.pdf,2016,property,1,majority,1,0.5,0.434,0
+IKUTA,Sandra S. Ikuta,2016_01_25_13-16458.pdf,2016,property,1,majority,1,0.5,0.434,0
+HURWITZ,Andrew D. Hurwitz,2016_01_25_13-16458.pdf,2016,property,1,majority,1,0.5,0.434,0
+SCHROEDER,Mary M. Schroeder,2016_01_26_13-15685.pdf,2016,consumer_tort,1,majority,1,0.5,0.141,0
+IKUTA,Sandra S. Ikuta,2016_01_26_13-15685.pdf,2016,consumer_tort,1,majority,1,0.5,0.141,0
+CHRISTEN,Morgan Christen,2016_01_26_13-15685.pdf,2016,consumer_tort,1,majority,1,0.5,0.141,0
+WALLACE,J. Clifford Wallace,2016_01_26_13-17430.pdf,2016,consumer_tort,1,dissent_in_part,0,1.0,0.231,1
+SCHROEDER,Mary M. Schroeder,2016_01_26_13-17430.pdf,2016,consumer_tort,1,majority,1,1.0,0.231,1
+WFLETCHER,William A. Fletcher,2016_01_26_13-17430.pdf,2016,consumer_tort,1,majority,1,1.0,0.231,1
+THOMAS,Sidney R. Thomas,2016_01_27_13-16554.pdf,2016,environment,-1,majority,-1,1.0,0.571,0
+REINHARDT,Stephen Reinhardt,2016_01_27_13-16554.pdf,2016,environment,-1,majority,-1,1.0,0.571,0
+RAWLINSON,Johnnie B. Rawlinson,2016_01_27_14-50154.pdf,2016,criminal,-1,majority,-1,0.6,0.526,0
+NGUYEN,Jacqueline H. Nguyen,2016_01_27_14-50154.pdf,2016,criminal,-1,majority,-1,0.6,0.526,0
+PONSOR,Michael A. Ponsor,2016_01_27_14-50154.pdf,2016,criminal,-1,majority,-1,0.6,0.526,0
+PAEZ,Richard A. Paez,2016_01_28_13-16402.pdf,2016,consumer_tort,-1,majority,-1,1.0,0.291,0
+MURGUIA,Mary H. Murguia,2016_01_28_13-16402.pdf,2016,consumer_tort,-1,majority,-1,1.0,0.291,0
+HURWITZ,Andrew D. Hurwitz,2016_01_28_13-16402.pdf,2016,consumer_tort,-1,majority,-1,1.0,0.291,0
+REINHARDT,Stephen Reinhardt,2016_01_29_13-56223.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+CLIFTON,Richard R. Clifton,2016_01_29_13-56223.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+PREGERSON,Harry Pregerson,2016_01_29_14-55897.pdf,2016,criminal,1,majority,1,0.6,0.686,0
+TROTT,Stephen S. Trott,2016_01_29_14-55897.pdf,2016,criminal,1,majority,1,0.6,0.686,0
+STAFFORD,William H. Stafford,2016_01_29_14-55897.pdf,2016,criminal,1,majority,1,0.6,0.686,0
+PREGERSON,Harry Pregerson,2016_02_01_13-56838.pdf,2016,consumer_tort,0,majority,0,1.0,0.0,0
+CALLAHAN,Consuelo M. Callahan,2016_02_01_13-56838.pdf,2016,consumer_tort,0,majority,0,1.0,0.0,0
+HURWITZ,Andrew D. Hurwitz,2016_02_01_13-56838.pdf,2016,consumer_tort,0,majority,0,1.0,0.0,0
+RAWLINSON,Johnnie B. Rawlinson,2016_02_02_13-70414.pdf,2016,immigration,-1,majority,-1,1.5,0.765,0
+NGUYEN,Jacqueline H. Nguyen,2016_02_02_13-70414.pdf,2016,immigration,-1,majority,-1,1.5,0.765,0
+PONSOR,Michael A. Ponsor,2016_02_02_13-70414.pdf,2016,immigration,-1,majority,-1,1.5,0.765,0
+GOULD,Ronald M. Gould,2016_02_02_13-70620.pdf,2016,immigration,1,majority,1,1.5,0.655,0
+BERZON,Marsha S. Berzon,2016_02_02_13-70620.pdf,2016,immigration,1,majority,1,1.5,0.655,0
+ZOUHARY,Jack Zouhary,2016_02_02_13-70620.pdf,2016,immigration,1,majority,1,1.5,0.655,0
+GOULD,Ronald M. Gould,2016_02_03_13-56857.pdf,2016,police,1,majority,1,1.0,0.353,0
+BERZON,Marsha S. Berzon,2016_02_03_13-56857.pdf,2016,police,1,majority,1,1.0,0.353,0
+ZOUHARY,Jack Zouhary,2016_02_03_13-56857.pdf,2016,police,1,majority,1,1.0,0.353,0
+SCHROEDER,Mary M. Schroeder,2016_02_04_96-99025.pdf,2016,death_penalty,1,majority,1,1.5,0.603,1
+REINHARDT,Stephen Reinhardt,2016_02_04_96-99025.pdf,2016,death_penalty,1,majority,1,1.5,0.603,1
+CALLAHAN,Consuelo M. Callahan,2016_02_04_96-99025.pdf,2016,death_penalty,1,dissent,-1,1.5,0.603,1
+MELLOY,Michael J. Melloy,2016_02_05_13-17380.pdf,2016,benefits,-1,majority,-1,1.0,0.8,0
+IKUTA,Sandra S. Ikuta,2016_02_05_13-17380.pdf,2016,benefits,-1,majority,-1,1.0,0.8,0
+HURWITZ,Andrew D. Hurwitz,2016_02_05_13-17380.pdf,2016,benefits,-1,majority,-1,1.0,0.8,0
+KOZINSKI,Alex Kozinski,2016_02_05_14-10113.pdf,2016,criminal,1,majority,1,0.6,0.343,0
+TALLMAN,Richard C. Tallman,2016_02_05_14-10113.pdf,2016,criminal,1,majority,1,0.6,0.343,0
+ROSENTHAL,Lee H. Rosenthal,2016_02_05_14-10113.pdf,2016,criminal,1,majority,1,0.6,0.343,0
+CLIFTON,Richard R. Clifton,2016_02_08_13-60038.pdf,2016,neutral:bankruptcy,0,dissent_in_part,0,0.0,0.39999999999999997,1
+NRSMITH,N. Randy Smith,2016_02_08_13-60038.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,1
+LASNIK,Robert S. Lasnik,2016_02_08_13-60038.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,1
+THOMAS,Sidney R. Thomas,2016_02_09_13-55130.pdf,2016,criminal,0,majority,0,0.6,0.0,1
+MSMITH,Milan D. Smith,2016_02_09_13-55130.pdf,2016,criminal,0,dissent,0,0.6,0.0,1
+CHRISTEN,Morgan Christen,2016_02_09_13-55130.pdf,2016,criminal,0,majority,0,0.6,0.0,1
+REINHARDT,Stephen Reinhardt,2016_02_11_09-99005.pdf,2016,criminal,-1,majority,-1,0.6,0.686,0
+CALLAHAN,Consuelo M. Callahan,2016_02_11_09-99005.pdf,2016,criminal,-1,majority,-1,0.6,0.686,0
+LEAVY,Edward Leavy,2016_02_12_14-35368.pdf,2016,neutral:commercial,0,majority,0,0.0,0.42857142857142855,1
+GRABER,Susan P. Graber,2016_02_12_14-35368.pdf,2016,neutral:commercial,0,dissent,0,0.0,0.42857142857142855,1
+TALLMAN,Richard C. Tallman,2016_02_12_14-35368.pdf,2016,neutral:commercial,0,majority,0,0.0,0.42857142857142855,1
+WALLACE,J. Clifford Wallace,2016_02_16_12-17718.pdf,2016,unclassified,0,majority,0,0.0,0.0,1
+MSMITH,Milan D. Smith,2016_02_16_12-17718.pdf,2016,unclassified,0,majority,0,0.0,0.0,1
+WATFORD,Paul J. Watford,2016_02_16_12-17718.pdf,2016,unclassified,0,dissent,0,0.0,0.0,1
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_02_17_11-56986.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+PAEZ,Richard A. Paez,2016_02_17_11-56986.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+IKUTA,Sandra S. Ikuta,2016_02_17_11-56986.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+WALLACE,J. Clifford Wallace,2016_02_17_14-30132.pdf,2016,benefits,1,dissent_in_part,0,1.0,0.408,1
+KLEINFELD,Andrew J. Kleinfeld,2016_02_17_14-30132.pdf,2016,benefits,1,majority,1,1.0,0.408,1
+CHRISTEN,Morgan Christen,2016_02_17_14-30132.pdf,2016,benefits,1,majority,1,1.0,0.408,1
+RAWLINSON,Johnnie B. Rawlinson,2016_02_17_14-55102.pdf,2016,criminal,-1,majority,-1,0.6,0.395,0
+NGUYEN,Jacqueline H. Nguyen,2016_02_17_14-55102.pdf,2016,criminal,-1,majority,-1,0.6,0.395,0
+PONSOR,Michael A. Ponsor,2016_02_17_14-55102.pdf,2016,criminal,-1,majority,-1,0.6,0.395,0
+SCHROEDER,Mary M. Schroeder,2016_02_17_96-99025.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+REINHARDT,Stephen Reinhardt,2016_02_17_96-99025.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+CALLAHAN,Consuelo M. Callahan,2016_02_17_96-99025.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_02_18_12-72099.pdf,2016,immigration,-1,majority,-1,0.75,0.8,0
+RAWLINSON,Johnnie B. Rawlinson,2016_02_18_12-72099.pdf,2016,immigration,-1,majority,-1,0.75,0.8,0
+GLEASON,Sharon L. Gleason,2016_02_18_12-72099.pdf,2016,immigration,-1,majority,-1,0.75,0.8,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_02_18_13-17603.pdf,2016,criminal,-1,majority,-1,0.6,0.704,0
+IKUTA,Sandra S. Ikuta,2016_02_18_13-17603.pdf,2016,criminal,-1,majority,-1,0.6,0.704,0
+TEILBORG,James A. Teilborg,2016_02_18_13-17603.pdf,2016,criminal,-1,majority,-1,0.6,0.704,0
+THOMAS,Sidney R. Thomas,2016_02_22_13-15442.pdf,2016,unclassified,0,majority,0,0.0,0.0,1
+GRABER,Susan P. Graber,2016_02_22_13-15442.pdf,2016,unclassified,0,majority,0,0.0,0.0,1
+BENSON,Dee V. Benson,2016_02_22_13-15442.pdf,2016,unclassified,0,dissent_in_part,0,0.0,0.0,1
+SILVERMAN,Barry G. Silverman,2016_02_22_14-15031.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+TALLMAN,Richard C. Tallman,2016_02_22_14-15031.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+LASNIK,Robert S. Lasnik,2016_02_22_14-15031.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+GRABER,Susan P. Graber,2016_02_22_14-15613.pdf,2016,criminal,-1,majority,-1,0.6,0.434,0
+CALLAHAN,Consuelo M. Callahan,2016_02_22_14-15613.pdf,2016,criminal,-1,majority,-1,0.6,0.434,0
+BEA,Carlos T. Bea,2016_02_22_14-15613.pdf,2016,criminal,-1,majority,-1,0.6,0.434,0
+PREGERSON,Harry Pregerson,2016_02_23_13-35765.pdf,2016,regulation,-1,majority,-1,1.0,0.389,1
+NRSMITH,N. Randy Smith,2016_02_23_13-35765.pdf,2016,regulation,-1,dissent,1,1.0,0.389,1
+OWENS,John B. Owens,2016_02_23_13-35765.pdf,2016,regulation,-1,majority,-1,1.0,0.389,1
+PREGERSON,Harry Pregerson,2016_02_23_13-56453.pdf,2016,discrimination,-1,majority,-1,1.0,0.326,0
+TROTT,Stephen S. Trott,2016_02_23_13-56453.pdf,2016,discrimination,-1,majority,-1,1.0,0.326,0
+STAFFORD,William H. Stafford,2016_02_23_13-56453.pdf,2016,discrimination,-1,majority,-1,1.0,0.326,0
+BERZON,Marsha S. Berzon,2016_02_24_13-15218.pdf,2016,immigration,-1,dissent,1,0.75,0.343,1
+BYBEE,Jay S. Bybee,2016_02_24_13-15218.pdf,2016,immigration,-1,majority,-1,0.75,0.343,1
+OWENS,John B. Owens,2016_02_24_13-15218.pdf,2016,immigration,-1,majority,-1,0.75,0.343,1
+BERZON,Marsha S. Berzon,2016_02_24_13-70366.pdf,2016,environment,1,majority,1,1.0,0.326,0
+BYBEE,Jay S. Bybee,2016_02_24_13-70366.pdf,2016,environment,1,majority,1,1.0,0.326,0
+OWENS,John B. Owens,2016_02_24_13-70366.pdf,2016,environment,1,majority,1,1.0,0.326,0
+MELLOY,Michael J. Melloy,2016_02_25_14-10497.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+IKUTA,Sandra S. Ikuta,2016_02_25_14-10497.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+HURWITZ,Andrew D. Hurwitz,2016_02_25_14-10497.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+REINHARDT,Stephen Reinhardt,2016_02_25_14-16827.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+TASHIMA,A. Wallace Tashima,2016_02_25_14-16827.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+RAWLINSON,Johnnie B. Rawlinson,2016_02_25_14-16827.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+SCHROEDER,Mary M. Schroeder,2016_02_26_12-71773.pdf,2016,immigration,1,dissent,-1,1.5,0.8,1
+FRIEDLAND,Michelle T. Friedland,2016_02_26_12-71773.pdf,2016,immigration,1,majority,1,1.5,0.8,1
+CHHABRIA,Vince Chhabria,2016_02_26_12-71773.pdf,2016,immigration,1,majority,1,1.5,0.8,1
+NELSON,Dorothy W. Nelson,2016_02_26_13-57182.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+CALLAHAN,Consuelo M. Callahan,2016_02_26_13-57182.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+NRSMITH,N. Randy Smith,2016_02_26_13-57182.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+REINHARDT,Stephen Reinhardt,2016_03_01_14-10400.pdf,2016,criminal,-1,majority,-1,0.6,0.343,1
+TASHIMA,A. Wallace Tashima,2016_03_01_14-10400.pdf,2016,criminal,-1,majority,-1,0.6,0.343,1
+CALLAHAN,Consuelo M. Callahan,2016_03_01_14-10400.pdf,2016,criminal,-1,dissent,1,0.6,0.343,1
+GRABER,Susan P. Graber,2016_03_02_13-10397.pdf,2016,criminal,-1,majority,-1,0.6,0.393,1
+WATFORD,Paul J. Watford,2016_03_02_13-10397.pdf,2016,criminal,-1,majority,-1,0.6,0.393,1
+FRIEDMAN,Paul L. Friedman,2016_03_02_13-10397.pdf,2016,criminal,-1,dissent,1,0.6,0.393,1
+GOULD,Ronald M. Gould,2016_03_02_13-56686.pdf,2016,police,0,majority,0,0.5,0.0,0
+BERZON,Marsha S. Berzon,2016_03_02_13-56686.pdf,2016,police,0,majority,0,0.5,0.0,0
+STEEH,George Caram Steeh,2016_03_02_13-56686.pdf,2016,police,0,majority,0,0.5,0.0,0
+FISHER,Raymond C. Fisher,2016_03_02_14-35445.pdf,2016,environment,1,majority,1,1.0,0.694,0
+BERZON,Marsha S. Berzon,2016_03_02_14-35445.pdf,2016,environment,1,majority,1,1.0,0.694,0
+WATFORD,Paul J. Watford,2016_03_02_14-35445.pdf,2016,environment,1,majority,1,1.0,0.694,0
+REINHARDT,STEPHEN R. REINHARDT,2016_03_02_14-50355.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+PAEZ,RICHARD A. PAEZ,2016_03_02_14-50355.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+MSMITH,MILAN D. SMITH,2016_03_02_14-50355.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+CALLAHAN,Consuelo M. Callahan,2016_03_03_12-57064.pdf,2016,consumer_tort,-1,majority,-1,1.0,0.291,0
+WATFORD,Paul J. Watford,2016_03_03_12-57064.pdf,2016,consumer_tort,-1,majority,-1,1.0,0.291,0
+OWENS,John B. Owens,2016_03_03_12-57064.pdf,2016,consumer_tort,-1,majority,-1,1.0,0.291,0
+CHRISTEN,Morgan Christen,2016_03_03_13-16239.pdf,2016,discrimination,0,majority,0,1.0,0.0,0
+FRIEDLAND,Michelle T. Friedland,2016_03_03_13-16239.pdf,2016,discrimination,0,majority,0,1.0,0.0,0
+LEMELLE,Ivan L.R. Lemelle,2016_03_03_13-16239.pdf,2016,discrimination,0,majority,0,1.0,0.0,0
+FISHER,Raymond C. Fisher,2016_03_03_13-17071.pdf,2016,criminal,1,majority,1,0.6,0.9,1
+RAWLINSON,Johnnie B. Rawlinson,2016_03_03_13-17071.pdf,2016,criminal,1,dissent,-1,0.6,0.9,1
+MURGUIA,Mary H. Murguia,2016_03_03_13-17071.pdf,2016,criminal,1,majority,1,0.6,0.9,1
+WFLETCHER,William A. Fletcher,2016_03_03_14-30189.pdf,2016,criminal,1,majority,1,0.6,0.8,0
+FISHER,Raymond C. Fisher,2016_03_03_14-30189.pdf,2016,criminal,1,majority,1,0.6,0.8,0
+WILKEN,Claudia Wilken,2016_03_03_14-30189.pdf,2016,criminal,1,majority,1,0.6,0.8,0
+WFLETCHER,William A. Fletcher,2016_03_03_14-50120.pdf,2016,criminal,1,majority,1,0.6,0.608,0
+PAEZ,Richard A. Paez,2016_03_03_14-50120.pdf,2016,criminal,1,majority,1,0.6,0.608,0
+BERZON,Marsha S. Berzon,2016_03_03_14-50120.pdf,2016,criminal,1,majority,1,0.6,0.608,0
+BEA,Carlos T. Bea,2016_03_04_09-99019.pdf,2016,criminal,1,majority,1,0.6,0.594,0
+NRSMITH,N. Randy Smith,2016_03_04_09-99019.pdf,2016,criminal,1,majority,1,0.6,0.594,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_03_04_13-70385.pdf,2016,environment,-1,majority,-1,1.0,0.464,0
+BERZON,Marsha S. Berzon,2016_03_04_13-70385.pdf,2016,environment,-1,majority,-1,1.0,0.464,0
+TALLMAN,Richard C. Tallman,2016_03_04_13-70385.pdf,2016,environment,-1,majority,-1,1.0,0.464,0
+KOZINSKI,Alex Kozinski,2016_03_04_15-35392.pdf,2016,environment,0,majority,0,0.5,0.0,0
+TASHIMA,A. Wallace Tashima,2016_03_04_15-35392.pdf,2016,environment,0,majority,0,0.5,0.0,0
+MSMITH,Milan D. Smith,2016_03_04_15-35392.pdf,2016,environment,0,majority,0,0.5,0.0,0
+NGUYEN,Jacqueline H. Nguyen,2016_03_07_13-35912.pdf,2016,labor,0,majority,0,1.0,0.0,0
+FRIEDLAND,Michelle T. Friedland,2016_03_07_13-35912.pdf,2016,labor,0,majority,0,1.0,0.0,0
+CARNEY,Cormac J. Carney,2016_03_07_13-35912.pdf,2016,labor,0,majority,0,1.0,0.0,0
+SCHROEDER,Mary M. Schroeder,2016_03_07_13-55341.pdf,2016,neutral:commercial,0,majority,0,0.0,0.42857142857142855,0
+PREGERSON,Harry Pregerson,2016_03_07_13-55341.pdf,2016,neutral:commercial,0,majority,0,0.0,0.42857142857142855,0
+FRIEDLAND,Michelle T. Friedland,2016_03_07_13-55341.pdf,2016,neutral:commercial,0,majority,0,0.0,0.42857142857142855,0
+BERZON,Marsha S. Berzon,2016_03_07_14-55027.pdf,2016,criminal,-1,majority,-1,0.6,0.343,0
+DAVIS,Andre M. Davis,2016_03_07_14-55027.pdf,2016,criminal,-1,majority,-1,0.6,0.343,0
+OWENS,John B. Owens,2016_03_07_14-55027.pdf,2016,criminal,-1,majority,-1,0.6,0.343,0
+WALLACE,J. Clifford Wallace,2016_03_07_15-15996.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+GRABER,Susan P. Graber,2016_03_07_15-15996.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+BERZON,Marsha S. Berzon,2016_03_07_15-15996.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+WALLACE,J. Clifford Wallace,2016_03_09_11-10029.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+IKUTA,Sandra S. Ikuta,2016_03_09_11-10029.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+WFLETCHER,William A. Fletcher,2016_03_10_12-72668.pdf,2016,immigration,1,majority,1,1.5,0.713,0
+PAEZ,Richard A. Paez,2016_03_10_12-72668.pdf,2016,immigration,1,majority,1,1.5,0.713,0
+BERZON,Marsha S. Berzon,2016_03_10_12-72668.pdf,2016,immigration,1,majority,1,1.5,0.713,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_03_10_13-55328.pdf,2016,death_penalty,0,dissent,0,1.5,0.0,1
+RAWLINSON,Johnnie B. Rawlinson,2016_03_10_13-55328.pdf,2016,death_penalty,0,majority,0,1.5,0.0,1
+BYBEE,Jay S. Bybee,2016_03_10_13-55328.pdf,2016,death_penalty,0,majority,0,1.5,0.0,1
+MSMITH,MILAN D. SMITH,2016_03_10_15-55106.pdf,2016,consumer_tort,1,majority,1,0.5,0.503,0
+WATFORD,PAUL J. WATFORD,2016_03_10_15-55106.pdf,2016,consumer_tort,1,majority,1,0.5,0.503,0
+FRIEDLAND,MICHELLE T. FRIEDLAND,2016_03_10_15-55106.pdf,2016,consumer_tort,1,majority,1,0.5,0.503,0
+REINHARDT,Stephen Reinhardt,2016_03_14_13-16081.pdf,2016,discrimination,-1,majority,-1,1.0,0.693,0
+TASHIMA,A. Wallace Tashima,2016_03_14_13-16081.pdf,2016,discrimination,-1,majority,-1,1.0,0.693,0
+CALLAHAN,Consuelo M. Callahan,2016_03_14_13-16081.pdf,2016,discrimination,-1,majority,-1,1.0,0.693,0
+NELSON,Dorothy W. Nelson,2016_03_14_13-36217.pdf,2016,police,-1,majority,-1,1.0,0.304,0
+TASHIMA,A. Wallace Tashima,2016_03_14_13-36217.pdf,2016,police,-1,majority,-1,1.0,0.304,0
+CLIFTON,Richard R. Clifton,2016_03_14_13-36217.pdf,2016,police,-1,majority,-1,1.0,0.304,0
+CANBY,William C. Canby,2016_03_14_14-35051.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+BYBEE,Jay S. Bybee,2016_03_14_14-35051.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+WATFORD,Paul J. Watford,2016_03_14_14-35051.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+GRABER,Susan P. Graber,2016_03_14_15-35617.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+RAWLINSON,Johnnie B. Rawlinson,2016_03_14_15-35617.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+FRIEDLAND,Michelle T. Friedland,2016_03_14_15-35617.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+BENAVIDES,Fortunato P. Benavides,2016_03_15_12-55667.pdf,2016,death_penalty,-1,majority,-1,1.5,0.416,0
+CLIFTON,Richard R. Clifton,2016_03_15_12-55667.pdf,2016,death_penalty,-1,majority,-1,1.5,0.416,0
+KOZINSKI,Alex Kozinski,2016_03_15_13-56091.pdf,2016,neutral:commercial,0,majority,0,0.0,0.8666666666666667,1
+CALLAHAN,Consuelo M. Callahan,2016_03_15_13-56091.pdf,2016,neutral:commercial,0,dissent,0,0.0,0.8666666666666667,1
+KORMAN,Edward R. Korman,2016_03_15_13-56091.pdf,2016,neutral:commercial,0,majority,0,0.0,0.8666666666666667,1
+IKUTA,Sandra S. Ikuta,2016_03_16_14-56212.pdf,2016,discrimination,-1,majority,-1,1.0,0.326,0
+PRATT,Robert W. Pratt,2016_03_16_14-56212.pdf,2016,discrimination,-1,majority,-1,1.0,0.326,0
+TALLMAN,Richard C. Tallman,2016_03_17_13-16106.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,1
+MSMITH,Milan D. Smith,2016_03_17_13-16106.pdf,2016,neutral:trademark_copyright,0,dissent_in_part,0,0.0,0.5714285714285714,1
+MURGUIA,Mary H. Murguia,2016_03_17_13-16106.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,1
+FARRIS,Jerome Farris,2016_03_17_13-56644.pdf,2016,consumer_tort,-1,majority,-1,1.0,0.6,0
+TASHIMA,A. Wallace Tashima,2016_03_17_13-56644.pdf,2016,consumer_tort,-1,majority,-1,1.0,0.6,0
+BYBEE,Jay S. Bybee,2016_03_17_13-56644.pdf,2016,consumer_tort,-1,majority,-1,1.0,0.6,0
+WALLACE,J. Clifford Wallace,2016_03_21_12-70870.pdf,2016,immigration,0,majority,0,1.5,0.0,0
+SILVERMAN,Barry G. Silverman,2016_03_21_12-70870.pdf,2016,immigration,0,majority,0,1.5,0.0,0
+CHRISTEN,Morgan B. Christen,2016_03_21_12-70870.pdf,2016,immigration,0,majority,0,1.5,0.0,0
+PREGERSON,Harry Pregerson,2016_03_21_12-71142.pdf,2016,immigration,1,majority,1,1.5,0.8,0
+CALLAHAN,Consuelo M. Callahan,2016_03_21_12-71142.pdf,2016,immigration,1,majority,1,1.5,0.8,0
+BASTIAN,Stanley Allen Bastian,2016_03_21_12-71142.pdf,2016,immigration,1,majority,1,1.5,0.8,0
+THOMAS,Sidney R. Thomas,2016_03_21_13-16273.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+REINHARDT,Stephen Reinhardt,2016_03_21_13-16273.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+CHRISTEN,Morgan Christen,2016_03_21_13-16273.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+THOMAS,Sidney R. Thomas,2016_03_21_13-16273ao.pdf,2016,criminal,1,majority,1,0.6,0.686,0
+REINHARDT,Stephen Reinhardt,2016_03_21_13-16273ao.pdf,2016,criminal,1,majority,1,0.6,0.686,0
+CHRISTEN,Morgan Christen,2016_03_21_13-16273ao.pdf,2016,criminal,1,majority,1,0.6,0.686,0
+KOZINSKI,Alex Kozinski,2016_03_21_14-30204.pdf,2016,criminal,1,majority,1,0.6,0.8,0
+WFLETCHER,William A. Fletcher,2016_03_21_14-30204.pdf,2016,criminal,1,majority,1,0.6,0.8,0
+FISHER,Raymond C. Fisher,2016_03_21_14-30204.pdf,2016,criminal,1,majority,1,0.6,0.8,0
+WFLETCHER,William A. Fletcher,2016_03_22_14-10365.pdf,2016,criminal,1,majority,1,0.3,0.424,0
+BERZON,Marsha S. Berzon,2016_03_22_14-10365.pdf,2016,criminal,1,majority,1,0.3,0.424,0
+BEA,Carlos T. Bea,2016_03_22_14-10365.pdf,2016,criminal,1,majority,1,0.3,0.424,0
+HAWKINS,Michael Daly Hawkins,2016_03_22_14-35555.pdf,2016,labor,1,majority,1,0.5,0.257,0
+TALLMAN,Richard C. Tallman,2016_03_22_14-35555.pdf,2016,labor,1,majority,1,0.5,0.257,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_03_23_13-35747.pdf,2016,discrimination,0,majority,0,1.0,0.0,0
+TASHIMA,A. Wallace Tashima,2016_03_23_13-35747.pdf,2016,discrimination,0,majority,0,1.0,0.0,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_03_23_14-16928.pdf,2016,death_penalty,0,majority,0,0.75,0.0,0
+SILVERMAN,Barry G. Silverman,2016_03_23_14-16928.pdf,2016,death_penalty,0,majority,0,0.75,0.0,0
+BEA,Carlos T. Bea,2016_03_23_14-16928.pdf,2016,death_penalty,0,majority,0,0.75,0.0,0
+REINHARDT,Stephen Reinhardt,2016_03_24_12-73289.pdf,2016,immigration,0,majority,0,0.75,0.0,1
+CLIFTON,Richard R. Clifton,2016_03_24_12-73289.pdf,2016,immigration,0,dissent,0,0.75,0.0,1
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_03_24_13-15604.pdf,2016,labor,0,majority,0,1.0,0.0,0
+IKUTA,Sandra S. Ikuta,2016_03_24_13-15604.pdf,2016,labor,0,majority,0,1.0,0.0,0
+BURNS,Larry A. Burns,2016_03_24_13-15604.pdf,2016,labor,0,majority,0,1.0,0.0,0
+WALLACE,J. Clifford Wallace,2016_03_25_11-60039.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,1
+LEAVY,Edward Leavy,2016_03_25_11-60039.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,1
+BYBEE,Jay S. Bybee,2016_03_25_11-60039.pdf,2016,neutral:bankruptcy,0,dissent_in_part,0,0.0,0.5714285714285714,1
+REINHARDT,Stephen Reinhardt,2016_03_25_13-16159.pdf,2016,discrimination,0,majority,0,0.5,0.0,0
+TASHIMA,A. Wallace Tashima,2016_03_25_13-16159.pdf,2016,discrimination,0,majority,0,0.5,0.0,0
+CALLAHAN,Consuelo M. Callahan,2016_03_25_13-16159.pdf,2016,discrimination,0,majority,0,0.5,0.0,0
+WALLACE,J. Clifford Wallace,2016_03_28_12-17607.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+KOZINSKI,Alex Kozinski,2016_03_28_12-17607.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_03_28_12-17607.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+GRABER,Susan P. Graber,2016_03_28_14-10557.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+BYBEE,Jay S. Bybee,2016_03_28_14-10557.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+CHRISTEN,Morgan Christen,2016_03_28_14-10557.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+SCHROEDER,Mary M. Schroeder,2016_03_28_14-56101.pdf,2016,consumer_tort,-1,majority,-1,1.0,0.571,0
+BYBEE,Jay S. Bybee,2016_03_28_14-56101.pdf,2016,consumer_tort,-1,majority,-1,1.0,0.571,0
+TIGAR,Jon S. Tigar,2016_03_28_14-56101.pdf,2016,consumer_tort,-1,majority,-1,1.0,0.571,0
+REINHARDT,Stephen Reinhardt,2016_03_29_13-10637.pdf,2016,criminal,1,majority,1,0.6,0.9,0
+FERNANDEZ,Ferdinand F. Fernandez,2016_03_29_13-10637.pdf,2016,criminal,1,majority,1,0.6,0.9,0
+CLIFTON,Richard R. Clifton,2016_03_29_13-10637.pdf,2016,criminal,1,majority,1,0.6,0.9,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_03_29_13-16517.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+SILVERMAN,Barry G. Silverman,2016_03_29_13-16517.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+BEA,Carlos T. Bea,2016_03_29_13-16517.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+TALLMAN,Richard C. Tallman,2016_03_29_14-35384.pdf,2016,criminal,1,majority,1,0.6,0.48,0
+GLEASON,Sharon L. Gleason,2016_03_29_14-35384.pdf,2016,criminal,1,majority,1,0.6,0.48,0
+PREGERSON,Harry Pregerson,2016_03_30_12-57234.pdf,2016,environment,1,majority,1,1.0,0.8,1
+NGUYEN,Jacqueline H. Nguyen,2016_03_30_12-57234.pdf,2016,environment,1,majority,1,1.0,0.8,1
+CARR,James G. Carr,2016_03_30_12-57234.pdf,2016,environment,1,dissent,-1,1.0,0.8,1
+GRABER,Susan P. Graber,2016_03_30_14-10078.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+BYBEE,Jay S. Bybee,2016_03_30_14-10078.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+CHRISTEN,Morgan Christen,2016_03_30_14-10078.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+KOZINSKI,Alex Kozinski,2016_03_31_13-56762.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_03_31_13-56762.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+BYBEE,Jay S. Bybee,2016_03_31_13-56762.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+FISHER,Raymond C. Fisher,2016_03_31_14-30249.pdf,2016,criminal,-1,majority,-1,0.6,0.686,0
+BERZON,Marsha S. Berzon,2016_03_31_14-30249.pdf,2016,criminal,-1,majority,-1,0.6,0.686,0
+WATFORD,Paul J. Watford,2016_03_31_14-30249.pdf,2016,criminal,-1,majority,-1,0.6,0.686,0
+REINHARDT,Stephen Reinhardt,2016_04_01_13-56141.pdf,2016,police,1,majority,1,1.0,0.8,1
+TASHIMA,A. Wallace Tashima,2016_04_01_13-56141.pdf,2016,police,1,majority,1,1.0,0.8,1
+CLIFTON,Richard R. Clifton,2016_04_01_13-56141.pdf,2016,police,1,dissent,-1,1.0,0.8,1
+REINHARDT,Stephen Reinhardt,2016_04_01_14-50576.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+MURGUIA,Mary H. Murguia,2016_04_01_14-50576.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+OWENS,John B. Owens,2016_04_01_14-50576.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+PREGERSON,Harry Pregerson,2016_04_01_14-55897.pdf,2016,criminal,1,majority,1,0.6,0.686,0
+TROTT,Stephen S. Trott,2016_04_01_14-55897.pdf,2016,criminal,1,majority,1,0.6,0.686,0
+STAFFORD,William H. Stafford,2016_04_01_14-55897.pdf,2016,criminal,1,majority,1,0.6,0.686,0
+GRABER,Susan P. Graber,2016_04_04_13-56577.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
+GOULD,Ronald M. Gould,2016_04_04_13-56577.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
+DANIEL,Wiley Y. Daniel,2016_04_04_13-56577.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
+BERZON,Marsha S. Berzon,2016_04_04_14-55243.pdf,2016,consumer_tort,-1,majority,-1,0.5,0.206,0
+OWENS,John B. Owens,2016_04_04_14-55243.pdf,2016,consumer_tort,-1,majority,-1,0.5,0.206,0
+MARBLEY,Algenon L. Marbley,2016_04_04_14-55243.pdf,2016,consumer_tort,-1,majority,-1,0.5,0.206,0
+FERNANDEZ,Ferdinand F. Fernandez,2016_04_05_13-55889.pdf,2016,police,-1,majority,-1,1.0,0.9,1
+FISHER,Raymond C. Fisher,2016_04_05_13-55889.pdf,2016,police,-1,majority,-1,1.0,0.9,1
+BEA,Carlos T. Bea,2016_04_05_13-55889.pdf,2016,police,-1,dissent_in_part,0,1.0,0.9,1
+PREGERSON,Harry Pregerson,2016_04_05_15-15307.pdf,2016,immigration,1,majority,1,1.5,0.9,0
+BERZON,Marsha S. Berzon,2016_04_05_15-15307.pdf,2016,immigration,1,majority,1,1.5,0.9,0
+CHRISTEN,Morgan Christen,2016_04_05_15-15307.pdf,2016,immigration,1,majority,1,1.5,0.9,0
+SCHROEDER,Mary M. Schroeder,2016_04_06_13-15710.pdf,2016,unclassified,0,majority,0,0.0,0.0,1
+IKUTA,Sandra S. Ikuta,2016_04_06_13-15710.pdf,2016,unclassified,0,dissent,0,0.0,0.0,1
+CHRISTEN,Morgan Christen,2016_04_06_13-15710.pdf,2016,unclassified,0,majority,0,0.0,0.0,1
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_04_06_14-15143.pdf,2016,religion,-1,majority,-1,0.75,0.8,0
+TALLMAN,Richard C. Tallman,2016_04_06_14-15143.pdf,2016,religion,-1,majority,-1,0.75,0.8,0
+MSMITH,Milan D. Smith,2016_04_06_14-15143.pdf,2016,religion,-1,majority,-1,0.75,0.8,0
+BERZON,Marsha S. Berzon,2016_04_07_08-99029.pdf,2016,criminal,-1,dissent_in_part,0,0.6,0.687,1
+CALLAHAN,Consuelo M. Callahan,2016_04_07_08-99029.pdf,2016,criminal,-1,dissent_in_part,0,0.6,0.687,1
+BEA,Carlos T. Bea,2016_04_07_08-99029.pdf,2016,criminal,-1,majority,-1,0.6,0.687,1
+WFLETCHER,William A. Fletcher,2016_04_07_13-16279.pdf,2016,speech,0,majority,0,1.0,0.39999999999999997,0
+BERZON,Marsha S. Berzon,2016_04_07_13-16279.pdf,2016,speech,0,majority,0,1.0,0.39999999999999997,0
+BEA,Carlos T. Bea,2016_04_07_13-16279.pdf,2016,speech,0,majority,0,1.0,0.39999999999999997,0
+KOZINSKI,Alex Kozinski,2016_04_08_12-17241.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,1
+PAEZ,Richard A. Paez,2016_04_08_12-17241.pdf,2016,neutral:bankruptcy,0,dissent,0,0.0,0.5714285714285714,1
+CLIFTON,Richard R. Clifton,2016_04_08_12-17241.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,1
+GOULD,Ronald M. Gould,2016_04_08_13-56857.pdf,2016,police,1,majority,1,1.0,0.353,0
+BERZON,Marsha S. Berzon,2016_04_08_13-56857.pdf,2016,police,1,majority,1,1.0,0.353,0
+ZOUHARY,Jack Zouhary,2016_04_08_13-56857.pdf,2016,police,1,majority,1,1.0,0.353,0
+WALLACE,J. Clifford Wallace,2016_04_08_15-71668.pdf,2016,neutral:civil_procedure,0,majority,0,0.0,0.42857142857142855,0
+NELSON,Dorothy W. Nelson,2016_04_08_15-71668.pdf,2016,neutral:civil_procedure,0,majority,0,0.0,0.42857142857142855,0
+CLIFTON,Richard R. Clifton,2016_04_08_15-71668.pdf,2016,neutral:civil_procedure,0,majority,0,0.0,0.42857142857142855,0
+GRABER,Susan P. Graber,2016_04_11_13-17131.pdf,2016,foia,1,majority,1,0.8,0.8,0
+MURGUIA,Mary H. Murguia,2016_04_11_13-17131.pdf,2016,foia,1,majority,1,0.8,0.8,0
+TROTT,Stephen S. Trott,2016_04_11_13-56264.pdf,2016,benefits,0,majority,0,1.0,0.0,0
+KLEINFELD,Andrew J. Kleinfeld,2016_04_11_13-56264.pdf,2016,benefits,0,majority,0,1.0,0.0,0
+CALLAHAN,Consuelo M. Callahan,2016_04_11_13-56264.pdf,2016,benefits,0,majority,0,1.0,0.0,0
+WFLETCHER,William A. Fletcher,2016_04_11_14-10370.pdf,2016,criminal,1,majority,1,0.6,0.68,0
+BERZON,Marsha S. Berzon,2016_04_11_14-10370.pdf,2016,criminal,1,majority,1,0.6,0.68,0
+BEA,Carlos T. Bea,2016_04_11_14-10370.pdf,2016,criminal,1,majority,1,0.6,0.68,0
+SILVERMAN,Barry G. Silverman,2016_04_12_13-16816.pdf,2016,consumer_tort,-1,majority,-1,0.5,0.8,0
+FISHER,Raymond C. Fisher,2016_04_12_13-16816.pdf,2016,consumer_tort,-1,majority,-1,0.5,0.8,0
+TALLMAN,Richard C. Tallman,2016_04_12_13-16816.pdf,2016,consumer_tort,-1,majority,-1,0.5,0.8,0
+FISHER,Raymond C. Fisher,2016_04_12_14-30208.pdf,2016,criminal,1,majority,1,0.6,0.514,0
+BERZON,Marsha S. Berzon,2016_04_12_14-30208.pdf,2016,criminal,1,majority,1,0.6,0.514,0
+WATFORD,Paul J. Watford,2016_04_12_14-30208.pdf,2016,criminal,1,majority,1,0.6,0.514,0
+KOZINSKI,Alex Kozinski,2016_04_12_14-50315.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_04_12_14-50315.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+BYBEE,Jay S. Bybee,2016_04_12_14-50315.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+FISHER,Raymond C. Fisher,2016_04_12_14-50384.pdf,2016,criminal,1,majority,1,0.6,0.607,1
+BYBEE,Jay S. Bybee,2016_04_12_14-50384.pdf,2016,criminal,1,dissent_in_part,0,0.6,0.607,1
+FOOTE,Elizabeth E. Foote,2016_04_12_14-50384.pdf,2016,criminal,1,majority,1,0.6,0.607,1
+GOODWIN,Alfred T. Goodwin,2016_04_13_10-56406.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_04_13_10-56406.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+ZOUHARY,Jack Zouhary,2016_04_13_10-56406.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+CLIFTON,Richard R. Clifton,2016_04_13_15-50289.pdf,2016,criminal,-1,majority,-1,0.6,0.454,0
+IKUTA,Sandra S. Ikuta,2016_04_13_15-50289.pdf,2016,criminal,-1,majority,-1,0.6,0.454,0
+BLOCK,Frederic Block,2016_04_13_15-50289.pdf,2016,criminal,-1,majority,-1,0.6,0.454,0
+CLIFTON,Richard R. Clifton,2016_04_14_13-56385.pdf,2016,criminal,-1,majority,-1,0.6,0.579,0
+CALLAHAN,Consuelo M. Callahan,2016_04_14_13-56385.pdf,2016,criminal,-1,majority,-1,0.6,0.579,0
+IKUTA,Sandra S. Ikuta,2016_04_14_13-56385.pdf,2016,criminal,-1,majority,-1,0.6,0.579,0
+IKUTA,Sandra S. Ikuta,2016_04_14_13-56484.pdf,2016,unclassified,0,dissent,0,0.0,0.0,1
+OWENS,John B. Owens,2016_04_14_13-56484.pdf,2016,unclassified,0,majority,0,0.0,0.0,1
+SESSIONS,William K. Sessions,2016_04_14_13-56484.pdf,2016,unclassified,0,majority,0,0.0,0.0,1
+TASHIMA,A. Wallace Tashima,2016_04_14_14-55651.pdf,2016,discrimination,-1,majority,-1,1.0,0.8,0
+SILVERMAN,Barry G. Silverman,2016_04_14_14-55651.pdf,2016,discrimination,-1,majority,-1,1.0,0.8,0
+GRABER,Susan P. Graber,2016_04_14_14-55651.pdf,2016,discrimination,-1,majority,-1,1.0,0.8,0
+BERZON,Marsha S. Berzon,2016_04_14_14-56622.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
+OWENS,John B. Owens,2016_04_14_14-56622.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
+MARBLEY,Algenon L. Marbley,2016_04_14_14-56622.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
+TALLMAN,Richard C. Tallman,2016_04_15_14-35384.pdf,2016,criminal,1,majority,1,0.6,0.48,0
+GLEASON,Sharon L. Gleason,2016_04_15_14-35384.pdf,2016,criminal,1,majority,1,0.6,0.48,0
+BERZON,Marsha S. Berzon,2016_04_20_14-55263.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+OWENS,John B. Owens,2016_04_20_14-55263.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+MARBLEY,Algenon L. Marbley,2016_04_20_14-55263.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+GOULD,Ronald M. Gould,2016_04_20_15-50300.pdf,2016,prison,1,majority,1,1.0,0.32,0
+BERZON,Marsha S. Berzon,2016_04_20_15-50300.pdf,2016,prison,1,majority,1,1.0,0.32,0
+STEEH,George Caram Steeh,2016_04_20_15-50300.pdf,2016,prison,1,majority,1,1.0,0.32,0
+KOZINSKI,Alex Kozinski,2016_04_21_12-17241.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+PAEZ,Richard A. Paez,2016_04_21_12-17241.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+CLIFTON,Richard R. Clifton,2016_04_21_12-17241.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+KOZINSKI,Alex Kozinski,2016_04_21_13-56379.pdf,2016,benefits,1,majority,1,1.0,0.457,1
+IKUTA,Sandra S. Ikuta,2016_04_21_13-56379.pdf,2016,benefits,1,dissent,-1,1.0,0.457,1
+OWENS,John B. Owens,2016_04_21_13-56379.pdf,2016,benefits,1,majority,1,1.0,0.457,1
+PAEZ,Richard A. Paez,2016_04_28_14-10303.pdf,2016,criminal,-1,dissent,1,0.6,0.503,1
+MURGUIA,Mary H. Murguia,2016_04_28_14-10303.pdf,2016,criminal,-1,majority,-1,0.6,0.503,1
+HURWITZ,Andrew D. Hurwitz,2016_04_28_14-10303.pdf,2016,criminal,-1,majority,-1,0.6,0.503,1
+THOMAS,Sidney R. Thomas,2016_04_29_11-99011.pdf,2016,criminal,0,dissent,0,0.6,0.0,1
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_04_29_11-99011.pdf,2016,criminal,0,majority,0,0.6,0.0,1
+CLIFTON,Richard R. Clifton,2016_04_29_13-74115.pdf,2016,immigration,-1,majority,-1,1.5,0.9,0
+IKUTA,Sandra S. Ikuta,2016_04_29_13-74115.pdf,2016,immigration,-1,majority,-1,1.5,0.9,0
+BLOCK,Frederic Block,2016_04_29_13-74115.pdf,2016,immigration,-1,majority,-1,1.5,0.9,0
+TASHIMA,A. Wallace Tashima,2016_04_29_14-16303.pdf,2016,immigration,1,majority,1,1.5,0.343,0
+WFLETCHER,William A. Fletcher,2016_04_29_14-16303.pdf,2016,immigration,1,majority,1,1.5,0.343,0
+BASTIAN,Stanley Allen Bastian,2016_04_29_14-16303.pdf,2016,immigration,1,majority,1,1.5,0.343,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_05_02_13-55622.pdf,2016,labor,-1,majority,-1,1.0,0.32,0
+TROTT,Stephen S. Trott,2016_05_02_13-55622.pdf,2016,labor,-1,majority,-1,1.0,0.32,0
+BYBEE,Jay S. Bybee,2016_05_02_13-55622.pdf,2016,labor,-1,majority,-1,1.0,0.32,0
+KOZINSKI,Alex Kozinski,2016_05_02_15-35283.pdf,2016,police,-1,majority,-1,1.0,0.231,1
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_05_02_15-35283.pdf,2016,police,-1,majority,-1,1.0,0.231,1
+GOULD,Ronald M. Gould,2016_05_02_15-35283.pdf,2016,police,-1,dissent_in_part,0,1.0,0.231,1
+TASHIMA,A. Wallace Tashima,2016_05_03_15-35257.pdf,2016,neutral:securities_antitrust,0,majority,0,0.0,0.39999999999999997,1
+GILMAN,Ronald Lee Gilman,2016_05_03_15-35257.pdf,2016,neutral:securities_antitrust,0,dissent_in_part,0,0.0,0.39999999999999997,1
+BEA,Carlos T. Bea,2016_05_03_15-35257.pdf,2016,neutral:securities_antitrust,0,majority,0,0.0,0.39999999999999997,1
+RAWLINSON,Johnnie B. Rawlinson,2016_05_04_13-16808.pdf,2016,police,-1,majority,-1,1.0,0.544,0
+PARKER,Barrington D. Parker,2016_05_04_13-16808.pdf,2016,police,-1,majority,-1,1.0,0.544,0
+KLEINFELD,Andrew J. Kleinfeld,2016_05_04_13-55290.pdf,2016,benefits,1,majority,1,0.5,0.32,0
+IKUTA,Sandra S. Ikuta,2016_05_04_13-55290.pdf,2016,benefits,1,majority,1,0.5,0.32,0
+FARRIS,Jerome Farris,2016_05_04_14-50533.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+TYMKOVICH,Timothy M. Tymkovich,2016_05_04_14-50533.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+MSMITH,Milan D. Smith,2016_05_04_14-50533.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+KLEINFELD,Andrew J. Kleinfeld,2016_05_04_14-55558.pdf,2016,benefits,-1,majority,-1,0.5,0.32,0
+IKUTA,Sandra S. Ikuta,2016_05_04_14-55558.pdf,2016,benefits,-1,majority,-1,0.5,0.32,0
+FERNANDEZ,Ferdinand F. Fernandez,2016_05_05_13-55889.pdf,2016,police,1,majority,1,1.0,0.425,1
+FISHER,Raymond C. Fisher,2016_05_05_13-55889.pdf,2016,police,1,majority,1,1.0,0.425,1
+BEA,Carlos T. Bea,2016_05_05_13-55889.pdf,2016,police,1,dissent_in_part,0,1.0,0.425,1
+BEA,Carlos T. Bea,2016_05_06_13-10517.pdf,2016,criminal,1,majority,1,0.6,0.8,1
+IKUTA,Sandra S. Ikuta,2016_05_06_13-10517.pdf,2016,criminal,1,dissent,-1,0.6,0.8,1
+HURWITZ,Andrew D. Hurwitz,2016_05_06_13-10517.pdf,2016,criminal,1,majority,1,0.6,0.8,1
+HAWKINS,Michael Daly Hawkins,2016_05_06_14-36071.pdf,2016,criminal,-1,majority,-1,0.6,0.9,0
+TALLMAN,Richard C. Tallman,2016_05_06_14-36071.pdf,2016,criminal,-1,majority,-1,0.6,0.9,0
+LEFKOW,Joan Humphrey Lefkow,2016_05_06_14-36071.pdf,2016,criminal,-1,majority,-1,0.6,0.9,0
+KLEINFELD,Andrew J. Kleinfeld,2016_05_06_14-50100.pdf,2016,immigration,1,majority,1,1.5,0.508,0
+RAWLINSON,Johnnie B. Rawlinson,2016_05_06_14-50100.pdf,2016,immigration,1,majority,1,1.5,0.508,0
+NGUYEN,Jacqueline H. Nguyen,2016_05_06_14-50100.pdf,2016,immigration,1,majority,1,1.5,0.508,0
+HAWKINS,Michael Daly Hawkins,2016_05_06_15-35462.pdf,2016,prison,-1,majority,-1,0.5,0.322,0
+GLEASON,Sharon L. Gleason,2016_05_06_15-35462.pdf,2016,prison,-1,majority,-1,0.5,0.322,0
+KOZINSKI,Alex Kozinski,2016_05_09_14-55681.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+IKUTA,Sandra S. Ikuta,2016_05_09_14-55681.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+OWENS,John B. Owens,2016_05_09_14-55681.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+SILVERMAN,Barry G. Silverman,2016_05_09_14-55740.pdf,2016,arbitration,1,majority,1,1.0,0.146,0
+GRABER,Susan P. Graber,2016_05_09_14-55740.pdf,2016,arbitration,1,majority,1,1.0,0.146,0
+DORSEY,Jennifer A. Dorsey,2016_05_09_14-55740.pdf,2016,arbitration,1,majority,1,1.0,0.146,0
+GRABER,Susan P. Graber,2016_05_10_14-10510.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+BYBEE,Jay S. Bybee,2016_05_10_14-10510.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+CHRISTEN,Morgan Christen,2016_05_10_14-10510.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+REINHARDT,STEPHEN REINHARDT,2016_05_11_13-57061.pdf,2016,consumer_tort,1,majority,1,0.5,0.686,0
+PAEZ,RICHARD A. PAEZ,2016_05_11_13-57061.pdf,2016,consumer_tort,1,majority,1,0.5,0.686,0
+MSMITH,MILAN D. SMITH,2016_05_11_13-57061.pdf,2016,consumer_tort,1,majority,1,0.5,0.686,0
+RAWLINSON,Johnnie B. Rawlinson,2016_05_11_13-72929.pdf,2016,consumer_tort,-1,majority,-1,0.5,0.257,0
+DAVIS,Andre M. Davis,2016_05_11_13-72929.pdf,2016,consumer_tort,-1,majority,-1,0.5,0.257,0
+CANBY,William C. Canby,2016_05_11_14-73933.pdf,2016,immigration,-1,majority,-1,0.75,0.8,0
+LEAVY,Edward Leavy,2016_05_11_14-73933.pdf,2016,immigration,-1,majority,-1,0.75,0.8,0
+IKUTA,Sandra S. Ikuta,2016_05_11_14-73933.pdf,2016,immigration,-1,majority,-1,0.75,0.8,0
+NOONAN,John T. Noonan,2016_05_12_12-70635.pdf,2016,immigration,1,majority,1,1.5,0.8,0
+GOULD,Ronald M. Gould,2016_05_12_12-70635.pdf,2016,immigration,1,majority,1,1.5,0.8,0
+FRIEDLAND,Michelle T. Friedland,2016_05_12_12-70635.pdf,2016,immigration,1,majority,1,1.5,0.8,0
+BERZON,Marsha S. Berzon,2016_05_12_15-30001.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+WATFORD,Paul J. Watford,2016_05_12_15-30001.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+WALTER,Donald E. Walter,2016_05_12_15-30001.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_05_16_13-17132.pdf,2016,guns,-1,majority,-1,1.5,0.343,1
+SILVERMAN,Barry G. Silverman,2016_05_16_13-17132.pdf,2016,guns,-1,dissent_in_part,0,1.5,0.343,1
+BEA,Carlos T. Bea,2016_05_16_13-17132.pdf,2016,guns,-1,majority,-1,1.5,0.343,1
+NELSON,Dorothy W. Nelson,2016_05_17_14-50509.pdf,2016,criminal,1,majority,1,0.6,0.3,0
+CALLAHAN,Consuelo M. Callahan,2016_05_17_14-50509.pdf,2016,criminal,1,majority,1,0.6,0.3,0
+NRSMITH,N. Randy Smith,2016_05_17_14-50509.pdf,2016,criminal,1,majority,1,0.6,0.3,0
+CLIFTON,Richard R. Clifton,2016_05_18_13-71583.pdf,2016,immigration,-1,majority,-1,0.75,0.9,0
+IKUTA,Sandra S. Ikuta,2016_05_18_13-71583.pdf,2016,immigration,-1,majority,-1,0.75,0.9,0
+BLOCK,Frederic Block,2016_05_18_13-71583.pdf,2016,immigration,-1,majority,-1,0.75,0.9,0
+TALLMAN,Richard C. Tallman,2016_05_18_14-30231.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+GLEASON,Sharon L. Gleason,2016_05_18_14-30231.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+SCHROEDER,Mary M. Schroeder,2016_05_19_12-71773.pdf,2016,immigration,1,dissent,-1,1.5,0.8,1
+FRIEDLAND,Michelle T. Friedland,2016_05_19_12-71773.pdf,2016,immigration,1,majority,1,1.5,0.8,1
+CHHABRIA,Vince Chhabria,2016_05_19_12-71773.pdf,2016,immigration,1,majority,1,1.5,0.8,1
+LEAVY,Edward Leavy,2016_05_19_14-35583.pdf,2016,benefits,0,dissent,0,1.0,0.0,1
+GRABER,Susan P. Graber,2016_05_19_14-35583.pdf,2016,benefits,0,majority,0,1.0,0.0,1
+OWENS,John B. Owens,2016_05_19_14-35583.pdf,2016,benefits,0,majority,0,1.0,0.0,1
+BERZON,Marsha S. Berzon,2016_05_19_14-55250.pdf,2016,labor,1,majority,1,1.0,0.206,0
+OWENS,John B. Owens,2016_05_19_14-55250.pdf,2016,labor,1,majority,1,1.0,0.206,0
+MARBLEY,Algenon L. Marbley,2016_05_19_14-55250.pdf,2016,labor,1,majority,1,1.0,0.206,0
+PREGERSON,Harry Pregerson,2016_05_20_13-56330.pdf,2016,consumer_tort,0,majority,0,1.0,0.0,0
+CALLAHAN,Consuelo M. Callahan,2016_05_20_13-56330.pdf,2016,consumer_tort,0,majority,0,1.0,0.0,0
+BASTIAN,Stanley Allen Bastian,2016_05_20_13-56330.pdf,2016,consumer_tort,0,majority,0,1.0,0.0,0
+TASHIMA,A. Wallace Tashima,2016_05_20_14-15472.pdf,2016,prison,1,majority,1,0.5,0.743,0
+WFLETCHER,William A. Fletcher,2016_05_20_14-15472.pdf,2016,prison,1,majority,1,0.5,0.743,0
+GETTLEMAN,Robert W. Gettleman,2016_05_20_14-15472.pdf,2016,prison,1,majority,1,0.5,0.743,0
+FARRIS,Jerome Farris,2016_05_20_14-55224.pdf,2016,discrimination,1,majority,1,1.0,0.434,0
+CLIFTON,Richard R. Clifton,2016_05_20_14-55224.pdf,2016,discrimination,1,majority,1,1.0,0.434,0
+BEA,Carlos T. Bea,2016_05_20_14-55224.pdf,2016,discrimination,1,majority,1,1.0,0.434,0
+WFLETCHER,William A. Fletcher,2016_05_23_13-35972.pdf,2016,consumer_tort,1,majority,1,1.0,0.434,0
+FISHER,Raymond C. Fisher,2016_05_23_13-35972.pdf,2016,consumer_tort,1,majority,1,1.0,0.434,0
+WILKEN,Claudia Wilken,2016_05_23_13-35972.pdf,2016,consumer_tort,1,majority,1,1.0,0.434,0
+MSMITH,MILAN D. SMITH,2016_05_23_14-55281.pdf,2016,immigration,0,majority,0,0.75,0.0,0
+NGUYEN,JACQUELINE H. NGUYEN,2016_05_23_14-55281.pdf,2016,immigration,0,majority,0,0.75,0.0,0
+WILKEN,CLAUDIA WILKEN,2016_05_23_14-55281.pdf,2016,immigration,0,majority,0,0.75,0.0,0
+REINHARDT,Stephen Reinhardt,2016_05_23_14-55800.pdf,2016,discrimination,1,majority,1,1.0,0.393,0
+NOONAN,John T. Noonan,2016_05_23_14-55800.pdf,2016,discrimination,1,majority,1,1.0,0.393,0
+NGUYEN,Jacqueline H. Nguyen,2016_05_23_14-55800.pdf,2016,discrimination,1,majority,1,1.0,0.393,0
+FISHER,Raymond C. Fisher,2016_05_24_14-35897.pdf,2016,criminal,1,majority,1,0.6,0.9,0
+BERZON,Marsha S. Berzon,2016_05_24_14-35897.pdf,2016,criminal,1,majority,1,0.6,0.9,0
+WATFORD,Paul J. Watford,2016_05_24_14-35897.pdf,2016,criminal,1,majority,1,0.6,0.9,0
+REINHARDT,Stephen Reinhardt,2016_05_24_14-55387.pdf,2016,police,1,majority,1,1.0,0.9,0
+PAEZ,Richard A. Paez,2016_05_24_14-55387.pdf,2016,police,1,majority,1,1.0,0.9,0
+MSMITH,Milan D. Smith,2016_05_24_14-55387.pdf,2016,police,1,majority,1,1.0,0.9,0
+CLIFTON,Richard R. Clifton,2016_05_24_14-55484.pdf,2016,neutral:commercial,0,majority,0,0.0,0.2571428571428571,0
+IKUTA,Sandra S. Ikuta,2016_05_24_14-55484.pdf,2016,neutral:commercial,0,majority,0,0.0,0.2571428571428571,0
+BLOCK,Frederic Block,2016_05_24_14-55484.pdf,2016,neutral:commercial,0,majority,0,0.0,0.2571428571428571,0
+SILVERMAN,Barry G. Silverman,2016_05_24_14-55756.pdf,2016,speech,0,majority,0,0.5,0.42857142857142855,0
+GRABER,Susan P. Graber,2016_05_24_14-55756.pdf,2016,speech,0,majority,0,0.5,0.42857142857142855,0
+DORSEY,Jennifer A. Dorsey,2016_05_24_14-55756.pdf,2016,speech,0,majority,0,0.5,0.42857142857142855,0
+RAWLINSON,Johnnie B. Rawlinson,2016_05_25_13-73294.pdf,2016,regulation,1,majority,1,1.0,0.643,0
+DAVIS,Andre M. Davis,2016_05_25_13-73294.pdf,2016,regulation,1,majority,1,1.0,0.643,0
+TASHIMA,A. Wallace Tashima,2016_05_25_14-16399.pdf,2016,prison,1,dissent_in_part,0,0.5,0.514,1
+SILVERMAN,Barry G. Silverman,2016_05_25_14-16399.pdf,2016,prison,1,majority,1,0.5,0.514,1
+GRABER,Susan P. Graber,2016_05_25_14-16399.pdf,2016,prison,1,majority,1,0.5,0.514,1
+FISHER,Raymond C. Fisher,2016_05_25_14-55760.pdf,2016,police,0,majority,0,0.5,0.0,0
+MSMITH,Milan D. Smith,2016_05_25_14-55760.pdf,2016,police,0,majority,0,0.5,0.0,0
+OWENS,John B. Owens,2016_05_25_14-55760.pdf,2016,police,0,majority,0,0.5,0.0,0
+FISHER,Raymond C. Fisher,2016_05_26_13-36078.pdf,2016,environment,0,majority,0,1.0,0.0,0
+BERZON,Marsha S. Berzon,2016_05_26_13-36078.pdf,2016,environment,0,majority,0,1.0,0.0,0
+WATFORD,Paul J. Watford,2016_05_26_13-36078.pdf,2016,environment,0,majority,0,1.0,0.0,0
+KOZINSKI,Alex Kozinski,2016_05_26_13-36080.pdf,2016,arbitration,-1,majority,-1,1.0,0.571,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_05_26_13-36080.pdf,2016,arbitration,-1,majority,-1,1.0,0.571,0
+GOULD,Ronald M. Gould,2016_05_26_13-36080.pdf,2016,arbitration,-1,majority,-1,1.0,0.571,0
+PAEZ,Richard A. Paez,2016_05_26_14-99008.pdf,2016,criminal,0,majority,0,0.3,0.0,0
+CLIFTON,Richard R. Clifton,2016_05_26_14-99008.pdf,2016,criminal,0,majority,0,0.3,0.0,0
+OWENS,John B. Owens,2016_05_26_14-99008.pdf,2016,criminal,0,majority,0,0.3,0.0,0
+REINHARDT,Stephen Reinhardt,2016_05_27_07-56127.pdf,2016,criminal,-1,dissent,1,0.6,0.64,1
+KOZINSKI,Alex Kozinski,2016_05_27_07-56127.pdf,2016,criminal,-1,majority,-1,0.6,0.64,1
+WHYTE,Ronald M. Whyte,2016_05_27_07-56127.pdf,2016,criminal,-1,majority,-1,0.6,0.64,1
+BEA,Carlos T. Bea,2016_05_27_13-10517.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+IKUTA,Sandra S. Ikuta,2016_05_27_13-10517.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+HURWITZ,Andrew D. Hurwitz,2016_05_27_13-10517.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+WALLACE,J. Clifford Wallace,2016_05_27_13-16182.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_05_27_13-16182.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+HUFF,Marilyn L. Huff,2016_05_27_13-16182.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+FARRIS,JEROME FARRIS,2016_05_27_14-71907.pdf,2016,immigration,-1,majority,-1,1.5,0.828,0
+BEA,CARLOS T. BEA,2016_05_27_14-71907.pdf,2016,immigration,-1,majority,-1,1.5,0.828,0
+MSMITH,MILAN D. SMITH,2016_05_27_14-71907.pdf,2016,immigration,-1,majority,-1,1.5,0.828,0
+CLIFTON,Richard R. Clifton,2016_05_31_09-72122.pdf,2016,immigration,-1,majority,-1,1.5,0.746,0
+IKUTA,Sandra S. Ikuta,2016_05_31_09-72122.pdf,2016,immigration,-1,majority,-1,1.5,0.746,0
+BLOCK,Frederic Block,2016_05_31_09-72122.pdf,2016,immigration,-1,majority,-1,1.5,0.746,0
+SCHROEDER,Mary M. Schroeder,2016_05_31_12-56638.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+CLIFTON,Richard R. Clifton,2016_05_31_12-56638.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+COGAN,Brian M. Cogan,2016_05_31_12-56638.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+GRABER,Susan P. Graber,2016_05_31_14-10510.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+BYBEE,Jay S. Bybee,2016_05_31_14-10510.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+CHRISTEN,Morgan Christen,2016_05_31_14-10510.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_05_31_14-15115.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+SILVERMAN,Barry G. Silverman,2016_05_31_14-15115.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+BEA,Carlos T. Bea,2016_05_31_14-15115.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+NOONAN,John T. Noonan,2016_06_01_13-16639.pdf,2016,speech,0,majority,0,0.5,0.42857142857142855,0
+PAEZ,Richard A. Paez,2016_06_01_13-16639.pdf,2016,speech,0,majority,0,0.5,0.42857142857142855,0
+KOZINSKI,Alex Kozinski,2016_06_01_13-17441.pdf,2016,immigration,0,majority,0,1.5,0.0,0
+NOONAN,John T. Noonan,2016_06_01_13-17441.pdf,2016,immigration,0,majority,0,1.5,0.0,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_06_01_13-17441.pdf,2016,immigration,0,majority,0,1.5,0.0,0
+TASHIMA,A. Wallace Tashima,2016_06_02_13-30253.pdf,2016,criminal,-1,dissent,1,0.3,0.8,1
+GILMAN,Ronald Lee Gilman,2016_06_02_13-30253.pdf,2016,criminal,-1,majority,-1,0.3,0.8,1
+BEA,Carlos T. Bea,2016_06_02_13-30253.pdf,2016,criminal,-1,majority,-1,0.3,0.8,1
+SILVERMAN,Barry G. Silverman,2016_06_02_13-57104.pdf,2016,neutral:trademark_copyright,0,dissent,0,0.0,0.5714285714285714,1
+GRABER,Susan P. Graber,2016_06_02_13-57104.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,1
+EZRA,David A. Ezra,2016_06_02_13-57104.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,1
+TROTT,Stephen S. Trott,2016_06_02_14-56421.pdf,2016,labor,0,majority,0,0.5,0.0,0
+DAVIS,Andre M. Davis,2016_06_02_14-56421.pdf,2016,labor,0,majority,0,0.5,0.0,0
+OWENS,John B. Owens,2016_06_02_14-56421.pdf,2016,labor,0,majority,0,0.5,0.0,0
+KOZINSKI,Alex Kozinski,2016_06_03_13-30162.pdf,2016,criminal,1,majority,1,0.6,0.6,0
+KLEINFELD,Andrew J. Kleinfeld,2016_06_03_13-30162.pdf,2016,criminal,1,majority,1,0.6,0.6,0
+MURGUIA,Mary H. Murguia,2016_06_03_13-30162.pdf,2016,criminal,1,majority,1,0.6,0.6,0
+KLEINFELD,Andrew J. Kleinfeld,2016_06_03_15-10522.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+IKUTA,Sandra S. Ikuta,2016_06_03_15-10522.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+WATFORD,Paul J. Watford,2016_06_03_15-10522.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+TASHIMA,A. Wallace Tashima,2016_06_07_13-36025.pdf,2016,benefits,-1,majority,-1,1.0,0.8,0
+TALLMAN,Richard C. Tallman,2016_06_07_13-36025.pdf,2016,benefits,-1,majority,-1,1.0,0.8,0
+HURWITZ,Andrew D. Hurwitz,2016_06_07_13-36025.pdf,2016,benefits,-1,majority,-1,1.0,0.8,0
+TASHIMA,A. Wallace Tashima,2016_06_07_14-55651.pdf,2016,discrimination,-1,majority,-1,1.0,0.8,0
+SILVERMAN,Barry G. Silverman,2016_06_07_14-55651.pdf,2016,discrimination,-1,majority,-1,1.0,0.8,0
+GRABER,Susan P. Graber,2016_06_07_14-55651.pdf,2016,discrimination,-1,majority,-1,1.0,0.8,0
+FARRIS,JEROME FARRIS,2016_06_07_14-55666.pdf,2016,environment,-1,majority,-1,1.0,0.8,0
+TYMKOVICH,TIMOTHY M. TYMKOVICH,2016_06_07_14-55666.pdf,2016,environment,-1,majority,-1,1.0,0.8,0
+MSMITH,MILAN D. SMITH,2016_06_07_14-55666.pdf,2016,environment,-1,majority,-1,1.0,0.8,0
+THOMAS,Sidney R. Thomas,2016_06_08_12-16913.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_06_08_12-16913.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+WFLETCHER,William A. Fletcher,2016_06_08_13-16187.pdf,2016,criminal,1,majority,1,0.6,0.309,1
+BERZON,Marsha S. Berzon,2016_06_08_13-16187.pdf,2016,criminal,1,majority,1,0.6,0.309,1
+BEA,Carlos T. Bea,2016_06_08_13-16187.pdf,2016,criminal,1,dissent,-1,0.6,0.309,1
+GRABER,Susan P. Graber,2016_06_08_13-56606.pdf,2016,labor,1,majority,1,1.0,0.32,0
+GOULD,Ronald M. Gould,2016_06_08_13-56606.pdf,2016,labor,1,majority,1,1.0,0.32,0
+DANIEL,Wiley Y. Daniel,2016_06_08_13-56606.pdf,2016,labor,1,majority,1,1.0,0.32,0
+REINHARDT,Stephen Reinhardt,2016_06_08_13-56657.pdf,2016,consumer_tort,1,majority,1,0.5,0.314,0
+LUCERO,Carlos F. Lucero,2016_06_08_13-56657.pdf,2016,consumer_tort,1,majority,1,0.5,0.314,0
+NGUYEN,Jacqueline H. Nguyen,2016_06_08_13-56657.pdf,2016,consumer_tort,1,majority,1,0.5,0.314,0
+SCHROEDER,Mary M. Schroeder,2016_06_08_14-15362.pdf,2016,benefits,1,dissent,-1,1.0,0.32,1
+NGUYEN,Jacqueline H. Nguyen,2016_06_08_14-15362.pdf,2016,benefits,1,majority,1,1.0,0.32,1
+ADELMAN,Lynn S. Adelman,2016_06_08_14-15362.pdf,2016,benefits,1,majority,1,1.0,0.32,1
+GRABER,Susan P. Graber,2016_06_08_14-35030.pdf,2016,neutral:civil_procedure,0,majority,0,0.0,0.42857142857142855,0
+BERZON,Marsha S. Berzon,2016_06_08_14-35030.pdf,2016,neutral:civil_procedure,0,majority,0,0.0,0.42857142857142855,0
+MURGUIA,Mary H. Murguia,2016_06_08_14-35030.pdf,2016,neutral:civil_procedure,0,majority,0,0.0,0.42857142857142855,0
+FARRIS,JEROME FARRIS,2016_06_08_14-55768.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.39999999999999997,0
+SENTELLE,DAVID BRYAN SENTELLE,2016_06_08_14-55768.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.39999999999999997,0
+MSMITH,MILAN D. SMITH,2016_06_08_14-55768.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.39999999999999997,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_06_09_13-17603.pdf,2016,criminal,-1,majority,-1,0.6,0.704,0
+IKUTA,Sandra S. Ikuta,2016_06_09_13-17603.pdf,2016,criminal,-1,majority,-1,0.6,0.704,0
+TEILBORG,James A. Teilborg,2016_06_09_13-17603.pdf,2016,criminal,-1,majority,-1,0.6,0.704,0
+MSMITH,Milan D. Smith,2016_06_09_13-55010.pdf,2016,criminal,1,majority,1,0.6,0.479,0
+WATFORD,Paul J. Watford,2016_06_09_13-55010.pdf,2016,criminal,1,majority,1,0.6,0.479,0
+FRIEDLAND,Michelle T. Friedland,2016_06_09_13-55010.pdf,2016,criminal,1,majority,1,0.6,0.479,0
+BERZON,Marsha S. Berzon,2016_06_09_14-55263.pdf,2016,consumer_tort,1,majority,1,1.0,0.3,0
+OWENS,John B. Owens,2016_06_09_14-55263.pdf,2016,consumer_tort,1,majority,1,1.0,0.3,0
+MARBLEY,Algenon L. Marbley,2016_06_09_14-55263.pdf,2016,consumer_tort,1,majority,1,1.0,0.3,0
+CLIFTON,Richard R. Clifton,2016_06_09_14-60017.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+CALLAHAN,Consuelo M. Callahan,2016_06_09_14-60017.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+IKUTA,Sandra S. Ikuta,2016_06_09_14-60017.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+KOZINSKI,Alex Kozinski,2016_06_09_15-16021.pdf,2016,environment,-1,majority,-1,1.0,0.658,0
+BYBEE,Jay S. Bybee,2016_06_09_15-16021.pdf,2016,environment,-1,majority,-1,1.0,0.658,0
+CHRISTEN,Morgan Christen,2016_06_09_15-16021.pdf,2016,environment,-1,majority,-1,1.0,0.658,0
+CLIFTON,Richard R. Clifton,2016_06_09_15-50023.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+IKUTA,Sandra S. Ikuta,2016_06_09_15-50023.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+BLOCK,Frederic Block,2016_06_09_15-50023.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+PREGERSON,Harry Pregerson,2016_06_10_07-99026.pdf,2016,criminal,-1,majority,-1,0.3,0.652,0
+BEA,Carlos T. Bea,2016_06_10_07-99026.pdf,2016,criminal,-1,majority,-1,0.3,0.652,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_06_13_12-10175.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+MSMITH,Milan D. Smith,2016_06_13_12-10175.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+MORRIS,Brian M. Morris,2016_06_13_12-10175.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+REINHARDT,Stephen Reinhardt,2016_06_13_14-55385.pdf,2016,environment,-1,majority,-1,1.0,0.24,0
+MURGUIA,Mary H. Murguia,2016_06_13_14-55385.pdf,2016,environment,-1,majority,-1,1.0,0.24,0
+OWENS,John B. Owens,2016_06_13_14-55385.pdf,2016,environment,-1,majority,-1,1.0,0.24,0
+THOMAS,Sidney R. Thomas,2016_06_14_13-15442.pdf,2016,unclassified,0,majority,0,0.0,0.0,1
+GRABER,Susan P. Graber,2016_06_14_13-15442.pdf,2016,unclassified,0,majority,0,0.0,0.0,1
+BENSON,Dee V. Benson,2016_06_14_13-15442.pdf,2016,unclassified,0,dissent_in_part,0,0.0,0.0,1
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_06_14_14-10233.pdf,2016,religion,1,majority,1,1.5,0.571,0
+TALLMAN,Richard C. Tallman,2016_06_14_14-10233.pdf,2016,religion,1,majority,1,1.5,0.571,0
+MSMITH,Milan D. Smith,2016_06_14_14-10233.pdf,2016,religion,1,majority,1,1.5,0.571,0
+REINHARDT,Stephen Reinhardt,2016_06_14_14-56155.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+KORMAN,Edward R. Korman,2016_06_14_14-56155.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+GOULD,Ronald M. Gould,2016_06_15_13-56624.pdf,2016,neutral:commercial,0,majority,0,0.0,0.5428571428571429,0
+BERZON,Marsha S. Berzon,2016_06_15_13-56624.pdf,2016,neutral:commercial,0,majority,0,0.0,0.5428571428571429,0
+STEEH,George Caram Steeh,2016_06_15_13-56624.pdf,2016,neutral:commercial,0,majority,0,0.0,0.5428571428571429,0
+KOZINSKI,Alex Kozinski,2016_06_17_13-56152.pdf,2016,labor,-1,majority,-1,1.0,0.457,1
+CALLAHAN,Consuelo M. Callahan,2016_06_17_13-56152.pdf,2016,labor,-1,dissent,1,1.0,0.457,1
+SINGLETON,James K. Singleton,2016_06_17_13-56152.pdf,2016,labor,-1,majority,-1,1.0,0.457,1
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_06_17_14-16147.pdf,2016,criminal,0,dissent,0,0.6,0.0,1
+TALLMAN,Richard C. Tallman,2016_06_17_14-16147.pdf,2016,criminal,0,dissent_in_part,0,0.6,0.0,1
+MSMITH,Milan D. Smith,2016_06_17_14-16147.pdf,2016,criminal,0,dissent_in_part,0,0.6,0.0,1
+KOZINSKI,Alex Kozinski,2016_06_21_12-70338.pdf,2016,environment,0,majority,0,1.0,0.0,0
+FERNANDEZ,Ferdinand F. Fernandez,2016_06_21_12-70338.pdf,2016,environment,0,majority,0,1.0,0.0,0
+DAVIS,Andre M. Davis,2016_06_21_12-70338.pdf,2016,environment,0,majority,0,1.0,0.0,0
+TALLMAN,Richard C. Tallman,2016_06_21_13-35957.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+HURWITZ,Andrew D. Hurwitz,2016_06_21_13-35957.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+BATTAGLIA,Anthony J. Battaglia,2016_06_21_13-35957.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+GOODWIN,Alfred T. Goodwin,2016_06_22_13-30066.pdf,2016,criminal,1,majority,1,0.6,0.8,0
+IKUTA,Sandra S. Ikuta,2016_06_22_13-30066.pdf,2016,criminal,1,majority,1,0.6,0.8,0
+NRSMITH,N. Randy Smith,2016_06_22_13-30066.pdf,2016,criminal,1,majority,1,0.6,0.8,0
+FISHER,RAYMOND C. FISHER,2016_06_22_14-56464.pdf,2016,discrimination,0,majority,0,1.0,0.0,0
+MSMITH,MILAN D. SMITH,2016_06_22_14-56464.pdf,2016,discrimination,0,majority,0,1.0,0.0,0
+OWENS,JOHN B. OWENS,2016_06_22_14-56464.pdf,2016,discrimination,0,majority,0,1.0,0.0,0
+BEA,Carlos T. Bea,2016_06_22_16-70568.pdf,2016,criminal,-1,majority,-1,0.3,0.498,0
+WATFORD,Paul J. Watford,2016_06_22_16-70568.pdf,2016,criminal,-1,majority,-1,0.3,0.498,0
+FRIEDLAND,Michelle T. Friedland,2016_06_22_16-70568.pdf,2016,criminal,-1,majority,-1,0.3,0.498,0
+FISHER,RAYMOND C. FISHER,2016_06_23_14-71504.pdf,2016,neutral:tax,0,majority,0,0.0,0.2571428571428571,0
+MSMITH,MILAN D. SMITH,2016_06_23_14-71504.pdf,2016,neutral:tax,0,majority,0,0.0,0.2571428571428571,0
+NGUYEN,JACQUELINE H. NGUYEN,2016_06_23_14-71504.pdf,2016,neutral:tax,0,majority,0,0.0,0.2571428571428571,0
+FISHER,Raymond C. Fisher,2016_06_23_15-30016.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+WATFORD,Paul J. Watford,2016_06_23_15-30016.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+WALTER,Donald E. Walter,2016_06_23_15-30016.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+WFLETCHER,William A. Fletcher,2016_06_27_13-35474.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+GOULD,Ronald M. Gould,2016_06_27_13-35474.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+EZRA,David A. Ezra,2016_06_27_13-35474.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+GOODWIN,Alfred T. Goodwin,2016_06_27_14-35344.pdf,2016,police,1,majority,1,1.0,0.514,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_06_27_14-35344.pdf,2016,police,1,majority,1,1.0,0.514,0
+LEAVY,Edward Leavy,2016_06_27_14-35344.pdf,2016,police,1,majority,1,1.0,0.514,0
+NOONAN,John T. Noonan,2016_06_28_14-10004.pdf,2016,criminal,-1,majority,-1,0.6,0.514,0
+GOULD,Ronald M. Gould,2016_06_28_14-10004.pdf,2016,criminal,-1,majority,-1,0.6,0.514,0
+FRIEDLAND,Michelle T. Friedland,2016_06_28_14-10004.pdf,2016,criminal,-1,majority,-1,0.6,0.514,0
+REINHARDT,STEPHEN R. REINHARDT,2016_06_28_14-50355.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+PAEZ,RICHARD A. PAEZ,2016_06_28_14-50355.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+MSMITH,MILAN D. SMITH,2016_06_28_14-50355.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_06_30_12-55911.pdf,2016,criminal,-1,dissent,1,0.6,0.225,1
+SILVERMAN,Barry G. Silverman,2016_06_30_12-55911.pdf,2016,criminal,-1,majority,-1,0.6,0.225,1
+FISHER,Raymond C. Fisher,2016_06_30_13-36048.pdf,2016,benefits,1,majority,1,1.0,0.9,0
+BERZON,Marsha S. Berzon,2016_06_30_13-36048.pdf,2016,benefits,1,majority,1,1.0,0.9,0
+WATFORD,Paul J. Watford,2016_06_30_13-36048.pdf,2016,benefits,1,majority,1,1.0,0.9,0
+MSMITH,Milan D. Smith,2016_07_05_12-55109.pdf,2016,police,0,majority,0,1.0,0.0,0
+NGUYEN,Jacqueline H. Nguyen,2016_07_05_12-55109.pdf,2016,police,0,majority,0,1.0,0.0,0
+WILKEN,Claudia Wilken,2016_07_05_12-55109.pdf,2016,police,0,majority,0,1.0,0.0,0
+FARRIS,Jerome Farris,2016_07_05_13-15195.pdf,2016,discrimination,1,majority,1,1.0,0.52,0
+BYBEE,Jay S. Bybee,2016_07_05_13-15195.pdf,2016,discrimination,1,majority,1,1.0,0.52,0
+NRSMITH,N. Randy Smith,2016_07_05_13-15195.pdf,2016,discrimination,1,majority,1,1.0,0.52,0
+THOMAS,Sidney R. Thomas,2016_07_05_14-10037.pdf,2016,criminal,0,majority,0,0.6,0.0,1
+REINHARDT,Stephen Reinhardt,2016_07_05_14-10037.pdf,2016,criminal,0,dissent,0,0.6,0.0,1
+KOZINSKI,Alex Kozinski,2016_07_06_14-10448.pdf,2016,guns,1,majority,1,1.5,0.564,0
+BYBEE,Jay S. Bybee,2016_07_06_14-10448.pdf,2016,guns,1,majority,1,1.5,0.564,0
+CHRISTEN,Morgan Christen,2016_07_06_14-10448.pdf,2016,guns,1,majority,1,1.5,0.564,0
+GOULD,Ronald M. Gould,2016_07_06_15-56434.pdf,2016,immigration,0,majority,0,1.5,0.0,0
+MELLOY,Michael J. Melloy,2016_07_06_15-56434.pdf,2016,immigration,0,majority,0,1.5,0.0,0
+HURWITZ,Andrew D. Hurwitz,2016_07_06_15-56434.pdf,2016,immigration,0,majority,0,1.5,0.0,0
+CLIFTON,Richard R. Clifton,2016_07_07_13-74115.pdf,2016,immigration,-1,majority,-1,1.5,0.9,0
+IKUTA,Sandra S. Ikuta,2016_07_07_13-74115.pdf,2016,immigration,-1,majority,-1,1.5,0.9,0
+BLOCK,Frederic Block,2016_07_07_13-74115.pdf,2016,immigration,-1,majority,-1,1.5,0.9,0
+FARRIS,Jerome Farris,2016_07_07_14-16424.pdf,2016,police,0,majority,0,1.0,0.0,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_07_07_14-16424.pdf,2016,police,0,majority,0,1.0,0.0,0
+CHRISTEN,Morgan Christen,2016_07_07_14-16424.pdf,2016,police,0,majority,0,1.0,0.0,0
+REINHARDT,Stephen Reinhardt,2016_07_07_14-55014.pdf,2016,speech,0,majority,0,0.5,0.5714285714285714,0
+MURGUIA,Mary H. Murguia,2016_07_07_14-55014.pdf,2016,speech,0,majority,0,0.5,0.5714285714285714,0
+OWENS,John B. Owens,2016_07_07_14-55014.pdf,2016,speech,0,majority,0,0.5,0.5714285714285714,0
+WALLACE,J. Clifford Wallace,2016_07_07_14-70276.pdf,2016,immigration,0,majority,0,1.5,0.0,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_07_07_14-70276.pdf,2016,immigration,0,majority,0,1.5,0.0,0
+HUFF,Marilyn L. Huff,2016_07_07_14-70276.pdf,2016,immigration,0,majority,0,1.5,0.0,0
+FISHER,Raymond C. Fisher,2016_07_08_13-35818.pdf,2016,labor,-1,majority,-1,1.0,0.693,0
+BERZON,Marsha S. Berzon,2016_07_08_13-35818.pdf,2016,labor,-1,majority,-1,1.0,0.693,0
+WATFORD,Paul J. Watford,2016_07_08_13-35818.pdf,2016,labor,-1,majority,-1,1.0,0.693,0
+REINHARDT,STEPHEN REINHARDT,2016_07_08_14-56909.pdf,2016,voting,-1,majority,-1,1.5,0.331,0
+PAEZ,RICHARD A. PAEZ,2016_07_08_14-56909.pdf,2016,voting,-1,majority,-1,1.5,0.331,0
+MSMITH,MILAN D. SMITH,2016_07_08_14-56909.pdf,2016,voting,-1,majority,-1,1.5,0.331,0
+PREGERSON,Harry Pregerson,2016_07_11_13-56684.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.39999999999999997,0
+NELSON,Dorothy W. Nelson,2016_07_11_13-56684.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.39999999999999997,0
+CALLAHAN,Consuelo M. Callahan,2016_07_11_13-56684.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.39999999999999997,0
+BERZON,Marsha S. Berzon,2016_07_12_12-73853.pdf,2016,immigration,-1,majority,-1,1.5,0.8,0
+OWENS,John B. Owens,2016_07_12_12-73853.pdf,2016,immigration,-1,majority,-1,1.5,0.8,0
+MARBLEY,Algenon L. Marbley,2016_07_12_12-73853.pdf,2016,immigration,-1,majority,-1,1.5,0.8,0
+GRABER,Susan P. Graber,2016_07_12_13-17102.pdf,2016,neutral:business_dispute,0,majority,0,0.0,0.7142857142857143,0
+MURGUIA,Mary H. Murguia,2016_07_12_13-17102.pdf,2016,neutral:business_dispute,0,majority,0,0.0,0.7142857142857143,0
+KLEINFELD,Andrew J. Kleinfeld,2016_07_12_14-15388.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
+RAWLINSON,Johnnie B. Rawlinson,2016_07_12_14-15388.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
+HURWITZ,Andrew D. Hurwitz,2016_07_12_14-15388.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
+KOZINSKI,Alex Kozinski,2016_07_12_14-55580.pdf,2016,environment,1,majority,1,1.0,0.6,0
+WFLETCHER,William A. Fletcher,2016_07_12_14-55580.pdf,2016,environment,1,majority,1,1.0,0.6,0
+GOULD,Ronald M. Gould,2016_07_12_14-55580.pdf,2016,environment,1,majority,1,1.0,0.6,0
+WALLACE,J. Clifford Wallace,2016_07_13_13-71778.pdf,2016,immigration,-1,majority,-1,1.5,0.9,0
+SCHROEDER,Mary M. Schroeder,2016_07_13_13-71778.pdf,2016,immigration,-1,majority,-1,1.5,0.9,0
+KOZINSKI,Alex Kozinski,2016_07_13_13-71778.pdf,2016,immigration,-1,majority,-1,1.5,0.9,0
+FARRIS,Jerome Farris,2016_07_13_14-15857.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_07_13_14-15857.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
+CHRISTEN,Morgan Christen,2016_07_13_14-15857.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
+FISHER,Raymond C. Fisher,2016_07_13_15-35434.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+BERZON,Marsha S. Berzon,2016_07_13_15-35434.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+WATFORD,Paul J. Watford,2016_07_13_15-35434.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+WALLACE,J. Clifford Wallace,2016_07_14_13-17382.pdf,2016,neutral:business_dispute,0,majority,0,0.0,0.48571428571428565,0
+NOONAN,John T. Noonan,2016_07_14_13-17382.pdf,2016,neutral:business_dispute,0,majority,0,0.0,0.48571428571428565,0
+BERZON,Marsha S. Berzon,2016_07_14_13-17382.pdf,2016,neutral:business_dispute,0,majority,0,0.0,0.48571428571428565,0
+WFLETCHER,William A. Fletcher,2016_07_14_14-10210.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+MURGUIA,Mary H. Murguia,2016_07_14_14-10210.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+FARRIS,Jerome Farris,2016_07_14_14-50533.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+TYMKOVICH,Timothy M. Tymkovich,2016_07_14_14-50533.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+MSMITH,Milan D. Smith,2016_07_14_14-50533.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+NOONAN,John T. Noonan,2016_07_15_14-16375.pdf,2016,neutral:maritime,0,majority,0,0.0,0.5714285714285714,0
+GOULD,Ronald M. Gould,2016_07_15_14-16375.pdf,2016,neutral:maritime,0,majority,0,0.0,0.5714285714285714,0
+FRIEDLAND,Michelle T. Friedland,2016_07_15_14-16375.pdf,2016,neutral:maritime,0,majority,0,0.0,0.5714285714285714,0
+KOZINSKI,Alex Kozinski,2016_07_15_14-30210.pdf,2016,criminal,1,majority,1,0.6,0.429,0
+WFLETCHER,William A. Fletcher,2016_07_15_14-30210.pdf,2016,criminal,1,majority,1,0.6,0.429,0
+FISHER,Raymond C. Fisher,2016_07_15_14-30210.pdf,2016,criminal,1,majority,1,0.6,0.429,0
+KOZINSKI,Alex Kozinski,2016_07_15_15-16021.pdf,2016,environment,-1,majority,-1,1.0,0.658,0
+BYBEE,Jay S. Bybee,2016_07_15_15-16021.pdf,2016,environment,-1,majority,-1,1.0,0.658,0
+CHRISTEN,Morgan Christen,2016_07_15_15-16021.pdf,2016,environment,-1,majority,-1,1.0,0.658,0
+FARRIS,Jerome Farris,2016_07_18_14-15695.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_07_18_14-15695.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+CHRISTEN,Morgan Christen,2016_07_18_14-15695.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+FARRIS,Jerome Farris,2016_07_19_14-73178.pdf,2016,immigration,0,majority,0,1.5,0.0,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_07_19_14-73178.pdf,2016,immigration,0,majority,0,1.5,0.0,0
+CHRISTEN,Morgan Christen,2016_07_19_14-73178.pdf,2016,immigration,0,majority,0,1.5,0.0,0
+KOZINSKI,Alex Kozinski,2016_07_20_13-99005.pdf,2016,criminal,-1,majority,-1,0.6,0.699,0
+BYBEE,Jay S. Bybee,2016_07_20_13-99005.pdf,2016,criminal,-1,majority,-1,0.6,0.699,0
+CHRISTEN,Morgan Christen,2016_07_20_13-99005.pdf,2016,criminal,-1,majority,-1,0.6,0.699,0
+NOONAN,John T. Noonan,2016_07_20_14-15672.pdf,2016,consumer_tort,1,majority,1,1.0,0.503,0
+GOULD,Ronald M. Gould,2016_07_20_14-15672.pdf,2016,consumer_tort,1,majority,1,1.0,0.503,0
+FRIEDLAND,Michelle T. Friedland,2016_07_20_14-15672.pdf,2016,consumer_tort,1,majority,1,1.0,0.503,0
+KOZINSKI,Alex Kozinski,2016_07_20_16-80060o.pdf,2016,consumer_tort,0,majority,0,1.0,0.0,0
+PAEZ,Richard A. Paez,2016_07_20_16-80060o.pdf,2016,consumer_tort,0,majority,0,1.0,0.0,0
+REINHARDT,Stephen Reinhardt,2016_07_21_15-55696.pdf,2016,arbitration,1,majority,1,1.0,0.8,0
+BENNETT,Mark W. Bennett,2016_07_21_15-55696.pdf,2016,arbitration,1,majority,1,1.0,0.8,0
+KOZINSKI,Alex Kozinski,2016_07_22_13-56360.pdf,2016,criminal,1,majority,1,0.6,0.55,1
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_07_22_13-56360.pdf,2016,criminal,1,dissent,-1,0.6,0.55,1
+BYBEE,Jay S. Bybee,2016_07_22_13-56360.pdf,2016,criminal,1,majority,1,0.6,0.55,1
+NOONAN,John T. Noonan,2016_07_22_14-16096.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
+PAEZ,Richard A. Paez,2016_07_22_14-16096.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
+FARRIS,Jerome Farris,2016_07_25_14-15848.pdf,2016,benefits,0,majority,0,1.0,0.0,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_07_25_14-15848.pdf,2016,benefits,0,majority,0,1.0,0.0,0
+CHRISTEN,Morgan Christen,2016_07_25_14-15848.pdf,2016,benefits,0,majority,0,1.0,0.0,0
+KLEINFELD,Andrew J. Kleinfeld,2016_07_25_14-55329.pdf,2016,speech,0,majority,0,1.0,0.42857142857142855,0
+IKUTA,Sandra S. Ikuta,2016_07_25_14-55329.pdf,2016,speech,0,majority,0,1.0,0.42857142857142855,0
+THOMAS,Sidney R. Thomas,2016_07_26_15-15257.pdf,2016,arbitration,1,majority,1,1.0,0.566,0
+IKUTA,Sandra S. Ikuta,2016_07_26_15-15257.pdf,2016,arbitration,1,majority,1,1.0,0.566,0
+HURWITZ,Andrew D. Hurwitz,2016_07_26_15-15257.pdf,2016,arbitration,1,majority,1,1.0,0.566,0
+TASHIMA,A. Wallace Tashima,2016_07_26_15-15351.pdf,2016,consumer_tort,-1,majority,-1,1.0,0.686,0
+WFLETCHER,William A. Fletcher,2016_07_26_15-15351.pdf,2016,consumer_tort,-1,majority,-1,1.0,0.686,0
+GETTLEMAN,Robert W. Gettleman,2016_07_26_15-15351.pdf,2016,consumer_tort,-1,majority,-1,1.0,0.686,0
+THOMAS,Sidney R. Thomas,2016_07_26_15-70592.pdf,2016,arbitration,1,majority,1,0.5,0.771,1
+IKUTA,Sandra S. Ikuta,2016_07_26_15-70592.pdf,2016,arbitration,1,dissent,-1,0.5,0.771,1
+HURWITZ,Andrew D. Hurwitz,2016_07_26_15-70592.pdf,2016,arbitration,1,majority,1,0.5,0.771,1
+WALLACE,J. Clifford Wallace,2016_07_27_14-10170.pdf,2016,criminal,-1,majority,-1,0.3,0.616,0
+SCHROEDER,Mary M. Schroeder,2016_07_27_14-10170.pdf,2016,criminal,-1,majority,-1,0.3,0.616,0
+OWENS,John B. Owens,2016_07_27_14-10170.pdf,2016,criminal,-1,majority,-1,0.3,0.616,0
+TASHIMA,A. Wallace Tashima,2016_07_27_14-15779.pdf,2016,criminal,1,majority,1,0.6,0.531,0
+WFLETCHER,William A. Fletcher,2016_07_27_14-15779.pdf,2016,criminal,1,majority,1,0.6,0.531,0
+BASTIAN,Stanley Allen Bastian,2016_07_27_14-15779.pdf,2016,criminal,1,majority,1,0.6,0.531,0
+CLIFTON,Richard R. Clifton,2016_07_27_14-16314.pdf,2016,guns,1,majority,1,1.5,0.274,0
+IKUTA,Sandra S. Ikuta,2016_07_27_14-16314.pdf,2016,guns,1,majority,1,1.5,0.274,0
+LAMBERTH,Royce C. Lamberth,2016_07_27_14-16314.pdf,2016,guns,1,majority,1,1.5,0.274,0
+FARRIS,Jerome Farris,2016_07_27_14-55224.pdf,2016,discrimination,0,majority,0,1.0,0.0,0
+CLIFTON,Richard R. Clifton,2016_07_27_14-55224.pdf,2016,discrimination,0,majority,0,1.0,0.0,0
+BEA,Carlos T. Bea,2016_07_27_14-55224.pdf,2016,discrimination,0,majority,0,1.0,0.0,0
+HAWKINS,Michael Daly Hawkins,2016_07_27_15-35228.pdf,2016,environment,1,majority,1,1.0,0.457,0
+RAWLINSON,Johnnie B. Rawlinson,2016_07_27_15-35228.pdf,2016,environment,1,majority,1,1.0,0.457,0
+CALLAHAN,Consuelo M. Callahan,2016_07_27_15-35228.pdf,2016,environment,1,majority,1,1.0,0.457,0
+REINHARDT,Stephen Reinhardt,2016_07_28_13-50235.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+BENNETT,Mark W. Bennett,2016_07_28_13-50235.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+WATFORD,Paul J. Watford,2016_07_29_14-50549.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+FRIEDLAND,Michelle T. Friedland,2016_07_29_14-50549.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+MOTZ,J. Frederick Motz,2016_07_29_14-50549.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+GRABER,Susan P. Graber,2016_07_29_15-10260.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+TALLMAN,Richard C. Tallman,2016_07_29_15-10260.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+RAKOFF,Jed S. Rakoff,2016_07_29_15-10260.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+NELSON,Dorothy W. Nelson,2016_08_01_11-10244.pdf,2016,criminal,1,majority,1,0.6,0.55,0
+RAWLINSON,Johnnie B. Rawlinson,2016_08_01_11-10244.pdf,2016,criminal,1,majority,1,0.6,0.55,0
+IKUTA,Sandra S. Ikuta,2016_08_01_11-10244.pdf,2016,criminal,1,majority,1,0.6,0.55,0
+WALLACE,J. Clifford Wallace,2016_08_01_11-72286.pdf,2016,immigration,-1,majority,-1,1.5,0.544,0
+SCHROEDER,Mary M. Schroeder,2016_08_01_11-72286.pdf,2016,immigration,-1,majority,-1,1.5,0.544,0
+NRSMITH,N. Randy Smith,2016_08_01_11-72286.pdf,2016,immigration,-1,majority,-1,1.5,0.544,0
+REINHARDT,Stephen Reinhardt,2016_08_01_13-71833.pdf,2016,immigration,1,majority,1,1.5,0.754,0
+KORMAN,Edward R. Korman,2016_08_01_13-71833.pdf,2016,immigration,1,majority,1,1.5,0.754,0
+NELSON,Dorothy W. Nelson,2016_08_01_14-10452.pdf,2016,criminal,1,majority,1,0.6,0.663,0
+NOONAN,John T. Noonan,2016_08_01_14-10452.pdf,2016,criminal,1,majority,1,0.6,0.663,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_08_01_14-10452.pdf,2016,criminal,1,majority,1,0.6,0.663,0
+BENAVIDES,Fortunato P. Benavides,2016_08_02_11-71458.pdf,2016,immigration,-1,majority,-1,1.5,0.823,0
+TALLMAN,Richard C. Tallman,2016_08_02_11-71458.pdf,2016,immigration,-1,majority,-1,1.5,0.823,0
+CLIFTON,Richard R. Clifton,2016_08_02_11-71458.pdf,2016,immigration,-1,majority,-1,1.5,0.823,0
+WALLACE,J. Clifford Wallace,2016_08_02_13-16060.pdf,2016,property,-1,majority,-1,1.0,0.434,0
+NELSON,Dorothy W. Nelson,2016_08_02_13-16060.pdf,2016,property,-1,majority,-1,1.0,0.434,0
+OWENS,John B. Owens,2016_08_02_13-16060.pdf,2016,property,-1,majority,-1,1.0,0.434,0
+PAEZ,Richard A. Paez,2016_08_02_15-30012.pdf,2016,environment,-1,majority,-1,1.0,0.206,0
+BYBEE,Jay S. Bybee,2016_08_02_15-30012.pdf,2016,environment,-1,majority,-1,1.0,0.206,0
+CHRISTEN,Morgan Christen,2016_08_02_15-30012.pdf,2016,environment,-1,majority,-1,1.0,0.206,0
+PREGERSON,Harry Pregerson,2016_08_03_12-30177.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+PAEZ,Richard A. Paez,2016_08_03_12-30177.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+WATFORD,Paul J. Watford,2016_08_03_12-30177.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+BERZON,Marsha S. Berzon,2016_08_03_13-36037.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+WATFORD,Paul J. Watford,2016_08_03_13-36037.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+SOTO,James Alan Soto,2016_08_03_13-36037.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+IKUTA,Sandra S. Ikuta,2016_08_03_14-15224.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+WATFORD,Paul J. Watford,2016_08_03_14-15224.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+WATSON,Derrick Kahala Watson,2016_08_03_14-15224.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+KOZINSKI,Alex Kozinski,2016_08_03_14-55539.pdf,2016,speech,0,majority,0,1.0,0.39999999999999997,0
+GOULD,Ronald M. Gould,2016_08_03_14-55539.pdf,2016,speech,0,majority,0,1.0,0.39999999999999997,0
+HURWITZ,Andrew D. Hurwitz,2016_08_03_14-55539.pdf,2016,speech,0,majority,0,1.0,0.39999999999999997,0
+KOZINSKI,Alex Kozinski,2016_08_04_12-55807.pdf,2016,unclassified,0,dissent,0,0.0,0.0,1
+GRABER,Susan P. Graber,2016_08_04_12-55807.pdf,2016,unclassified,0,majority,0,0.0,0.0,1
+BREYER,Charles R. Breyer,2016_08_04_12-55807.pdf,2016,unclassified,0,majority,0,0.0,0.0,1
+KLEINFELD,Andrew J. Kleinfeld,2016_08_04_13-50461.pdf,2016,criminal,1,majority,1,0.6,0.4,0
+MSMITH,Milan D. Smith,2016_08_04_13-50461.pdf,2016,criminal,1,majority,1,0.6,0.4,0
+FARRIS,Jerome Farris,2016_08_04_14-16053.pdf,2016,neutral:tax,0,majority,0,0.0,0.42857142857142855,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_08_04_14-16053.pdf,2016,neutral:tax,0,majority,0,0.0,0.42857142857142855,0
+CHRISTEN,Morgan Christen,2016_08_04_14-16053.pdf,2016,neutral:tax,0,majority,0,0.0,0.42857142857142855,0
+KLEINFELD,Andrew J. Kleinfeld,2016_08_04_14-16326.pdf,2016,immigration,-1,majority,-1,1.5,0.394,0
+NGUYEN,Jacqueline H. Nguyen,2016_08_04_14-16326.pdf,2016,immigration,-1,majority,-1,1.5,0.394,0
+FRIEDLAND,Michelle T. Friedland,2016_08_04_14-16326.pdf,2016,immigration,-1,majority,-1,1.5,0.394,0
+FERNANDEZ,Ferdinand F. Fernandez,2016_08_04_14-50440.pdf,2016,criminal,-1,majority,-1,0.3,0.3,0
+CLIFTON,Richard R. Clifton,2016_08_04_14-50440.pdf,2016,criminal,-1,majority,-1,0.3,0.3,0
+FRIEDLAND,Michelle T. Friedland,2016_08_04_14-50440.pdf,2016,criminal,-1,majority,-1,0.3,0.3,0
+REINHARDT,Stephen Reinhardt,2016_08_04_14-56440.pdf,2016,labor,1,majority,1,0.5,0.514,0
+KORMAN,Edward R. Korman,2016_08_04_14-56440.pdf,2016,labor,1,majority,1,0.5,0.514,0
+FERNANDEZ,Ferdinand F. Fernandez,2016_08_05_14-15540.pdf,2016,discrimination,1,dissent,-1,1.0,0.663,1
+GOULD,Ronald M. Gould,2016_08_05_14-15540.pdf,2016,discrimination,1,majority,1,1.0,0.663,1
+FRIEDLAND,Michelle T. Friedland,2016_08_05_14-15540.pdf,2016,discrimination,1,majority,1,1.0,0.663,1
+KOZINSKI,Alex Kozinski,2016_08_05_14-30223.pdf,2016,criminal,1,majority,1,0.6,0.514,1
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_08_05_14-30223.pdf,2016,criminal,1,dissent_in_part,0,0.6,0.514,1
+GOULD,Ronald M. Gould,2016_08_05_14-30223.pdf,2016,criminal,1,majority,1,0.6,0.514,1
+REINHARDT,Stephen Reinhardt,2016_08_08_13-56704.pdf,2016,criminal,0,dissent,0,0.6,0.0,1
+NRSMITH,N. Randy Smith,2016_08_08_13-56704.pdf,2016,criminal,0,majority,0,0.6,0.0,1
+HURWITZ,Andrew D. Hurwitz,2016_08_08_13-56704.pdf,2016,criminal,0,majority,0,0.6,0.0,1
+SACK,Robert D. Sack,2016_08_08_14-16121.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+FRIEDLAND,Michelle T. Friedland,2016_08_08_14-16121.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+TROTT,Stephen S. Trott,2016_08_08_14-16437.pdf,2016,consumer_tort,1,majority,1,1.0,0.658,0
+IKUTA,Sandra S. Ikuta,2016_08_08_14-16437.pdf,2016,consumer_tort,1,majority,1,1.0,0.658,0
+WATFORD,Paul J. Watford,2016_08_08_14-16437.pdf,2016,consumer_tort,1,majority,1,1.0,0.658,0
+GOODWIN,Alfred T. Goodwin,2016_08_08_14-35344.pdf,2016,police,1,majority,1,1.0,0.514,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_08_08_14-35344.pdf,2016,police,1,majority,1,1.0,0.514,0
+LEAVY,Edward Leavy,2016_08_08_14-35344.pdf,2016,police,1,majority,1,1.0,0.514,0
+WALLACE,J. Clifford Wallace,2016_08_08_15-15683.pdf,2016,criminal,-1,majority,-1,0.6,0.669,0
+SCHROEDER,Mary M. Schroeder,2016_08_08_15-15683.pdf,2016,criminal,-1,majority,-1,0.6,0.669,0
+OWENS,John B. Owens,2016_08_08_15-15683.pdf,2016,criminal,-1,majority,-1,0.6,0.669,0
+BERZON,Marsha S. Berzon,2016_08_09_13-35528.pdf,2016,labor,0,majority,0,1.0,0.0,0
+WATFORD,Paul J. Watford,2016_08_09_13-35528.pdf,2016,labor,0,majority,0,1.0,0.0,0
+SOTO,James Alan Soto,2016_08_09_13-35528.pdf,2016,labor,0,majority,0,1.0,0.0,0
+PREGERSON,Harry Pregerson,2016_08_09_13-73913.pdf,2016,benefits,-1,majority,-1,0.5,0.72,0
+BYBEE,Jay S. Bybee,2016_08_09_13-73913.pdf,2016,benefits,-1,majority,-1,0.5,0.72,0
+NRSMITH,N. Randy Smith,2016_08_09_13-73913.pdf,2016,benefits,-1,majority,-1,0.5,0.72,0
+NOONAN,John T. Noonan,2016_08_10_09-56453.pdf,2016,criminal,-1,dissent,1,0.6,0.663,1
+FISHER,Raymond C. Fisher,2016_08_10_09-56453.pdf,2016,criminal,-1,majority,-1,0.6,0.663,1
+REINHARDT,Stephen Reinhardt,2016_08_10_13-56746.pdf,2016,benefits,1,majority,1,1.0,0.274,0
+FISHER,Raymond C. Fisher,2016_08_10_13-56746.pdf,2016,benefits,1,majority,1,1.0,0.274,0
+NGUYEN,Jacqueline H. Nguyen,2016_08_10_13-56746.pdf,2016,benefits,1,majority,1,1.0,0.274,0
+TASHIMA,A. Wallace Tashima,2016_08_10_14-50288.pdf,2016,criminal,-1,dissent,1,0.6,0.8,1
+SILVERMAN,Barry G. Silverman,2016_08_10_14-50288.pdf,2016,criminal,-1,majority,-1,0.6,0.8,1
+GRABER,Susan P. Graber,2016_08_10_14-50288.pdf,2016,criminal,-1,majority,-1,0.6,0.8,1
+REINHARDT,Stephen Reinhardt,2016_08_10_14-60044.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+BENNETT,Mark W. Bennett,2016_08_10_14-60044.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+IKUTA,Sandra S. Ikuta,2016_08_10_15-35103.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+WATFORD,Paul J. Watford,2016_08_10_15-35103.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+WATSON,Derrick Kahala Watson,2016_08_10_15-35103.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+PREGERSON,Harry Pregerson,2016_08_11_13-56289.pdf,2016,criminal,1,majority,1,0.6,0.773,1
+CALLAHAN,Consuelo M. Callahan,2016_08_11_13-56289.pdf,2016,criminal,1,dissent,-1,0.6,0.773,1
+BASTIAN,Stanley Allen Bastian,2016_08_11_13-56289.pdf,2016,criminal,1,majority,1,0.6,0.773,1
+FARRIS,JEROME FARRIS,2016_08_12_13-56104.pdf,2016,prison,1,majority,1,1.0,0.491,0
+BEA,CARLOS T. BEA,2016_08_12_13-56104.pdf,2016,prison,1,majority,1,1.0,0.491,0
+MSMITH,MILAN D. SMITH,2016_08_12_13-56104.pdf,2016,prison,1,majority,1,1.0,0.491,0
+FARRIS,JEROME FARRIS,2016_08_12_13-56647.pdf,2016,prison,1,majority,1,1.0,0.672,0
+BEA,CARLOS T. BEA,2016_08_12_13-56647.pdf,2016,prison,1,majority,1,1.0,0.672,0
+MSMITH,MILAN D. SMITH,2016_08_12_13-56647.pdf,2016,prison,1,majority,1,1.0,0.672,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_08_12_14-72794.pdf,2016,environment,0,majority,0,1.0,0.0,0
+TASHIMA,A. Wallace Tashima,2016_08_12_14-72794.pdf,2016,environment,0,majority,0,1.0,0.0,0
+WALLACE,J. Clifford Wallace,2016_08_12_15-15233.pdf,2016,unclassified,0,dissent,0,0.0,0.0,1
+NELSON,Dorothy W. Nelson,2016_08_12_15-15233.pdf,2016,unclassified,0,majority,0,0.0,0.0,1
+OWENS,John B. Owens,2016_08_12_15-15233.pdf,2016,unclassified,0,majority,0,0.0,0.0,1
+TASHIMA,A. Wallace Tashima,2016_08_12_15-50141.pdf,2016,criminal,1,majority,1,0.6,0.425,1
+SILVERMAN,Barry G. Silverman,2016_08_12_15-50141.pdf,2016,criminal,1,majority,1,0.6,0.425,1
+GRABER,Susan P. Graber,2016_08_12_15-50141.pdf,2016,criminal,1,dissent_in_part,0,0.6,0.425,1
+TASHIMA,A. Wallace Tashima,2016_08_15_13-17545.pdf,2016,voting,0,majority,0,1.5,0.4714285714285714,0
+TALLMAN,Richard C. Tallman,2016_08_15_13-17545.pdf,2016,voting,0,majority,0,1.5,0.4714285714285714,0
+HURWITZ,Andrew D. Hurwitz,2016_08_15_13-17545.pdf,2016,voting,0,majority,0,1.5,0.4714285714285714,0
+NELSON,Dorothy W. Nelson,2016_08_15_13-56620.pdf,2016,labor,1,majority,1,0.5,0.206,0
+REINHARDT,Stephen Reinhardt,2016_08_15_13-56620.pdf,2016,labor,1,majority,1,0.5,0.206,0
+NGUYEN,Jacqueline H. Nguyen,2016_08_15_13-56620.pdf,2016,labor,1,majority,1,0.5,0.206,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_08_15_14-15836.pdf,2016,environment,-1,majority,-1,1.0,0.8,0
+CLIFTON,Richard R. Clifton,2016_08_15_14-15836.pdf,2016,environment,-1,majority,-1,1.0,0.8,0
+NRSMITH,N. Randy Smith,2016_08_15_14-15836.pdf,2016,environment,-1,majority,-1,1.0,0.8,0
+GRABER,Susan P. Graber,2016_08_15_15-30023.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+BERZON,Marsha S. Berzon,2016_08_15_15-30023.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+MURGUIA,Mary H. Murguia,2016_08_15_15-30023.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+TALLMAN,Richard C. Tallman,2016_08_16_15-10051.pdf,2016,criminal,1,majority,1,0.6,0.62,0
+CLIFTON,Richard R. Clifton,2016_08_16_15-10051.pdf,2016,criminal,1,majority,1,0.6,0.62,0
+IKUTA,Sandra S. Ikuta,2016_08_16_15-10051.pdf,2016,criminal,1,majority,1,0.6,0.62,0
+WFLETCHER,William A. Fletcher,2016_08_17_12-56650.pdf,2016,criminal,-1,majority,-1,0.6,0.425,0
+BYBEE,Jay S. Bybee,2016_08_17_12-56650.pdf,2016,criminal,-1,majority,-1,0.6,0.425,0
+SINGLETON,James K. Singleton,2016_08_17_12-56650.pdf,2016,criminal,-1,majority,-1,0.6,0.425,0
+TASHIMA,A. Wallace Tashima,2016_08_17_14-50288.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+SILVERMAN,Barry G. Silverman,2016_08_17_14-50288.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+GRABER,Susan P. Graber,2016_08_17_14-50288.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+PREGERSON,Harry Pregerson,2016_08_18_13-56330.pdf,2016,consumer_tort,0,majority,0,1.0,0.0,0
+CALLAHAN,Consuelo M. Callahan,2016_08_18_13-56330.pdf,2016,consumer_tort,0,majority,0,1.0,0.0,0
+BASTIAN,Stanley Allen Bastian,2016_08_18_13-56330.pdf,2016,consumer_tort,0,majority,0,1.0,0.0,0
+BERZON,Marsha S. Berzon,2016_08_18_14-55302.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
+OWENS,John B. Owens,2016_08_18_14-55302.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
+MARBLEY,Algenon L. Marbley,2016_08_18_14-55302.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
+FISHER,RAYMOND C. FISHER,2016_08_18_14-55916.pdf,2016,consumer_tort,1,majority,1,0.5,0.141,0
+MSMITH,MILAN D. SMITH,2016_08_18_14-55916.pdf,2016,consumer_tort,1,majority,1,0.5,0.141,0
+NGUYEN,JACQUELINE H. NGUYEN,2016_08_18_14-55916.pdf,2016,consumer_tort,1,majority,1,0.5,0.141,0
+WALLACE,J. Clifford Wallace,2016_08_18_15-10034.pdf,2016,criminal,-1,majority,-1,0.6,0.3,0
+NELSON,Dorothy W. Nelson,2016_08_18_15-10034.pdf,2016,criminal,-1,majority,-1,0.6,0.3,0
+OWENS,John B. Owens,2016_08_18_15-10034.pdf,2016,criminal,-1,majority,-1,0.6,0.3,0
+PREGERSON,Harry Pregerson,2016_08_19_12-71735.pdf,2016,immigration,1,majority,1,1.5,0.514,0
+TASHIMA,A. Wallace Tashima,2016_08_19_12-71735.pdf,2016,immigration,1,majority,1,1.5,0.514,0
+CALLAHAN,Consuelo M. Callahan,2016_08_19_12-71735.pdf,2016,immigration,1,majority,1,1.5,0.514,0
+KOZINSKI,Alex Kozinski,2016_08_19_15-16021.pdf,2016,environment,-1,majority,-1,1.0,0.8,0
+BYBEE,Jay S. Bybee,2016_08_19_15-16021.pdf,2016,environment,-1,majority,-1,1.0,0.8,0
+CHRISTEN,Morgan Christen,2016_08_19_15-16021.pdf,2016,environment,-1,majority,-1,1.0,0.8,0
+THOMAS,Sidney R. Thomas,2016_08_22_13-16599.pdf,2016,labor,1,majority,1,1.0,0.607,1
+IKUTA,Sandra S. Ikuta,2016_08_22_13-16599.pdf,2016,labor,1,dissent,-1,1.0,0.607,1
+HURWITZ,Andrew D. Hurwitz,2016_08_22_13-16599.pdf,2016,labor,1,majority,1,1.0,0.607,1
+KOZINSKI,Alex Kozinski,2016_08_22_13-17500.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
+NOONAN,John T. Noonan,2016_08_22_13-17500.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_08_22_13-17500.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
+VANASKIE,Thomas I. Vanaskie,2016_08_22_14-56120.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+MURGUIA,Mary H. Murguia,2016_08_22_14-56120.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+WATFORD,Paul J. Watford,2016_08_22_14-56120.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+PREGERSON,Harry Pregerson,2016_08_23_13-71127.pdf,2016,immigration,1,majority,1,1.5,0.704,0
+BEA,Carlos T. Bea,2016_08_23_13-71127.pdf,2016,immigration,1,majority,1,1.5,0.704,0
+OWENS,John B. Owens,2016_08_23_13-71127.pdf,2016,immigration,1,majority,1,1.5,0.704,0
+TROTT,Stephen S. Trott,2016_08_23_14-16405.pdf,2016,arbitration,1,majority,1,0.5,0.9,0
+IKUTA,Sandra S. Ikuta,2016_08_23_14-16405.pdf,2016,arbitration,1,majority,1,0.5,0.9,0
+WATFORD,Paul J. Watford,2016_08_23_14-16405.pdf,2016,arbitration,1,majority,1,0.5,0.9,0
+FISHER,Raymond C. Fisher,2016_08_23_14-55854.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+MSMITH,Milan D. Smith,2016_08_23_14-55854.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+NGUYEN,Jacqueline H. Nguyen,2016_08_23_14-55854.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+KOZINSKI,Alex Kozinski,2016_08_23_15-16598.pdf,2016,establishment,-1,majority,-1,1.5,0.389,0
+GRABER,Susan P. Graber,2016_08_23_15-16598.pdf,2016,establishment,-1,majority,-1,1.5,0.389,0
+CHRISTEN,Morgan B. Christen,2016_08_23_15-16598.pdf,2016,establishment,-1,majority,-1,1.5,0.389,0
+PREGERSON,Harry Pregerson,2016_08_23_15-55909.pdf,2016,labor,1,majority,1,1.0,0.8,0
+HURWITZ,Andrew D. Hurwitz,2016_08_23_15-55909.pdf,2016,labor,1,majority,1,1.0,0.8,0
+BERZON,Marsha S. Berzon,2016_08_24_14-55644.pdf,2016,police,0,majority,0,0.5,0.0,0
+OWENS,John B. Owens,2016_08_24_14-55644.pdf,2016,police,0,majority,0,0.5,0.0,0
+MARBLEY,Algenon L. Marbley,2016_08_24_14-55644.pdf,2016,police,0,majority,0,0.5,0.0,0
+FERNANDEZ,Ferdinand F. Fernandez,2016_08_24_14-72161.pdf,2016,regulation,-1,majority,-1,1.0,0.343,0
+RAWLINSON,Johnnie B. Rawlinson,2016_08_24_14-72161.pdf,2016,regulation,-1,majority,-1,1.0,0.343,0
+BEA,Carlos T. Bea,2016_08_24_14-72161.pdf,2016,regulation,-1,majority,-1,1.0,0.343,0
+MSMITH,MILAN D. SMITH,2016_08_24_15-56556.pdf,2016,labor,-1,majority,-1,1.0,0.8,0
+NGUYEN,JACQUELINE H. NGUYEN,2016_08_24_15-56556.pdf,2016,labor,-1,majority,-1,1.0,0.8,0
+WILKEN,CLAUDIA WILKEN,2016_08_24_15-56556.pdf,2016,labor,-1,majority,-1,1.0,0.8,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_08_25_13-56024.pdf,2016,criminal,0,majority,0,0.3,0.0,1
+FISHER,Raymond C. Fisher,2016_08_25_13-56024.pdf,2016,criminal,0,dissent,0,0.3,0.0,1
+BYBEE,Jay S. Bybee,2016_08_25_13-56024.pdf,2016,criminal,0,majority,0,0.3,0.0,1
+KLEINFELD,Andrew J. Kleinfeld,2016_08_25_14-73510.pdf,2016,criminal,-1,majority,-1,0.6,0.746,0
+IKUTA,Sandra S. Ikuta,2016_08_25_14-73510.pdf,2016,criminal,-1,majority,-1,0.6,0.746,0
+BYBEE,Jay S. Bybee,2016_08_26_13-17196.pdf,2016,consumer_tort,1,dissent_in_part,0,1.0,0.343,1
+CHRISTEN,Morgan Christen,2016_08_26_13-17196.pdf,2016,consumer_tort,1,majority,1,1.0,0.343,1
+CHEN,Edward M. Chen,2016_08_26_13-17196.pdf,2016,consumer_tort,1,majority,1,1.0,0.343,1
+CLIFTON,Richard R. Clifton,2016_08_26_13-17596.pdf,2016,criminal,-1,majority,-1,0.6,0.257,1
+OWENS,John B. Owens,2016_08_26_13-17596.pdf,2016,criminal,-1,majority,-1,0.6,0.257,1
+SMITH,William E. Smith,2016_08_26_13-17596.pdf,2016,criminal,-1,dissent,1,0.6,0.257,1
+MSMITH,Milan D. Smith,2016_08_26_13-56411.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+WATFORD,Paul J. Watford,2016_08_26_13-56411.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+FRIEDLAND,Michelle T. Friedland,2016_08_26_13-56411.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+NOONAN,John T. Noonan,2016_08_26_14-71512.pdf,2016,benefits,-1,majority,-1,1.0,0.549,0
+PAEZ,Richard A. Paez,2016_08_26_14-71512.pdf,2016,benefits,-1,majority,-1,1.0,0.549,0
+CLIFTON,Richard R. Clifton,2016_08_29_14-55278.pdf,2016,police,-1,majority,-1,1.0,0.617,0
+IKUTA,Sandra S. Ikuta,2016_08_29_14-55278.pdf,2016,police,-1,majority,-1,1.0,0.617,0
+BLOCK,Frederic Block,2016_08_29_14-55278.pdf,2016,police,-1,majority,-1,1.0,0.617,0
+CLIFTON,Richard R. Clifton,2016_08_29_15-16585.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+IKUTA,Sandra S. Ikuta,2016_08_29_15-16585.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+HAYES,William Q. Hayes,2016_08_29_15-16585.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+KLEINFELD,ANDREW J. KLEINFELD,2016_08_29_15-30209.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+MSMITH,MILAN D. SMITH,2016_08_29_15-30209.pdf,2016,criminal,-1,majority,-1,0.6,0.8,0
+CLIFTON,Richard R. Clifton,2016_08_30_09-72122.pdf,2016,immigration,-1,majority,-1,1.5,0.746,0
+IKUTA,Sandra S. Ikuta,2016_08_30_09-72122.pdf,2016,immigration,-1,majority,-1,1.5,0.746,0
+BLOCK,Frederic Block,2016_08_30_09-72122.pdf,2016,immigration,-1,majority,-1,1.5,0.746,0
+KOZINSKI,Alex Kozinski,2016_08_30_12-15788.pdf,2016,criminal,0,majority,0,0.3,0.0,1
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_08_30_12-15788.pdf,2016,criminal,0,dissent_in_part,0,0.3,0.0,1
+NRSMITH,N. Randy Smith,2016_08_30_12-15788.pdf,2016,criminal,0,majority,0,0.3,0.0,1
+WFLETCHER,William A. Fletcher,2016_08_30_12-74062.pdf,2016,immigration,1,majority,1,1.5,0.752,0
+MURGUIA,Mary H. Murguia,2016_08_30_12-74062.pdf,2016,immigration,1,majority,1,1.5,0.752,0
+OWENS,John B. Owens,2016_08_30_12-74062.pdf,2016,immigration,1,majority,1,1.5,0.752,0
+CLIFTON,Richard R. Clifton,2016_08_30_14-16161.pdf,2016,police,0,majority,0,1.0,0.0,0
+IKUTA,Sandra S. Ikuta,2016_08_30_14-16161.pdf,2016,police,0,majority,0,1.0,0.0,0
+LAMBERTH,Royce C. Lamberth,2016_08_30_14-16161.pdf,2016,police,0,majority,0,1.0,0.0,0
+CLIFTON,Richard R. Clifton,2016_08_30_14-56946.pdf,2016,criminal,-1,majority,-1,0.6,0.625,0
+CALLAHAN,Consuelo M. Callahan,2016_08_30_14-56946.pdf,2016,criminal,-1,majority,-1,0.6,0.625,0
+IKUTA,Sandra S. Ikuta,2016_08_30_14-56946.pdf,2016,criminal,-1,majority,-1,0.6,0.625,0
+FISHER,Raymond C. Fisher,2016_08_31_13-70579.pdf,2016,immigration,-1,majority,-1,1.5,0.752,0
+MSMITH,Milan D. Smith,2016_08_31_13-70579.pdf,2016,immigration,-1,majority,-1,1.5,0.752,0
+NGUYEN,Jacqueline H. Nguyen,2016_08_31_13-70579.pdf,2016,immigration,-1,majority,-1,1.5,0.752,0
+GRABER,Susan P. Graber,2016_08_31_14-15700.pdf,2016,guns,1,majority,1,0.75,0.704,0
+TALLMAN,Richard C. Tallman,2016_08_31_14-15700.pdf,2016,guns,1,majority,1,0.75,0.704,0
+RAKOFF,Jed S. Rakoff,2016_08_31_14-15700.pdf,2016,guns,1,majority,1,0.75,0.704,0
+FARRIS,Jerome Farris,2016_08_31_14-55221.pdf,2016,neutral:securities_antitrust,0,majority,0,0.0,0.2571428571428571,0
+CLIFTON,Richard R. Clifton,2016_08_31_14-55221.pdf,2016,neutral:securities_antitrust,0,majority,0,0.0,0.2571428571428571,0
+BEA,Carlos T. Bea,2016_08_31_14-55221.pdf,2016,neutral:securities_antitrust,0,majority,0,0.0,0.2571428571428571,0
+TASHIMA,A. WALLACE TASHIMA,2016_08_31_15-35615.pdf,2016,consumer_tort,1,majority,1,1.0,0.8,0
+MSMITH,MILAN D. SMITH,2016_08_31_15-35615.pdf,2016,consumer_tort,1,majority,1,1.0,0.8,0
+KOBAYASHI,LESLIE E. KOBAYASHI,2016_08_31_15-35615.pdf,2016,consumer_tort,1,majority,1,1.0,0.8,0
+KOZINSKI,Alex Kozinski,2016_09_01_12-74163.pdf,2016,immigration,-1,majority,-1,0.75,0.55,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_09_01_12-74163.pdf,2016,immigration,-1,majority,-1,0.75,0.55,0
+GOULD,Ronald M. Gould,2016_09_01_12-74163.pdf,2016,immigration,-1,majority,-1,0.75,0.55,0
+TASHIMA,A. Wallace Tashima,2016_09_01_13-35856.pdf,2016,speech,0,majority,0,0.5,0.39999999999999997,0
+BEA,Carlos T. Bea,2016_09_01_13-35856.pdf,2016,speech,0,majority,0,0.5,0.39999999999999997,0
+BURNS,Larry A. Burns,2016_09_01_13-35856.pdf,2016,speech,0,majority,0,0.5,0.39999999999999997,0
+WALLACE,J. Clifford Wallace,2016_09_01_14-15916.pdf,2016,neutral:commercial,0,majority,0,0.0,0.2571428571428571,0
+GRABER,Susan P. Graber,2016_09_01_14-15916.pdf,2016,neutral:commercial,0,majority,0,0.0,0.2571428571428571,0
+FISHER,RAYMOND C. FISHER,2016_09_01_14-16070.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+MSMITH,MILAN D. SMITH,2016_09_01_14-16070.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+NGUYEN,JACQUELINE H. NGUYEN,2016_09_01_14-16070.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+SCHROEDER,Mary M. Schroeder,2016_09_01_14-16139.pdf,2016,discrimination,1,majority,1,1.0,0.571,0
+TASHIMA,A. Wallace Tashima,2016_09_01_14-16139.pdf,2016,discrimination,1,majority,1,1.0,0.571,0
+OWENS,John B. Owens,2016_09_01_14-16139.pdf,2016,discrimination,1,majority,1,1.0,0.571,0
+CLIFTON,Richard R. Clifton,2016_09_01_14-50506.pdf,2016,criminal,-1,majority,-1,0.6,0.709,0
+CALLAHAN,Consuelo M. Callahan,2016_09_01_14-50506.pdf,2016,criminal,-1,majority,-1,0.6,0.709,0
+IKUTA,Sandra S. Ikuta,2016_09_01_14-50506.pdf,2016,criminal,-1,majority,-1,0.6,0.709,0
+CLIFTON,Richard R. Clifton,2016_09_02_13-57093.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
+IKUTA,Sandra S. Ikuta,2016_09_02_13-57093.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
+BLOCK,Frederic Block,2016_09_02_13-57093.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
+GRABER,Susan P. Graber,2016_09_02_14-72553.pdf,2016,environment,-1,majority,-1,1.0,0.75,0
+TALLMAN,Richard C. Tallman,2016_09_02_14-72553.pdf,2016,environment,-1,majority,-1,1.0,0.75,0
+EDMUNDS,Nancy G. Edmunds,2016_09_02_14-72553.pdf,2016,environment,-1,majority,-1,1.0,0.75,0
+HAWKINS,Michael Daly Hawkins,2016_09_02_15-15531.pdf,2016,criminal,-1,majority,-1,0.6,0.68,0
+GRABER,Susan P. Graber,2016_09_02_15-15531.pdf,2016,criminal,-1,majority,-1,0.6,0.68,0
+SELNA,James V. Selna,2016_09_02_15-15531.pdf,2016,criminal,-1,majority,-1,0.6,0.68,0
+SCHROEDER,Mary M. Schroeder,2016_09_06_12-56258.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+PREGERSON,Harry Pregerson,2016_09_06_12-56258.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+NGUYEN,Jacqueline H. Nguyen,2016_09_06_12-56258.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+MELLOY,Michael J. Melloy,2016_09_06_12-57186.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+BYBEE,Jay S. Bybee,2016_09_06_12-57186.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+IKUTA,Sandra S. Ikuta,2016_09_06_12-57186.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+WFLETCHER,William A. Fletcher,2016_09_06_13-17073.pdf,2016,foia,0,majority,0,0.4,0.0,1
+RAWLINSON,Johnnie B. Rawlinson,2016_09_06_13-17073.pdf,2016,foia,0,dissent,0,0.4,0.0,1
+PREGERSON,Harry Pregerson,2016_09_06_13-35765.pdf,2016,labor,0,majority,0,1.0,0.0,0
+NRSMITH,N. Randy Smith,2016_09_06_13-35765.pdf,2016,labor,0,majority,0,1.0,0.0,0
+OWENS,John B. Owens,2016_09_06_13-35765.pdf,2016,labor,0,majority,0,1.0,0.0,0
+FISHER,Raymond C. Fisher,2016_09_06_14-36000.pdf,2016,discrimination,-1,majority,-1,0.5,0.389,0
+PAEZ,Richard A. Paez,2016_09_06_14-36000.pdf,2016,discrimination,-1,majority,-1,0.5,0.389,0
+HURWITZ,Andrew D. Hurwitz,2016_09_06_14-36000.pdf,2016,discrimination,-1,majority,-1,0.5,0.389,0
+KOZINSKI,Alex Kozinski,2016_09_06_14-56266.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.39999999999999997,0
+GOULD,Ronald M. Gould,2016_09_06_14-56266.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.39999999999999997,0
+HURWITZ,Andrew D. Hurwitz,2016_09_06_14-56266.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.39999999999999997,0
+IKUTA,Sandra S. Ikuta,2016_09_07_13-56157.pdf,2016,neutral:civil_procedure,0,majority,0,0.0,0.42857142857142855,0
+PRATT,Robert W. Pratt,2016_09_07_13-56157.pdf,2016,neutral:civil_procedure,0,majority,0,0.0,0.42857142857142855,0
+PAEZ,Richard A. Paez,2016_09_07_14-16340.pdf,2016,prison,1,majority,1,1.0,0.403,1
+BEA,Carlos T. Bea,2016_09_07_14-16340.pdf,2016,prison,1,dissent_in_part,0,1.0,0.403,1
+KOZINSKI,Alex Kozinski,2016_09_07_14-50222.pdf,2016,criminal,1,dissent,-1,0.6,0.687,1
+WFLETCHER,William A. Fletcher,2016_09_07_14-50222.pdf,2016,criminal,1,majority,1,0.6,0.687,1
+GOULD,Ronald M. Gould,2016_09_07_14-50222.pdf,2016,criminal,1,majority,1,0.6,0.687,1
+TALLMAN,Richard C. Tallman,2016_09_07_15-16178.pdf,2016,arbitration,0,majority,0,1.0,0.0,0
+CLIFTON,Richard R. Clifton,2016_09_07_15-16178.pdf,2016,arbitration,0,majority,0,1.0,0.0,0
+IKUTA,Sandra S. Ikuta,2016_09_07_15-16178.pdf,2016,arbitration,0,majority,0,1.0,0.0,0
+NOONAN,John T. Noonan,2016_09_08_14-15027.pdf,2016,police,1,dissent,-1,1.0,0.255,1
+WFLETCHER,William A. Fletcher,2016_09_08_14-15027.pdf,2016,police,1,majority,1,1.0,0.255,1
+MURGUIA,Mary H. Murguia,2016_09_08_14-15027.pdf,2016,police,1,dissent_in_part,0,1.0,0.255,1
+NOONAN,John T. Noonan,2016_09_08_14-16192.pdf,2016,police,1,majority,1,1.0,0.446,0
+PAEZ,Richard A. Paez,2016_09_08_14-16192.pdf,2016,police,1,majority,1,1.0,0.446,0
+FARRIS,Jerome Farris,2016_09_08_14-60007.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+CLIFTON,Richard R. Clifton,2016_09_08_14-60007.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+BEA,Carlos T. Bea,2016_09_08_14-60007.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+TASHIMA,A. WALLACE TASHIMA,2016_09_09_14-35100.pdf,2016,neutral:commercial,0,majority,0,0.0,0.42857142857142855,0
+MSMITH,MILAN D. SMITH,2016_09_09_14-35100.pdf,2016,neutral:commercial,0,majority,0,0.0,0.42857142857142855,0
+GRABER,Susan P. Graber,2016_09_09_15-10241.pdf,2016,criminal,-1,majority,-1,0.6,0.5,0
+TALLMAN,Richard C. Tallman,2016_09_09_15-10241.pdf,2016,criminal,-1,majority,-1,0.6,0.5,0
+EDMUNDS,Nancy G. Edmunds,2016_09_09_15-10241.pdf,2016,criminal,-1,majority,-1,0.6,0.5,0
+SILVERMAN,Barry G. Silverman,2016_09_12_14-15189.pdf,2016,police,0,majority,0,1.0,0.0,0
+FISHER,Raymond C. Fisher,2016_09_12_14-15189.pdf,2016,police,0,majority,0,1.0,0.0,0
+TALLMAN,Richard C. Tallman,2016_09_12_14-15189.pdf,2016,police,0,majority,0,1.0,0.0,0
+HAWKINS,Michael Daly Hawkins,2016_09_12_14-35487.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+DAVIS,Andre M. Davis,2016_09_12_14-35487.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+CLIFTON,Richard R. Clifton,2016_09_12_14-72327.pdf,2016,environment,1,dissent_in_part,0,1.0,0.456,1
+IKUTA,Sandra S. Ikuta,2016_09_12_14-72327.pdf,2016,environment,1,majority,1,1.0,0.456,1
+HAYES,William Q. Hayes,2016_09_12_14-72327.pdf,2016,environment,1,majority,1,1.0,0.456,1
+SILVERMAN,Barry G. Silverman,2016_09_14_13-74056.pdf,2016,immigration,-1,majority,-1,0.75,0.9,0
+FISHER,Raymond C. Fisher,2016_09_14_13-74056.pdf,2016,immigration,-1,majority,-1,0.75,0.9,0
+WATFORD,Paul J. Watford,2016_09_14_13-74056.pdf,2016,immigration,-1,majority,-1,0.75,0.9,0
+PREGERSON,Harry Pregerson,2016_09_14_14-55525.pdf,2016,labor,1,majority,1,0.5,0.8,0
+PAEZ,Richard A. Paez,2016_09_14_14-55525.pdf,2016,labor,1,majority,1,0.5,0.8,0
+NGUYEN,Jacqueline H. Nguyen,2016_09_14_14-55525.pdf,2016,labor,1,majority,1,0.5,0.8,0
+FISHER,Raymond C. Fisher,2016_09_16_13-17071.pdf,2016,criminal,1,majority,1,0.6,0.9,1
+RAWLINSON,Johnnie B. Rawlinson,2016_09_16_13-17071.pdf,2016,criminal,1,dissent,-1,0.6,0.9,1
+MURGUIA,Mary H. Murguia,2016_09_16_13-17071.pdf,2016,criminal,1,majority,1,0.6,0.9,1
+KOZINSKI,Alex Kozinski,2016_09_16_14-50529.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+WFLETCHER,William A. Fletcher,2016_09_16_14-50529.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+GOULD,Ronald M. Gould,2016_09_16_14-50529.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+WFLETCHER,William A. Fletcher,2016_09_16_14-55184.pdf,2016,police,1,majority,1,1.0,0.9,0
+MURGUIA,Mary H. Murguia,2016_09_16_14-55184.pdf,2016,police,1,majority,1,1.0,0.9,0
+OWENS,John B. Owens,2016_09_16_14-55184.pdf,2016,police,1,majority,1,1.0,0.9,0
+KOZINSKI,Alex Kozinski,2016_09_20_13-56379.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+IKUTA,Sandra S. Ikuta,2016_09_20_13-56379.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+OWENS,John B. Owens,2016_09_20_13-56379.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+WALLACE,J. Clifford Wallace,2016_09_20_15-10008.pdf,2016,criminal,-1,majority,-1,0.6,0.9,0
+KOZINSKI,Alex Kozinski,2016_09_20_15-10008.pdf,2016,criminal,-1,majority,-1,0.6,0.9,0
+WHALEY,Robert H. Whaley,2016_09_20_15-10008.pdf,2016,criminal,-1,majority,-1,0.6,0.9,0
+KLEINFELD,Andrew J. Kleinfeld,2016_09_20_15-35738.pdf,2016,immigration,0,majority,0,0.75,0.0,0
+MSMITH,Milan D. Smith,2016_09_20_15-35738.pdf,2016,immigration,0,majority,0,0.75,0.0,0
+PREGERSON,Harry Pregerson,2016_09_21_12-71804.pdf,2016,immigration,1,majority,1,1.5,0.849,1
+TASHIMA,A. Wallace Tashima,2016_09_21_12-71804.pdf,2016,immigration,1,majority,1,1.5,0.849,1
+CALLAHAN,Consuelo M. Callahan,2016_09_21_12-71804.pdf,2016,immigration,1,dissent_in_part,0,1.5,0.849,1
+FISHER,Raymond C. Fisher,2016_09_21_14-35928.pdf,2016,regulation,-1,majority,-1,1.0,0.571,0
+PAEZ,Richard A. Paez,2016_09_21_14-35928.pdf,2016,regulation,-1,majority,-1,1.0,0.571,0
+HURWITZ,Andrew D. Hurwitz,2016_09_21_14-35928.pdf,2016,regulation,-1,majority,-1,1.0,0.571,0
+FARRIS,Jerome Farris,2016_09_23_13-35115.pdf,2016,consumer_tort,0,majority,0,1.0,0.0,0
+NELSON,Dorothy W. Nelson,2016_09_23_13-35115.pdf,2016,consumer_tort,0,majority,0,1.0,0.0,0
+NGUYEN,Jacqueline H. Nguyen,2016_09_23_13-35115.pdf,2016,consumer_tort,0,majority,0,1.0,0.0,0
+FRIEDLAND,Michelle T. Friedland,2016_09_23_14-15976.pdf,2016,voting,-1,majority,-1,1.5,0.579,0
+LEFKOW,Joan Lefkow,2016_09_23_14-15976.pdf,2016,voting,-1,majority,-1,1.5,0.579,0
+FRIEDLAND,Michelle T. Friedland,2016_09_26_14-15790.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
+BOULWARE,Richard F. Boulware,2016_09_26_14-15790.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
+FARRIS,Jerome Farris,2016_09_27_13-56644.pdf,2016,consumer_tort,-1,majority,-1,1.0,0.6,0
+TASHIMA,A. Wallace Tashima,2016_09_27_13-56644.pdf,2016,consumer_tort,-1,majority,-1,1.0,0.6,0
+BYBEE,Jay S. Bybee,2016_09_27_13-56644.pdf,2016,consumer_tort,-1,majority,-1,1.0,0.6,0
+TASHIMA,A. Wallace Tashima,2016_09_27_14-50288.pdf,2016,criminal,-1,dissent,1,0.6,0.8,1
+SILVERMAN,Barry G. Silverman,2016_09_27_14-50288.pdf,2016,criminal,-1,majority,-1,0.6,0.8,1
+GRABER,Susan P. Graber,2016_09_27_14-50288.pdf,2016,criminal,-1,majority,-1,0.6,0.8,1
+KOZINSKI,Alex Kozinski,2016_09_29_13-17620.pdf,2016,speech,0,majority,0,1.0,0.2571428571428571,0
+BYBEE,Jay S. Bybee,2016_09_29_13-17620.pdf,2016,speech,0,majority,0,1.0,0.2571428571428571,0
+CHRISTEN,Morgan Christen,2016_09_29_13-17620.pdf,2016,speech,0,majority,0,1.0,0.2571428571428571,0
+GRABER,Susan P. Graber,2016_09_30_13-17131.pdf,2016,foia,1,majority,1,0.8,0.6,0
+MURGUIA,Mary H. Murguia,2016_09_30_13-17131.pdf,2016,foia,1,majority,1,0.8,0.6,0
+KLEINFELD,Andrew J. Kleinfeld,2016_09_30_14-16432.pdf,2016,foia,-1,majority,-1,0.8,0.78,1
+IKUTA,Sandra S. Ikuta,2016_09_30_14-16432.pdf,2016,foia,-1,majority,-1,0.8,0.78,1
+WATFORD,Paul J. Watford,2016_09_30_14-16432.pdf,2016,foia,-1,dissent,1,0.8,0.78,1
+KOZINSKI,Alex Kozinski,2016_10_03_15-16598.pdf,2016,establishment,-1,majority,-1,1.5,0.389,0
+GRABER,Susan P. Graber,2016_10_03_15-16598.pdf,2016,establishment,-1,majority,-1,1.5,0.389,0
+CHRISTEN,Morgan B. Christen,2016_10_03_15-16598.pdf,2016,establishment,-1,majority,-1,1.5,0.389,0
+CLIFTON,Richard R. Clifton,2016_10_05_15-10219.pdf,2016,criminal,-1,majority,-1,0.6,0.425,0
+IKUTA,Sandra S. Ikuta,2016_10_05_15-10219.pdf,2016,criminal,-1,majority,-1,0.6,0.425,0
+LAMBERTH,Royce C. Lamberth,2016_10_05_15-10219.pdf,2016,criminal,-1,majority,-1,0.6,0.425,0
+HAWKINS,Michael Daly Hawkins,2016_10_07_15-30213.pdf,2016,criminal,-1,majority,-1,0.6,0.511,0
+EZRA,David A. Ezra,2016_10_07_15-30213.pdf,2016,criminal,-1,majority,-1,0.6,0.511,0
+TROTT,Stephen S. Trott,2016_10_13_14-16405.pdf,2016,arbitration,1,majority,1,0.5,0.9,0
+IKUTA,Sandra S. Ikuta,2016_10_13_14-16405.pdf,2016,arbitration,1,majority,1,0.5,0.9,0
+WATFORD,Paul J. Watford,2016_10_13_14-16405.pdf,2016,arbitration,1,majority,1,0.5,0.9,0
+WALLACE,J. Clifford Wallace,2016_10_14_09-17339.pdf,2016,criminal,-1,majority,-1,0.6,0.514,0
+FARRIS,Jerome Farris,2016_10_14_09-17339.pdf,2016,criminal,-1,majority,-1,0.6,0.514,0
+BYBEE,Jay S. Bybee,2016_10_14_09-17339.pdf,2016,criminal,-1,majority,-1,0.6,0.514,0
+MURGUIA,Mary H. Murguia,2016_10_14_14-56374.pdf,2016,arbitration,1,majority,1,1.0,0.6,0
+WATFORD,Paul J. Watford,2016_10_14_14-56374.pdf,2016,arbitration,1,majority,1,1.0,0.6,0
+BOLTON,Susan R. Bolton,2016_10_14_14-56374.pdf,2016,arbitration,1,majority,1,1.0,0.6,0
+NELSON,Dorothy W. Nelson,2016_10_14_16-55249.pdf,2016,abortion,-1,majority,-1,2.0,0.309,0
+TASHIMA,A. Wallace Tashima,2016_10_14_16-55249.pdf,2016,abortion,-1,majority,-1,2.0,0.309,0
+OWENS,John B. Owens,2016_10_14_16-55249.pdf,2016,abortion,-1,majority,-1,2.0,0.309,0
+PREGERSON,Harry Pregerson,2016_10_17_11-99008.pdf,2016,criminal,-1,majority,-1,0.6,0.62,0
+TASHIMA,A. Wallace Tashima,2016_10_17_11-99008.pdf,2016,criminal,-1,majority,-1,0.6,0.62,0
+BERZON,Marsha S. Berzon,2016_10_17_11-99008.pdf,2016,criminal,-1,majority,-1,0.6,0.62,0
+GRABER,Susan P. Graber,2016_10_17_14-10251.pdf,2016,criminal,-1,majority,-1,0.6,0.429,0
+PETERSON,Rosanna Malouf Peterson,2016_10_17_14-10251.pdf,2016,criminal,-1,majority,-1,0.6,0.429,0
+THOMAS,Sidney R. Thomas,2016_10_17_14-10277.pdf,2016,immigration,-1,majority,-1,1.5,0.231,0
+CALLAHAN,Consuelo M. Callahan,2016_10_17_14-10277.pdf,2016,immigration,-1,majority,-1,1.5,0.231,0
+MURGUIA,Mary H. Murguia,2016_10_17_14-10277.pdf,2016,immigration,-1,majority,-1,1.5,0.231,0
+TROTT,Stephen S. Trott,2016_10_17_16-50097.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+OWENS,John B. Owens,2016_10_17_16-50097.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+FRIEDLAND,Michelle T. Friedland,2016_10_17_16-50097.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+KOZINSKI,Alex Kozinski,2016_10_19_10-56884.pdf,2016,consumer_tort,1,majority,1,0.5,0.504,1
+CALLAHAN,Consuelo M. Callahan,2016_10_19_10-56884.pdf,2016,consumer_tort,1,majority,1,0.5,0.504,1
+KORMAN,Edward R. Korman,2016_10_19_10-56884.pdf,2016,consumer_tort,1,dissent_in_part,0,0.5,0.504,1
+KOZINSKI,Alex Kozinski,2016_10_19_14-56443.pdf,2016,speech,0,majority,0,1.0,0.42857142857142855,0
+BENCIVENGO,Cathy Ann Bencivengo,2016_10_19_14-56443.pdf,2016,speech,0,majority,0,1.0,0.42857142857142855,0
+BERZON,Marsha S. Berzon,2016_10_20_12-73853.pdf,2016,immigration,-1,majority,-1,1.5,0.8,0
+OWENS,John B. Owens,2016_10_20_12-73853.pdf,2016,immigration,-1,majority,-1,1.5,0.8,0
+MARBLEY,Algenon L. Marbley,2016_10_20_12-73853.pdf,2016,immigration,-1,majority,-1,1.5,0.8,0
+FISHER,Raymond C. Fisher,2016_10_20_13-36078.pdf,2016,environment,0,majority,0,1.0,0.0,0
+BERZON,Marsha S. Berzon,2016_10_20_13-36078.pdf,2016,environment,0,majority,0,1.0,0.0,0
+WATFORD,Paul J. Watford,2016_10_20_13-36078.pdf,2016,environment,0,majority,0,1.0,0.0,0
+REINHARDT,Stephen Reinhardt,2016_10_20_14-56842.pdf,2016,consumer_tort,1,majority,1,1.0,0.389,0
+KOZINSKI,Alex Kozinski,2016_10_20_14-56842.pdf,2016,consumer_tort,1,majority,1,1.0,0.389,0
+SILVERMAN,Barry G. Silverman,2016_10_20_15-71931.pdf,2016,immigration,0,majority,0,0.75,0.0,0
+IKUTA,Sandra S. Ikuta,2016_10_20_15-71931.pdf,2016,immigration,0,majority,0,0.75,0.0,0
+WATFORD,Paul J. Watford,2016_10_20_15-71931.pdf,2016,immigration,0,majority,0,0.75,0.0,0
+REINHARDT,Stephen Reinhardt,2016_10_21_07-56127.pdf,2016,criminal,-1,dissent,1,0.6,0.64,1
+KOZINSKI,Alex Kozinski,2016_10_21_07-56127.pdf,2016,criminal,-1,majority,-1,0.6,0.64,1
+WHYTE,Ronald M. Whyte,2016_10_21_07-56127.pdf,2016,criminal,-1,majority,-1,0.6,0.64,1
+IKUTA,Sandra S. Ikuta,2016_10_21_13-56157.pdf,2016,neutral:civil_procedure,0,majority,0,0.0,0.42857142857142855,0
+PRATT,Robert W. Pratt,2016_10_21_13-56157.pdf,2016,neutral:civil_procedure,0,majority,0,0.0,0.42857142857142855,0
+KOZINSKI,Alex Kozinski,2016_10_24_12-73424.pdf,2016,immigration,0,majority,0,1.5,0.0,0
+BYBEE,Jay S. Bybee,2016_10_24_12-73424.pdf,2016,immigration,0,majority,0,1.5,0.0,0
+WALTER,Donald E. Walter,2016_10_24_12-73424.pdf,2016,immigration,0,majority,0,1.5,0.0,0
+FISHER,Raymond C. Fisher,2016_10_24_14-35806.pdf,2016,environment,0,majority,0,0.5,0.0,0
+PAEZ,Richard A. Paez,2016_10_24_14-35806.pdf,2016,environment,0,majority,0,0.5,0.0,0
+HURWITZ,Andrew D. Hurwitz,2016_10_24_14-35806.pdf,2016,environment,0,majority,0,0.5,0.0,0
+KOZINSKI,Alex Kozinski,2016_10_26_13-15554.pdf,2016,unclassified,0,majority,0,0.0,0.0,1
+TALLMAN,Richard C. Tallman,2016_10_26_13-15554.pdf,2016,unclassified,0,dissent,0,0.0,0.0,1
+RAYES,Douglas L. Rayes,2016_10_26_13-15554.pdf,2016,unclassified,0,majority,0,0.0,0.0,1
+PREGERSON,Harry Pregerson,2016_10_26_14-55633.pdf,2016,consumer_tort,1,majority,1,1.0,0.32,0
+BYBEE,Jay S. Bybee,2016_10_26_14-55633.pdf,2016,consumer_tort,1,majority,1,1.0,0.32,0
+NRSMITH,N. Randy Smith,2016_10_26_14-55633.pdf,2016,consumer_tort,1,majority,1,1.0,0.32,0
+WFLETCHER,William A. Fletcher,2016_10_26_14-55971.pdf,2016,labor,1,majority,1,1.0,0.8,0
+GOULD,Ronald M. Gould,2016_10_26_14-55971.pdf,2016,labor,1,majority,1,1.0,0.8,0
+LEMELLE,Ivan L.R. Lemelle,2016_10_26_14-55971.pdf,2016,labor,1,majority,1,1.0,0.8,0
+BERZON,Marsha S. Berzon,2016_10_27_14-55644.pdf,2016,police,0,majority,0,0.5,0.0,0
+OWENS,John B. Owens,2016_10_27_14-55644.pdf,2016,police,0,majority,0,0.5,0.0,0
+MARBLEY,Algenon L. Marbley,2016_10_27_14-55644.pdf,2016,police,0,majority,0,0.5,0.0,0
+WFLETCHER,William A. Fletcher,2016_10_27_14-60028.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
+GOULD,Ronald M. Gould,2016_10_27_14-60028.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
+NRSMITH,N. Randy Smith,2016_10_27_14-60028.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
+THOMAS,Sidney R. Thomas,2016_10_28_16-16698.pdf,2016,voting,-1,dissent,1,1.5,0.742,1
+BEA,Carlos T. Bea,2016_10_28_16-16698.pdf,2016,voting,-1,majority,-1,1.5,0.742,1
+IKUTA,Sandra S. Ikuta,2016_10_28_16-16698.pdf,2016,voting,-1,majority,-1,1.5,0.742,1
+WFLETCHER,William A. Fletcher,2016_10_28_16-72275.pdf,2016,unclassified,0,majority,0,0.0,0.0,1
+GOULD,Ronald M. Gould,2016_10_28_16-72275.pdf,2016,unclassified,0,dissent,0,0.0,0.0,1
+BYBEE,Jay S. Bybee,2016_10_28_16-72275.pdf,2016,unclassified,0,majority,0,0.0,0.0,1
+PREGERSON,HARRY PREGERSON,2016_10_31_15-55562.pdf,2016,environment,0,majority,0,0.5,0.0,0
+MSMITH,MILAN D. SMITH,2016_10_31_15-55562.pdf,2016,environment,0,majority,0,0.5,0.0,0
+WALLACE,J. Clifford Wallace,2016_11_02_14-15998_web.pdf,2016,environment,-1,majority,-1,1.0,0.8,0
+SCHROEDER,Mary M. Schroeder,2016_11_02_14-15998_web.pdf,2016,environment,-1,majority,-1,1.0,0.8,0
+NRSMITH,N. Randy Smith,2016_11_02_14-15998_web.pdf,2016,environment,-1,majority,-1,1.0,0.8,0
+THOMAS,Sidney R. Thomas,2016_11_02_16-16865.pdf,2016,voting,-1,dissent,1,1.5,0.8,1
+BEA,Carlos T. Bea,2016_11_02_16-16865.pdf,2016,voting,-1,majority,-1,1.5,0.8,1
+IKUTA,Sandra S. Ikuta,2016_11_02_16-16865.pdf,2016,voting,-1,majority,-1,1.5,0.8,1
+FISHER,Raymond C. Fisher,2016_11_03_13-36067.pdf,2016,consumer_tort,1,majority,1,0.5,0.343,0
+WATFORD,Paul J. Watford,2016_11_03_13-36067.pdf,2016,consumer_tort,1,majority,1,0.5,0.343,0
+WALTER,Donald E. Walter,2016_11_03_13-36067.pdf,2016,consumer_tort,1,majority,1,0.5,0.343,0
+GRABER,Susan P. Graber,2016_11_04_13-36174.pdf,2016,labor,1,majority,1,1.0,0.403,0
+BERZON,Marsha S. Berzon,2016_11_04_13-36174.pdf,2016,labor,1,majority,1,1.0,0.403,0
+MURGUIA,Mary H. Murguia,2016_11_04_13-36174.pdf,2016,labor,1,majority,1,1.0,0.403,0
+GRABER,Susan P. Graber,2016_11_04_13-36194.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,1
+BERZON,Marsha S. Berzon,2016_11_04_13-36194.pdf,2016,neutral:bankruptcy,0,dissent,0,0.0,0.5714285714285714,1
+MURGUIA,Mary H. Murguia,2016_11_04_13-36194.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,1
+WALLACE,J. Clifford Wallace,2016_11_04_14-16458.pdf,2016,discrimination,0,majority,0,1.0,0.0,1
+GRABER,Susan P. Graber,2016_11_04_14-16458.pdf,2016,discrimination,0,dissent,0,1.0,0.0,1
+NELSON,Dorothy W. Nelson,2016_11_04_14-56650.pdf,2016,neutral:commercial,0,majority,0,0.0,0.42857142857142855,0
+PAEZ,Richard A. Paez,2016_11_04_14-56650.pdf,2016,neutral:commercial,0,majority,0,0.0,0.42857142857142855,0
+BUCKLO,Elaine E. Bucklo,2016_11_04_14-56650.pdf,2016,neutral:commercial,0,majority,0,0.0,0.42857142857142855,0
+NELSON,Dorothy W. Nelson,2016_11_04_14-56866.pdf,2016,benefits,1,majority,1,1.0,0.68,0
+PAEZ,Richard A. Paez,2016_11_04_14-56866.pdf,2016,benefits,1,majority,1,1.0,0.68,0
+BUCKLO,Elaine E. Bucklo,2016_11_04_14-56866.pdf,2016,benefits,1,majority,1,1.0,0.68,0
+NELSON,Dorothy W. Nelson,2016_11_07_14-10452.pdf,2016,criminal,1,majority,1,0.6,0.663,0
+NOONAN,John T. Noonan,2016_11_07_14-10452.pdf,2016,criminal,1,majority,1,0.6,0.663,0
+OSCANNLAIN,Diarmuid F. O’Scannlain,2016_11_07_14-10452.pdf,2016,criminal,1,majority,1,0.6,0.663,0
+WALLACE,J. Clifford Wallace,2016_11_10_15-10272.pdf,2016,criminal,-1,majority,-1,0.6,0.6,0
+FARRIS,Jerome Farris,2016_11_10_15-10272.pdf,2016,criminal,-1,majority,-1,0.6,0.6,0
+WATFORD,Paul J. Watford,2016_11_10_15-10272.pdf,2016,criminal,-1,majority,-1,0.6,0.6,0
+WALLACE,J. Clifford Wallace,2016_11_10_16-15411.pdf,2016,prison,-1,majority,-1,1.0,0.45,0
+FARRIS,Jerome Farris,2016_11_10_16-15411.pdf,2016,prison,-1,majority,-1,1.0,0.45,0
+WATFORD,Paul J. Watford,2016_11_10_16-15411.pdf,2016,prison,-1,majority,-1,1.0,0.45,0
+FRIEDLAND,Michelle T. Friedland,2016_11_14_14-15790.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
+BOULWARE,Richard F. Boulware,2016_11_14_14-15790.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.5714285714285714,0
+WALLACE,J. Clifford Wallace,2016_11_14_15-10152.pdf,2016,criminal,1,majority,1,0.6,0.8,0
+FARRIS,Jerome Farris,2016_11_14_15-10152.pdf,2016,criminal,1,majority,1,0.6,0.8,0
+WATFORD,Paul J. Watford,2016_11_14_15-10152.pdf,2016,criminal,1,majority,1,0.6,0.8,0
+RAWLINSON,Johnnie B. Rawlinson,2016_11_16_12-73654.pdf,2016,immigration,-1,majority,-1,1.5,0.72,0
+NGUYEN,Jacqueline H. Nguyen,2016_11_16_12-73654.pdf,2016,immigration,-1,majority,-1,1.5,0.72,0
+PONSOR,Michael A. Ponsor,2016_11_16_12-73654.pdf,2016,immigration,-1,majority,-1,1.5,0.72,0
+GRABER,Susan P. Graber,2016_11_17_14-17111.pdf,2016,voting,-1,majority,-1,0.75,0.514,0
+MURGUIA,Mary H. Murguia,2016_11_17_14-17111.pdf,2016,voting,-1,majority,-1,0.75,0.514,0
+COLLINS,Raner C. Collins,2016_11_17_14-17111.pdf,2016,voting,-1,majority,-1,0.75,0.514,0
+GRABER,Susan P. Graber,2016_11_17_15-35910.pdf,2016,discrimination,-1,majority,-1,1.0,0.571,1
+BERZON,Marsha S. Berzon,2016_11_17_15-35910.pdf,2016,discrimination,-1,dissent,1,1.0,0.571,1
+MURGUIA,Mary H. Murguia,2016_11_17_15-35910.pdf,2016,discrimination,-1,majority,-1,1.0,0.571,1
+THOMAS,Sidney R. Thomas,2016_11_18_14-16833.pdf,2016,environment,-1,majority,-1,1.0,0.643,0
+CALLAHAN,Consuelo M. Callahan,2016_11_18_14-16833.pdf,2016,environment,-1,majority,-1,1.0,0.643,0
+MURGUIA,Mary H. Murguia,2016_11_18_14-16833.pdf,2016,environment,-1,majority,-1,1.0,0.643,0
+KOZINSKI,Alex Kozinski,2016_11_18_14-56443.pdf,2016,speech,0,majority,0,1.0,0.42857142857142855,0
+BENCIVENGO,Cathy Ann Bencivengo,2016_11_18_14-56443.pdf,2016,speech,0,majority,0,1.0,0.42857142857142855,0
+THOMAS,Sidney R. Thomas,2016_11_18_15-15246.pdf,2016,voting,-1,majority,-1,0.75,0.343,0
+CALLAHAN,Consuelo M. Callahan,2016_11_18_15-15246.pdf,2016,voting,-1,majority,-1,0.75,0.343,0
+MURGUIA,Mary H. Murguia,2016_11_18_15-15246.pdf,2016,voting,-1,majority,-1,0.75,0.343,0
+THOMAS,Sidney R. Thomas,2016_11_18_15-16466.pdf,2016,neutral:civil_procedure,0,majority,0,0.0,0.42857142857142855,0
+CALLAHAN,Consuelo M. Callahan,2016_11_18_15-16466.pdf,2016,neutral:civil_procedure,0,majority,0,0.0,0.42857142857142855,0
+MURGUIA,Mary H. Murguia,2016_11_18_15-16466.pdf,2016,neutral:civil_procedure,0,majority,0,0.0,0.42857142857142855,0
+WFLETCHER,William A. Fletcher,2016_11_22_14-15098.pdf,2016,police,1,majority,1,0.5,0.8,0
+RAWLINSON,Johnnie B. Rawlinson,2016_11_22_14-15098.pdf,2016,police,1,majority,1,0.5,0.8,0
+HURWITZ,Andrew D. Hurwitz,2016_11_22_14-15098.pdf,2016,police,1,majority,1,0.5,0.8,0
+KLEINFELD,Andrew J. Kleinfeld,2016_11_22_14-15298.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.39999999999999997,0
+RAWLINSON,Johnnie B. Rawlinson,2016_11_22_14-15298.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.39999999999999997,0
+HURWITZ,Andrew D. Hurwitz,2016_11_22_14-15298.pdf,2016,neutral:trademark_copyright,0,majority,0,0.0,0.39999999999999997,0
+THOMAS,Sidney R. Thomas,2016_11_23_14-35414.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+CLIFTON,Richard R. Clifton,2016_11_23_14-35414.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+NGUYEN,Jacqueline H. Nguyen,2016_11_23_14-35414.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+SCHROEDER,Mary M. Schroeder,2016_11_28_13-73062.pdf,2016,immigration,-1,majority,-1,1.5,0.9,0
+BYBEE,Jay S. Bybee,2016_11_28_13-73062.pdf,2016,immigration,-1,majority,-1,1.5,0.9,0
+SMITH,William E. Smith,2016_11_28_13-73062.pdf,2016,immigration,-1,majority,-1,1.5,0.9,0
+GOULD,Ronald M. Gould,2016_11_28_14-15059.pdf,2016,police,1,majority,1,1.0,0.8,0
+BERZON,Marsha S. Berzon,2016_11_28_14-15059.pdf,2016,police,1,majority,1,1.0,0.8,0
+SESSIONS,William K. Sessions,2016_11_28_14-15059.pdf,2016,police,1,majority,1,1.0,0.8,0
+KOZINSKI,Alex Kozinski,2016_11_28_14-35363.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+PAEZ,Richard A. Paez,2016_11_28_14-35363.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+BERZON,Marsha S. Berzon,2016_11_28_14-35363.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+BEA,Carlos T. Bea,2016_11_29_14-35231.pdf,2016,benefits,-1,majority,-1,1.0,0.528,0
+OWENS,John B. Owens,2016_11_29_14-35231.pdf,2016,benefits,-1,majority,-1,1.0,0.528,0
+BURNS,Larry A. Burns,2016_11_29_14-35231.pdf,2016,benefits,-1,majority,-1,1.0,0.528,0
+SILVERMAN,Barry G. Silverman,2016_11_29_15-10063.pdf,2016,criminal,-1,majority,-1,0.6,0.503,0
+NGUYEN,Jacqueline H. Nguyen,2016_11_29_15-10063.pdf,2016,criminal,-1,majority,-1,0.6,0.503,0
+GARBIS,Marvin J. Garbis,2016_11_29_15-10063.pdf,2016,criminal,-1,majority,-1,0.6,0.503,0
+BERZON,Marsha S. Berzon,2016_11_30_08-99029.pdf,2016,criminal,0,majority,0,0.3,0.0,1
+CALLAHAN,Consuelo M. Callahan,2016_11_30_08-99029.pdf,2016,criminal,0,dissent,0,0.3,0.0,1
+BEA,Carlos T. Bea,2016_11_30_08-99029.pdf,2016,criminal,0,majority,0,0.3,0.0,1
+HAWKINS,Michael Daly Hawkins,2016_11_30_14-70686.pdf,2016,immigration,-1,majority,-1,1.5,0.72,0
+RAWLINSON,Johnnie B. Rawlinson,2016_11_30_14-70686.pdf,2016,immigration,-1,majority,-1,1.5,0.72,0
+CALLAHAN,Consuelo M. Callahan,2016_11_30_14-70686.pdf,2016,immigration,-1,majority,-1,1.5,0.72,0
+PREGERSON,Harry Pregerson,2016_12_05_14-30217.pdf,2016,criminal,-1,majority,-1,0.6,0.429,0
+BEA,Carlos T. Bea,2016_12_05_14-30217.pdf,2016,criminal,-1,majority,-1,0.6,0.429,0
+OWENS,John B. Owens,2016_12_05_14-30217.pdf,2016,criminal,-1,majority,-1,0.6,0.429,0
+KLEINFELD,Andrew J. Kleinfeld,2016_12_05_15-10475.pdf,2016,criminal,-1,dissent,1,0.6,0.8,1
+RAWLINSON,Johnnie B. Rawlinson,2016_12_05_15-10475.pdf,2016,criminal,-1,majority,-1,0.6,0.8,1
+HURWITZ,Andrew D. Hurwitz,2016_12_05_15-10475.pdf,2016,criminal,-1,majority,-1,0.6,0.8,1
+REINHARDT,Stephen Reinhardt,2016_12_06_14-56837.pdf,2016,environment,1,majority,1,1.0,0.658,0
+WHYTE,Ronald M. Whyte,2016_12_06_14-56837.pdf,2016,environment,1,majority,1,1.0,0.658,0
+THOMAS,Sidney R. Thomas,2016_12_08_14-10037.pdf,2016,criminal,0,majority,0,0.6,0.0,1
+REINHARDT,Stephen Reinhardt,2016_12_08_14-10037.pdf,2016,criminal,0,dissent,0,0.6,0.0,1
+GRABER,Susan P. Graber,2016_12_09_13-17102.pdf,2016,neutral:business_dispute,0,majority,0,0.0,0.7142857142857143,0
+MURGUIA,Mary H. Murguia,2016_12_09_13-17102.pdf,2016,neutral:business_dispute,0,majority,0,0.0,0.7142857142857143,0
+WFLETCHER,William A. Fletcher,2016_12_09_15-30262.pdf,2016,neutral:securities_antitrust,0,majority,0,0.0,0.42857142857142855,0
+FISHER,Raymond C. Fisher,2016_12_09_15-30262.pdf,2016,neutral:securities_antitrust,0,majority,0,0.0,0.42857142857142855,0
+NRSMITH,N. Randy Smith,2016_12_09_15-30262.pdf,2016,neutral:securities_antitrust,0,majority,0,0.0,0.42857142857142855,0
+GOULD,Ronald M. Gould,2016_12_09_16-16236.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+CLIFTON,Richard R. Clifton,2016_12_09_16-16236.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+WATFORD,Paul J. Watford,2016_12_09_16-16236.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+THOMAS,Sidney R. Thomas,2016_12_12_14-60080.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+GILMAN,Ronald Lee Gilman,2016_12_12_14-60080.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+FRIEDLAND,Michelle T. Friedland,2016_12_12_14-60080.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.5714285714285714,0
+BEA,Carlos T. Bea,2016_12_12_15-10517.pdf,2016,criminal,-1,majority,-1,0.6,0.713,0
+IKUTA,Sandra S. Ikuta,2016_12_12_15-10517.pdf,2016,criminal,-1,majority,-1,0.6,0.713,0
+RESTANI,Jane A. Restani,2016_12_12_15-10517.pdf,2016,criminal,-1,majority,-1,0.6,0.713,0
+GOODWIN,Alfred T. Goodwin,2016_12_13_14-35165.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+SCHROEDER,Mary M. Schroeder,2016_12_13_14-35165.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+THOMAS,Sidney R. Thomas,2016_12_14_14-16840.pdf,2016,guns,1,majority,1,1.5,0.643,0
+SCHROEDER,Mary M. Schroeder,2016_12_14_14-16840.pdf,2016,guns,1,majority,1,1.5,0.643,0
+NGUYEN,Jacqueline H. Nguyen,2016_12_14_14-16840.pdf,2016,guns,1,majority,1,1.5,0.643,0
+KOZINSKI,Alex Kozinski,2016_12_16_09-99023.pdf,2016,criminal,-1,majority,-1,0.6,0.56,0
+RAWLINSON,Johnnie B. Rawlinson,2016_12_16_09-99023.pdf,2016,criminal,-1,majority,-1,0.6,0.56,0
+MURGUIA,Mary H. Murguia,2016_12_16_09-99023.pdf,2016,criminal,-1,majority,-1,0.6,0.56,0
+REINHARDT,Stephen Reinhardt,2016_12_16_13-56746.pdf,2016,benefits,0,majority,0,1.0,0.0,0
+FISHER,Raymond C. Fisher,2016_12_16_13-56746.pdf,2016,benefits,0,majority,0,1.0,0.0,0
+NGUYEN,Jacqueline H. Nguyen,2016_12_16_13-56746.pdf,2016,benefits,0,majority,0,1.0,0.0,0
+WALLACE,J. Clifford Wallace,2016_12_20_14-10427.pdf,2016,criminal,-1,majority,-1,0.6,0.8,1
+SCHROEDER,Mary M. Schroeder,2016_12_20_14-10427.pdf,2016,criminal,-1,majority,-1,0.6,0.8,1
+KOZINSKI,Alex Kozinski,2016_12_20_14-10427.pdf,2016,criminal,-1,dissent_in_part,0,0.6,0.8,1
+GOULD,Ronald M. Gould,2016_12_20_16-16236.pdf,2016,labor,0,majority,0,1.0,0.0,0
+CLIFTON,Richard R. Clifton,2016_12_20_16-16236.pdf,2016,labor,0,majority,0,1.0,0.0,0
+WATFORD,Paul J. Watford,2016_12_20_16-16236.pdf,2016,labor,0,majority,0,1.0,0.0,0
+TASHIMA,A. WALLACE TASHIMA,2016_12_21_14-10561.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+MSMITH,MILAN D. SMITH,2016_12_21_14-10561.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+KORMAN,EDWARD R. KORMAN,2016_12_21_14-10561.pdf,2016,criminal,0,majority,0,0.6,0.0,0
+BEA,Carlos T. Bea,2016_12_21_14-16983.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+IKUTA,Sandra S. Ikuta,2016_12_21_14-16983.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+RESTANI,Jane A. Restani,2016_12_21_14-16983.pdf,2016,unclassified,0,majority,0,0.0,0.0,0
+THOMAS,Sidney R. Thomas,2016_12_21_14-17106.pdf,2016,consumer_tort,-1,majority,-1,0.5,0.343,0
+BEA,Carlos T. Bea,2016_12_21_14-17106.pdf,2016,consumer_tort,-1,majority,-1,0.5,0.343,0
+IKUTA,Sandra S. Ikuta,2016_12_21_14-17106.pdf,2016,consumer_tort,-1,majority,-1,0.5,0.343,0
+TALLMAN,Richard C. Tallman,2016_12_21_15-16178.pdf,2016,arbitration,0,majority,0,1.0,0.0,0
+CLIFTON,Richard R. Clifton,2016_12_21_15-16178.pdf,2016,arbitration,0,majority,0,1.0,0.0,0
+IKUTA,Sandra S. Ikuta,2016_12_21_15-16178.pdf,2016,arbitration,0,majority,0,1.0,0.0,0
+GRABER,Susan P. Graber,2016_12_23_14-72553.pdf,2016,environment,-1,majority,-1,1.0,0.81,0
+TALLMAN,Richard C. Tallman,2016_12_23_14-72553.pdf,2016,environment,-1,majority,-1,1.0,0.81,0
+EDMUNDS,Nancy G. Edmunds,2016_12_23_14-72553.pdf,2016,environment,-1,majority,-1,1.0,0.81,0
+THOMAS,Sidney R. Thomas,2016_12_27_14-16090.pdf,2016,voting,-1,majority,-1,1.5,0.699,0
+CALLAHAN,Consuelo M. Callahan,2016_12_27_14-16090.pdf,2016,voting,-1,majority,-1,1.5,0.699,0
+MURGUIA,Mary H. Murguia,2016_12_27_14-16090.pdf,2016,voting,-1,majority,-1,1.5,0.699,0
+CLIFTON,Richard R. Clifton,2016_12_27_14-35376.pdf,2016,labor,0,majority,0,1.0,0.0,0
+MURGUIA,Mary H. Murguia,2016_12_27_14-35376.pdf,2016,labor,0,majority,0,1.0,0.0,0
+NGUYEN,Jacqueline H. Nguyen,2016_12_27_14-35376.pdf,2016,labor,0,majority,0,1.0,0.0,0
+GRABER,Susan P. Graber,2016_12_28_14-16812.pdf,2016,environment,0,majority,0,1.0,0.0,0
+MURGUIA,Mary H. Murguia,2016_12_28_14-16812.pdf,2016,environment,0,majority,0,1.0,0.0,0
+BENNETT,Mark W. Bennett,2016_12_28_14-16812.pdf,2016,environment,0,majority,0,1.0,0.0,0
+GRABER,Susan P. Graber,2016_12_29_14-16697.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
+MURGUIA,Mary H. Murguia,2016_12_29_14-16697.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
+BENNETT,Mark W. Bennett,2016_12_29_14-16697.pdf,2016,neutral:bankruptcy,0,majority,0,0.0,0.39999999999999997,0
+WALLACE,J. Clifford Wallace,2016_12_30_13-71778.pdf,2016,immigration,0,majority,0,0.75,0.0,0
+SCHROEDER,Mary M. Schroeder,2016_12_30_13-71778.pdf,2016,immigration,0,majority,0,0.75,0.0,0
+KOZINSKI,Alex Kozinski,2016_12_30_13-71778.pdf,2016,immigration,0,majority,0,0.75,0.0,0
 TROTT,Stephen S. Trott,2017_01_03_15-55563.pdf,2017,police,1,majority,1,1.0,0.571,0
 OWENS,John B. Owens,2017_01_03_15-55563.pdf,2017,police,1,majority,1,1.0,0.571,0
 FRIEDLAND,Michelle T. Friedland,2017_01_03_15-55563.pdf,2017,police,1,majority,1,1.0,0.571,0
@@ -16724,8 +18129,8 @@ NELSON,Ryan D. Nelson,2021_02_17_19-56035.pdf,2021,police,1,majority,1,1.0,0.526
 TALLMAN,Richard C. Tallman,2021_02_17_20-50248.pdf,2021,criminal,0,majority,0,0.3,0.0,0
 CALLAHAN,Consuelo M. Callahan,2021_02_17_20-50248.pdf,2021,criminal,0,majority,0,0.3,0.0,0
 CHRISTENSEN,Dana L. Christensen,2021_02_17_20-50248.pdf,2021,criminal,0,majority,0,0.3,0.0,0
-CLIFTON,Richard R. Clifton,2021_02_17_20-55445.pdf,2021,unclassified,0,majority,0,0.0,0.0,0
-HILLMAN,Timothy Hillman,2021_02_17_20-55445.pdf,2021,unclassified,0,majority,0,0.0,0.0,0
+CLIFTON,Richard R. Clifton,2021_02_17_20-55445.pdf,2021,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
+HILLMAN,Timothy Hillman,2021_02_17_20-55445.pdf,2021,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
 NGUYEN,Jacqueline H. Nguyen,2021_02_18_18-71515.pdf,2021,immigration,0,majority,0,1.5,0.0,0
 HURWITZ,Andrew D. Hurwitz,2021_02_18_18-71515.pdf,2021,immigration,0,majority,0,1.5,0.0,0
 BRESS,Daniel A. Bress,2021_02_18_18-71515.pdf,2021,immigration,0,majority,0,1.5,0.0,0
@@ -17196,9 +18601,9 @@ CARDONE,Kathleen Cardone,2021_06_29_20-50010.pdf,2021,criminal,-1,majority,-1,0.
 OWENS,John B. Owens,2021_06_30_20-55607.pdf,2021,foia,1,majority,1,0.8,0.686,0
 NELSON,Ryan D. Nelson,2021_06_30_20-55607.pdf,2021,foia,1,majority,1,0.8,0.686,0
 BADE,Bridget S. Bade,2021_06_30_20-55607.pdf,2021,foia,1,majority,1,0.8,0.686,0
-WFLETCHER,William A. Fletcher,2021_06_30_20-55951.pdf,2021,immigration,-1,majority,-1,1.5,0.257,0
-BERZON,Marsha S. Berzon,2021_06_30_20-55951.pdf,2021,immigration,-1,majority,-1,1.5,0.257,0
-MSMITH,Milan D. Smith,2021_06_30_20-55951.pdf,2021,immigration,-1,majority,-1,1.5,0.257,0
+WFLETCHER,William A. Fletcher,2021_06_30_20-55951.pdf,2021,immigration,1,majority,1,1.5,0.343,0
+BERZON,Marsha S. Berzon,2021_06_30_20-55951.pdf,2021,immigration,1,majority,1,1.5,0.343,0
+MSMITH,Milan D. Smith,2021_06_30_20-55951.pdf,2021,immigration,1,majority,1,1.5,0.343,0
 GOULD,Ronald M. Gould,2021_07_01_20-50247.pdf,2021,criminal,0,majority,0,0.3,0.0,0
 OWENS,John B. Owens,2021_07_01_20-50247.pdf,2021,criminal,0,majority,0,0.3,0.0,0
 NELSON,Ryan D. Nelson,2021_07_01_20-72084.pdf,2021,neutral:commercial,0,majority,0,0.0,0.42857142857142855,0
@@ -20502,9 +21907,9 @@ BRESS,Daniel A. Bress,2023_12_21_22-55822.pdf,2023,criminal,-1,majority,-1,0.3,0
 GILMAN,Ronald Lee Gilman,2023_12_22_21-55397.pdf,2023,unclassified,0,dissent_in_part,0,0.0,0.0,1
 IKUTA,Sandra S. Ikuta,2023_12_22_21-55397.pdf,2023,unclassified,0,majority,0,0.0,0.0,1
 MILLER,Eric D. Miller,2023_12_22_21-55397.pdf,2023,unclassified,0,dissent_in_part,0,0.0,0.0,1
-NGUYEN,Jacqueline H. Nguyen,2023_12_26_21-35912.pdf,2023,unclassified,0,majority,0,0.0,0.0,0
-HURWITZ,Andrew D. Hurwitz,2023_12_26_21-35912.pdf,2023,unclassified,0,majority,0,0.0,0.0,0
-PREGERSON,Dean D. Pregerson,2023_12_26_21-35912.pdf,2023,unclassified,0,majority,0,0.0,0.0,0
+NGUYEN,Jacqueline H. Nguyen,2023_12_26_21-35912.pdf,2023,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
+HURWITZ,Andrew D. Hurwitz,2023_12_26_21-35912.pdf,2023,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
+PREGERSON,Dean D. Pregerson,2023_12_26_21-35912.pdf,2023,neutral:voluntary_dismissal,0,majority,0,0.0,0.0,0
 BERZON,Marsha S. Berzon,2023_12_26_22-10042.pdf,2023,criminal,0,majority,0,0.6,0.0,0
 MILLER,Eric D. Miller,2023_12_26_22-10042.pdf,2023,criminal,0,majority,0,0.6,0.0,0
 VANDYKE,Lawrence Van Dyke,2023_12_26_22-10042.pdf,2023,criminal,0,majority,0,0.6,0.0,0

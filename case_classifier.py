@@ -823,8 +823,15 @@ def _analyze_fate(text: str, issue_id: Optional[str]) -> FateResult:
     for s in sents:                                  # "Escondido appeals the district court's ruling that Escondido denied D.O. a FAPE" -> plaintiff won below
         if re.search(r"appeals? the district court['’]s (?:ruling|decision|judgment|order) that [^.]{0,100}(?:denied|violat|liable|failed|breach)", s, re.I):
             low.append("The district court ruled for the plaintiffs.")
+    if not re.search(r"\b(?:sentenc|convict|indict|guilty plea|habeas)", text[:3000], re.I):
+        for s_ in sents:                             # "the district court issued an order requiring the defendant to ..." -> the plaintiff won below
+            if re.search(r"\b(?:district|trial) court (?:issued|entered) an? (?:order|injunction|judgment|decree)[^.;]{0,30}\b(?:requiring|ordering|directing|enjoining|compelling)\b", s_, re.I):
+                low.append("The district court ruled for the plaintiffs. [cue]")
+        for s_ in sents:                             # an appeal from the DENIAL of the defendants' summary-judgment / immunity motion: the plaintiffs survived
+            if re.search(r"\bappeals? from (?:a |the )?(?:district court['’]s )?denial of (?:their|his|her|its|the defendants?['’]?) [^.;]{0,40}\b(?:motions? for summary judgment|qualified immunity)", s_, re.I):
+                low.append("The district court denied the defendants' motion for summary judgment. [cue]")
     if re.search(r"\b(?:sentenc|convict|indict|suppress|guilty plea|habeas)", text, re.I) and re.search(
-            r"appeal brought by the (?:United States|government)|\b(?:the )?(?:government|United States)(?: timely)? (?:filed this appeal|appeals\b|appealed\b)", text, re.I):
+            r"appeal brought by the (?:United States|government)|\b(?:the )?(?:government|United States),?(?: timely)? (?:filed this appeal|appeals\b|appealed\b)|\bappellant,? the (?:United States|government)\b|\b(?:sentencing )?appeal by the (?:United States|government)\b", text, re.I):
         low.append("The district court ruled for the plaintiffs.")          # a prosecution appeal: the defendant won below
     if re.search(r"\bplaintiffs?[\u2010-\u2015-]+ ?appellees?\b", text, re.I) and not re.search(r"\bplaintiffs?[\u2010-\u2015-]+ ?appellants?\b|cross[\u2010-\u2015-]?appeal|interven", text, re.I) \
             and not re.search(r"United States(?: of America)?,? ?plaintiffs?[\u2010-\u2015-]+ ?appellees?|\b(?:sentenc|convict|indict|suppress|guilty plea|habeas|§ ?2255|supervised release)", text, re.I):
@@ -879,7 +886,7 @@ def _analyze_fate(text: str, issue_id: Optional[str]) -> FateResult:
         if _PARTY["claim"] or _PARTY["def"]:
             pm = [e for e in events if _names_party(low[e[0]])]
             # a ruling sentence that names a party to THIS case beats one that names nobody (the latter is often another case described in the opinion)
-            if pm and len(pm) < len(events) and max(e[0] for e in events) not in {e[0] for e in pm} and any(re.search(r"judgment|bench trial|verdict", low[e[0]], re.I) for e in pm):
+            if pm and len(pm) < len(events) and max(e[0] for e in events) not in {e[0] for e in pm} and not low[max(e[0] for e in events)].endswith("[cue]") and any(re.search(r"judgment|bench trial|verdict", low[e[0]], re.I) for e in pm):
                 events = pm
         events.sort()
         last_sent = events[-1][0]
@@ -988,7 +995,7 @@ def _analyze_fate(text: str, issue_id: Optional[str]) -> FateResult:
             s = re.split(r",? (?:holding|reasoning|concluding|finding|determining)\b", s)[0]      # what the court below held is not this court's holding
         s2 = re.sub(r"\((?:[^()]*[“”\"][^()]*)\)", " ", _ARGUING.sub(" ", s))      # a parenthetical quoting another court's holding is not this court's
         s2 = re.sub(r"(?:was |is )?(?:either )?[“\"]?contrary to,? or (?:involved )?an unreasonable application of,? clearly established(?: federal law)?[”\"]?|[“\"]?based on an unreasonable determination of the facts[”\"]?", " ", s2, flags=re.I)      # the AEDPA standard quoted, not a holding
-        s2 = re.sub(r"\b(?:not|no|never|neither)\b[^.;]{0,70}?clearly established", " CLEARLYUNEST ", s2, flags=re.I)      # "has not shown any clearly established law": the claim fails
+        s2 = re.sub(r"\b(?:not|no|never|neither|fail(?:ed|s)? to)\b[^.;]{0,70}?clearly established", " CLEARLYUNEST ", s2, flags=re.I)      # "has not shown any clearly established law": the claim fails
         s2 = re.sub(r"reasonably applied clearly established|(?:not|neither|nor) contrary to,? or an unreasonable application of,? clearly established", " ", s2, flags=re.I)
         s2 = re.sub(r"\brejected (?:this|that|his|her|their|the|plaintiffs?['’]s?|[\w.\-]+['’]s) (?:final |remaining |alternative )?(?:argument|contention)s?\b", " ", s2, flags=re.I)
         s2 = re.sub(r"\brejected the (?:first|second|third|former|latter) (?:claim|argument|contention)s?,? but (?:agreed|accepted|sided)[^.]{0,40}", " ", s2, flags=re.I)      # a split ruling, decided by the disposition that follows
@@ -1145,6 +1152,12 @@ _KIND_RULES = True
 _ROLE_RULES = True
 
 
+_VOLUNTARY_DISMISSAL = re.compile(
+    r"\b(?:appellants?|plaintiffs?|petitioners?|defendants?|parties|counsel)\b[^.]{0,80}?\b(?:asked|moved|requested|sought|stipulat\w+|filed (?:a |an )?(?:unopposed |joint )?(?:motion|stipulation))[^.]{0,60}?"
+    r"\b(?:to )?(?:voluntarily )?dismiss(?:al of)? (?:the|their|these|this|all)\s+(?:\w+\s+){0,2}appeals?\b"
+    r"|\bvoluntar(?:y|ily) dismiss(?:al|ed)?\b[^.]{0,20}?\b(?:of )?(?:the|their|this) appeals?\b|\bRule 42\(b\)", re.I)
+
+
 def classify_case(summary: str, title: str = "", contested: bool = False) -> Coding:
     """`contested` = a judge dissented (in whole or part).  Then an 'affirmed in part, reversed in part' ruling is not left uncoded: it is
     coded by the part reversed (see analyze_fate)."""
@@ -1167,6 +1180,9 @@ def classify_case(summary: str, title: str = "", contested: bool = False) -> Cod
     text = _OTHER_DISPOSITION.sub(" ", text)     # issues decided in a different (concurrent) disposition are not this opinion's issue
     if not text.strip():
         return Coding("unclassified", None, 0, 0.0, 0.0, None, "unknown", True, "empty summary")
+
+    if _VOLUNTARY_DISMISSAL.search(text):         # the appellants themselves gave up the appeal (Rule 42(b)): nobody won or lost on the merits
+        return Coding("neutral:voluntary_dismissal", None, 0, 0.0, 0.0, None, "dismiss", False, "appeal dismissed on the appellants' own motion: no liberal/conservative outcome")
 
     issue_id, secondary, issue_conf, _ = pick_issue(f"{title}. {text}" if title else text)
 
